@@ -776,5 +776,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+    "link": "https://www.techmeme.com/261128/p10#a261128p10",
+    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن جهات إيرانية استخدمت خدمة الإنترنت عبر الأقمار الصناعية ستارلينك لتسهيل شن هجمات ضد القوات الأمريكية في المراحل الأولى من الصراع، مما دفع شركة سبيس إكس لاحقاً إلى فرض قيود جديدة وتجميد برنامج إعادة البيع غير المباشر للخدمة.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "iran-starlink-us-forces-spacex-restrictions",
+    "event_key": "spacex|2026 11|أعمال وتقنية|starlink|الشرق الأوسط",
+    "company_name": "SpaceX",
+    "event_year_month": "2026-11",
+    "news_type": "أعمال وتقنية",
+    "product_name": "Starlink",
+    "region": "الشرق الأوسط",
+    "keywords": [
+      "Starlink",
+      "SpaceX",
+      "Iran",
+      "US Forces"
+    ],
+    "month": "2026-11",
+    "posted_at": "2026-11-28T22:21:27.718982+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 336,
+    "telegram_message_url": "https://t.me/Eng_limitless/336"
   }
 ]

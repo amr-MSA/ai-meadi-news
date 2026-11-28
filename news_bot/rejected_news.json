@@ -13855,5 +13855,43 @@
     },
     "rejected_at": "2026-11-28T20:48:03.197861+00:00",
     "details": {}
+  },
+  {
+    "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+    "link": "https://www.techmeme.com/261128/p9#a261128p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash &nbsp; &mdash;&nbsp; Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T22:21:27.727705+00:00",
+    "details": {}
+  },
+  {
+    "title": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
+    "link": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Paul Parashchak reports: Hong Kong’s Octopus smart payment system suffered a cyberattack potentially affecting nearly 30,000 customers and merchants, following separate cybersecurity incidents involving consumer finance company Aeon Credit Service (Asia) and the Leisure and Cultural Services Department’s SmartPLAY app. Octopus said it detected a cyberattack on its systems on the morning of Novembe",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T22:21:27.736856+00:00",
+    "details": {}
   }
 ]
