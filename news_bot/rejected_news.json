@@ -1,157 +1,5 @@
 [
   {
-    "title": "macro-inc/macro",
-    "link": "https://github.com/macro-inc/macro",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory. https://macro.com Sign up · Docs · Book demo · Website · Feature requests · Contribute · Hiring Macro is the all-in-one workspace for you and your team. It unifies email + messages + docs + tasks + agents + CRM into a single fast interface with shared team-level memor",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:44:56.664299+00:00",
-    "details": {}
-  },
-  {
-    "title": "expo/skills",
-    "link": "https://github.com/expo/skills",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "A collection of AI agent skills for working with Expo projects and Expo Application Services Expo Skills Official AI agent skills from the Expo team for building, deploying, upgrading, and debugging Expo apps. How It Works Skills give AI agents focused Expo knowledge: when to use Expo APIs, how to structure common workflows, and which Expo, EAS, React Native, iOS, and Android constraints matter. E",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:44:56.714131+00:00",
-    "details": {}
-  },
-  {
-    "title": "ruvnet/RuView",
-    "link": "https://github.com/ruvnet/RuView",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. https://Cognitum.One/RuView π RuView Start here Hardware Models AI toolkit Smart home Cognitum Seed See through walls with WiFi Turn ordinary WiFi into a spatial intelligence / sensing system. Detect people, measure breathing and heart rate",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:44:56.724222+00:00",
-    "details": {}
-  },
-  {
-    "title": "xiaolai/the-craft-of-selfteaching",
-    "link": "https://github.com/xiaolai/the-craft-of-selfteaching",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "One has no future if one couldn't teach themself. the-craft-of-selfteaching One has no future if one couldn't teach themself [1] . 自学是门手艺 没有自学能力的人没有未来 作者：李笑来 特别感谢 霍炬 （ @virushuo ）、 洪强宁 （ @hongqn ) 两位良师诤友在此书写作过程中给予我的巨大帮助！ # pseudo-code of selfteaching in Python def teach_yourself(anything): while not create(): learn() practice() return teach_yourself(another) teach_yourself(coding) 请先行阅读 T-appendix",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:44:56.732727+00:00",
-    "details": {}
-  },
-  {
-    "title": "How Maynard v. Snapchat, a 2016 lawsuit linked to a car crash involving Snapchat's speed filter, sparked social media's legal reckoning over user safety (Olivia Carville/Bloomberg)",
-    "link": "https://www.techmeme.com/261029/p11#a261029p11",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Olivia Carville / Bloomberg : How Maynard v. Snapchat, a 2016 lawsuit linked to a car crash involving Snapchat's speed filter, sparked social media's legal reckoning over user safety &nbsp; &mdash;&nbsp; The rain had only just let up when the night shift ended at the Bay Breeze Seafood Restaurant in Lovejoy, Georgia.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:45:12.529202+00:00",
-    "details": {}
-  },
-  {
-    "title": "STMicro reports Q3 revenue up 17.9% YoY to $3.76B, operating income up 98% YoY to $429M, vs. $400.5M est., and forecasts $4.15B in Q4 revenue, vs. $4.10B est. (Reuters)",
-    "link": "https://www.techmeme.com/261029/p10#a261029p10",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Reuters : STMicro reports Q3 revenue up 17.9% YoY to $3.76B, operating income up 98% YoY to $429M, vs. $400.5M est., and forecasts $4.15B in Q4 revenue, vs. $4.10B est. &nbsp; &mdash;&nbsp; STMicroelectronics (STMPA.PA) reported a third-quarter operating profit above market expectations on Thursday &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:45:12.544827+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Orc-work-notify – Claude Code plugin with orc voice alerts",
-    "link": "https://github.com/vagkaratzas/orc-work-notify",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/vagkaratzas/orc-work-notify Comments URL: https://news.ycombinator.com/item?id=50285590 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:45:12.555385+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Pure Particles, an open source art particle toy built with Three.js",
-    "link": "https://pureart-xyz.vercel.app/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Hi HN, I’m Romain, a designer from France. I’m trying to build a tool to make art with code. This is the first piece. Drop any image and the particles take its colours. You can record a clip of the result. Built with three.js. Free and open source Feedback welcome. Comments URL: https://news.ycombinator.com/item?id=50285372 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T07:45:12.565588+00:00",
-    "details": {}
-  },
-  {
     "title": "Thrive Holdings agrees to acquire ADT in an all-cash take-private deal, valuing ADT at ~$7.6B in equity value, a ~46% premium over its October 27 closing price (Claire Rychlewski/Axios)",
     "link": "https://www.techmeme.com/261029/p31#a261029p31",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -14053,6 +13901,30 @@
       "keywords": []
     },
     "rejected_at": "2026-11-28T05:20:59.715343+00:00",
+    "details": {}
+  },
+  {
+    "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
+    "link": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Pierluigi Paganini reports: Booba ransomware hit an East Coast water treatment plant in November, then reached the network of the local government overseeing it. ThreatDown, which reported the incident, found no evidence that it disrupted water operations. The Industrial Cyber report describes a network divided between two providers. ThreatDown’s managed detection and response team monitored...",
+    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "2026-11",
+      "news_type": "أمن سيبراني",
+      "product_name": "غير محدد",
+      "region": "أمريكا الشمالية",
+      "topic_key": "booba-ransomware-water-plant-attack",
+      "keywords": [
+        "برمجية فدية",
+        "أمن سيبراني",
+        "بنية تحتية",
+        "ThreatDown"
+      ]
+    },
+    "rejected_at": "2026-11-28T14:41:35.465953+00:00",
     "details": {}
   }
 ]
