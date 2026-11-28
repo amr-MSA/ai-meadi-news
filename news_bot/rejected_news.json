@@ -1,252 +1,5 @@
 [
   {
-    "title": "Thrive Holdings agrees to acquire ADT in an all-cash take-private deal, valuing ADT at ~$7.6B in equity value, a ~46% premium over its October 27 closing price (Claire Rychlewski/Axios)",
-    "link": "https://www.techmeme.com/261029/p31#a261029p31",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Claire Rychlewski / Axios : Thrive Holdings agrees to acquire ADT in an all-cash take-private deal, valuing ADT at ~$7.6B in equity value, a ~46% premium over its October 27 closing price &nbsp; &mdash;&nbsp; Thrive Holdings has agreed to acquire ADT in an all-cash take-private, valuing the home security company at $15.3 billion in enterprise value, the companies announced today.",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T14:44:44.220992+00:00",
-    "details": {}
-  },
-  {
-    "title": "Mistral releases the weights for Mistral Large 4, or Le Chonk, and says it rivals top open models such as GLM-5.3 on the Artificial Analysis Coding Agent Index (Radhika Rajkumar/ZDNET)",
-    "link": "https://www.techmeme.com/261029/p30#a261029p30",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Radhika Rajkumar / ZDNET : Mistral releases the weights for Mistral Large 4, or Le Chonk, and says it rivals top open models such as GLM-5.3 on the Artificial Analysis Coding Agent Index &nbsp; &mdash;&nbsp; Mistral has released the weights for Large 4, along with some impressive Artificial Analysis scores.&nbsp; &mdash;&nbsp; ZDNET's key takeaways",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T14:44:44.234451+00:00",
-    "details": {}
-  },
-  {
-    "title": "Remote Code Execution in TeamViewer",
-    "link": "https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-teamviewer/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-teamviewer/ Comments URL: https://news.ycombinator.com/item?id=50289790 Points: 1 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T14:44:44.241881+00:00",
-    "details": {}
-  },
-  {
-    "title": "OmniClaude – Run Claude Code and OpenCode on Free Pooled Gemini Keys",
-    "link": "https://github.com/aton-fux/OMNICLAUDE",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/aton-fux/OMNICLAUDE Comments URL: https://news.ycombinator.com/item?id=50289668 Points: 2 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T14:44:44.250854+00:00",
-    "details": {}
-  },
-  {
-    "title": "Apsara conference: Qwen4 next week",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xif6lf/apsara_conference_qwen4_next_week/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "The Apsara conference is taking place right now in Amsterdam. According to a participant, the CTO of Alibaba Cloud said Qwen4 would be launching next week. &#32; submitted by &#32; /u/rerri [link] &#32; [comments]",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T14:44:44.269269+00:00",
-    "details": {}
-  },
-  {
-    "title": "DoorDash to acquire Instacart for $17B",
-    "link": "https://techcrunch.com/2026/10/29/doordash-to-acquire-instacart-for-17b/",
-    "source_name": "TechCrunch",
-    "summary": "The acquisition would bring two major players in on-demand delivery under one roof, combining DoorDash’s dominance in restaurant takeout with Instacart’s reach in grocery delivery.",
-    "reason": "مكرر داخل دفعة RSS الحالية",
-    "rejection_stage": "batch-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T18:47:37.504878+00:00",
-    "details": {}
-  },
-  {
-    "title": "Symbotic says Walmart has committed an additional $6B over several years to deploy Symbotic's supply-chain automation technology across its distribution network (Sanskriti Shekhar/Reuters)",
-    "link": "https://www.techmeme.com/261029/p52#a261029p52",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Sanskriti Shekhar / Reuters : Symbotic says Walmart has committed an additional $6B over several years to deploy Symbotic's supply-chain automation technology across its distribution network &nbsp; &mdash;&nbsp; Symbotic (SYM.O) said on Thursday it had expanded its agreement with Walmart (WMT.O), with the retailer committing about $6 billion &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.143204+00:00",
-    "details": {}
-  },
-  {
-    "title": "Reddit reports Q3 revenue up 53% YoY to $895M, vs. $878M est., DAUq up 12% to 130.3M, below est., forecasts Q4 revenue below est.; RDDT drops 9%+ after hours (Jonathan Vanian/CNBC)",
-    "link": "https://www.techmeme.com/261029/p51#a261029p51",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Jonathan Vanian / CNBC : Reddit reports Q3 revenue up 53% YoY to $895M, vs. $878M est., DAUq up 12% to 130.3M, below est., forecasts Q4 revenue below est.; RDDT drops 9%+ after hours &nbsp; &mdash;&nbsp; Reddit plans to require all users to create official accounts to access the social media platform, marking a major departure for the site known as &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.154859+00:00",
-    "details": {}
-  },
-  {
-    "title": "Squishling 0.5.0 – hybrid LLM/Ruby code classes",
-    "link": "https://coolhand-labs.github.io/squishling/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://coolhand-labs.github.io/squishling/ Comments URL: https://news.ycombinator.com/item?id=50295504 Points: 1 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.162177+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Type and+ in Claude Code and a second Claude rewrites your prompt first",
-    "link": "https://github.com/marciob/prompt-refiner",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/marciob/prompt-refiner Comments URL: https://news.ycombinator.com/item?id=50295272 Points: 1 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.169928+00:00",
-    "details": {}
-  },
-  {
-    "title": "Mistral Large 4 (Le Chonk) is now open weight",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xil3qy/mistral_large_4_le_chonk_is_now_open_weight/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "&#32; submitted by &#32; /u/Few_Painter_5588 [link] &#32; [comments]",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.185687+00:00",
-    "details": {}
-  },
-  {
-    "title": "UNM Health addresses cyberattack in New Mexico after ransomware group claims responsibility",
-    "link": "https://databreaches.net/2026/10/29/unm-health-addresses-cyberattack-in-new-mexico-after-ransomware-group-claims-responsibility/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "John Rupolo reports: University of New Mexico Health is addressing concerns after a cyberattack on Monday, with reports surfacing this week that a ransomware group claimed responsibility for the incident. &#8220;So what I can say is we&#8217;re also aware of those claims by that group,&#8221; said Chris Ramirez, communications director for UNMH. The community&#8217;s top...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.193185+00:00",
-    "details": {}
-  },
-  {
-    "title": "Florida education department says data breach may affect 4.9 million people",
-    "link": "https://databreaches.net/2026/10/29/florida-education-department-says-data-breach-may-affect-4-9-million-people/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Eric Weiss reports: The Florida Department of Education says a breach of its student financial aid website may have exposed personal information, including Social Security numbers, belonging to approximately 4.9 million people. The department said staff learned of unauthorized criminal access to the Florida Student Financial Aid website on Oct. 19. It activated cybersecurity response...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-29T20:44:08.200534+00:00",
-    "details": {}
-  },
-  {
     "title": "Twilio reports Q3 revenue up 20% YoY to $1.56B, vs. $1.52B est., net income up 333% to $161M, and expects slower Q4 revenue growth; TWLO drops 15%+ after hours (Elias Schisgall/MarketWatch)",
     "link": "https://www.techmeme.com/261029/p66#a261029p66",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -13925,6 +13678,182 @@
       ]
     },
     "rejected_at": "2026-11-28T14:41:35.465953+00:00",
+    "details": {}
+  },
+  {
+    "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+    "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+    "source_name": "BleepingComputer",
+    "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:44:28.649642+00:00",
+    "details": {}
+  },
+  {
+    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "2026-11",
+      "news_type": "ذكاء اصطناعي",
+      "product_name": "غير محدد",
+      "region": "أمريكا الشمالية",
+      "topic_key": "donald-knuth-suspends-error-bounties-ai-spam",
+      "keywords": [
+        "Donald Knuth",
+        "AI Generated Reports",
+        "Error Bounties",
+        "LLM Spam"
+      ]
+    },
+    "rejected_at": "2026-11-28T20:47:09.240127+00:00",
+    "details": {}
+  },
+  {
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "source_name": "BleepingComputer",
+    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.145397+00:00",
+    "details": {}
+  },
+  {
+    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "source_name": "BleepingComputer",
+    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.149644+00:00",
+    "details": {}
+  },
+  {
+    "title": "Gmail \"Send as\" ends January 2027",
+    "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.181320+00:00",
+    "details": {}
+  },
+  {
+    "title": "Audible removes download option for purchased audiobooks",
+    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.185167+00:00",
+    "details": {}
+  },
+  {
+    "title": "Computer Disease",
+    "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.188568+00:00",
+    "details": {}
+  },
+  {
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.194180+00:00",
+    "details": {}
+  },
+  {
+    "title": "5.0 Earthquake West of LA",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-28T20:48:03.197861+00:00",
     "details": {}
   }
 ]
