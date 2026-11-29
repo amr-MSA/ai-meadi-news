@@ -1,119 +1,5 @@
 [
   {
-    "title": "Twilio reports Q3 revenue up 20% YoY to $1.56B, vs. $1.52B est., net income up 333% to $161M, and expects slower Q4 revenue growth; TWLO drops 15%+ after hours (Elias Schisgall/MarketWatch)",
-    "link": "https://www.techmeme.com/261029/p66#a261029p66",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Elias Schisgall / MarketWatch : Twilio reports Q3 revenue up 20% YoY to $1.56B, vs. $1.52B est., net income up 333% to $161M, and expects slower Q4 revenue growth; TWLO drops 15%+ after hours &nbsp; &mdash;&nbsp; Twilio lifted its full-year revenue growth outlook after the company reported a higher profit and revenue growth in the third quarter.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.129441+00:00",
-    "details": {}
-  },
-  {
-    "title": "Andy Jassy says Prime Video has \"a revenue run rate in the tens of billions of dollars and is now profitable in its own right\" (Julie Bort/TechCrunch)",
-    "link": "https://www.techmeme.com/261029/p65#a261029p65",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Julie Bort / TechCrunch : Andy Jassy says Prime Video has &ldquo;a revenue run rate in the tens of billions of dollars and is now profitable in its own right&rdquo; &nbsp; &mdash;&nbsp; It's been four years since Amazon bought MGM for $8.5 billion.&nbsp; But coming off the blockbuster success of this year's hit movie Project Hail Mary &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.142920+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Cubic Doggo 07B Wouf: A low-cost open-source quadruped with ST3215",
-    "link": "https://github.com/SphericalCowww/CubicDoggo_07B",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Cubic Doggo 07B Wouf is a ROS2-controlled 12-DOF untethered quadruped, built with ST3215 smart servos fully with off-the-shelf components and 3D-printed parts Featuring: * 12 ST-3215-C018 servos, usually on a bundled sale because of SO-ARM101 * Walking forward with a payload of 1 kg * Smart servos as required for closed-loop reinforcement learning capability * FreeCAD models fully available for ed",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.153360+00:00",
-    "details": {}
-  },
-  {
-    "title": "When AI Starts Writing Systems Code",
-    "link": "https://www.coreauto.com/blog/when-ai-starts-writing-systems-code",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://www.coreauto.com/blog/when-ai-starts-writing-systems-code Comments URL: https://news.ycombinator.com/item?id=50297445 Points: 1 # Comments: 0",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.161700+00:00",
-    "details": {}
-  },
-  {
-    "title": "Sam Altman: “Local inference is a terrible allocation of scarce resources”",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xizbq1/sam_altman_local_inference_is_a_terrible/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Sam Altman: “ Local inference is a terrible allocation of scarce resources. A lot of people want local inference, and somehow they assume that the problem is solved now because we have open-source models, we're going to be able to run them on our computers, and so we're not going to need all the stuff in the data centre but from a global allocation perspective, actually it's quite terrible to have",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.183949+00:00",
-    "details": {}
-  },
-  {
-    "title": "Extent of Crime Stoppers data breach unknown: Sault Police chief",
-    "link": "https://databreaches.net/2026/10/29/extent-of-crime-stoppers-data-breach-unknown-sault-police-chief/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "James Hopkin reports: The Sault’s police chief says it’s currently unclear how many anonymous tips received by Crime Stoppers locally were potentially exposed in a massive data breach. Both the Sault Ste. Marie Police Service and the Anishinabek Police Service have paused their relationship with the local Crime Stoppers chapter — causing the organization to...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-30T01:24:56.193536+00:00",
-    "details": {}
-  },
-  {
     "title": "milind-soni/OpenMausBot",
     "link": "https://github.com/milind-soni/OpenMausBot",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -13892,6 +13778,44 @@
       "keywords": []
     },
     "rejected_at": "2026-11-28T22:21:27.736856+00:00",
+    "details": {}
+  },
+  {
+    "title": "UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
+    "link": "https://www.techmeme.com/261128/p12#a261128p12",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Nadeem Badshah / The Guardian : UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &nbsp; &mdash;&nbsp; Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-29T04:23:04.372055+00:00",
+    "details": {}
+  },
+  {
+    "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+    "link": "https://www.techmeme.com/261128/p11#a261128p11",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Simon Willison / Simon Willison's Weblog : Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive &nbsp; &mdash;&nbsp; An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &ldquo;design&rdquo; than their predecessors.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-29T04:23:04.380980+00:00",
     "details": {}
   }
 ]
