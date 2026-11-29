@@ -13468,5 +13468,62 @@
     },
     "rejected_at": "2026-11-29T21:09:37.879533+00:00",
     "details": {}
+  },
+  {
+    "title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+    "link": "https://www.techmeme.com/261129/p13#a261129p13",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans &nbsp; &mdash;&nbsp; Don't want some creep filming you with smart glasses?&nbsp; You're not alone.&nbsp; From the US to Australia, businesses and other institutions &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-29T22:21:46.729374+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+    "link": "https://github.com/hermes-lekkas/supalock",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/hermes-lekkas/supalock Comments URL: https://news.ycombinator.com/item?id=50692441 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-29T22:21:46.734996+00:00",
+    "details": {}
+  },
+  {
+    "title": "Open-source database IDE in the browser, with an agent that runs on local models",
+    "link": "https://github.com/libredb/libredb-studio",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/libredb/libredb-studio Comments URL: https://news.ycombinator.com/item?id=50691524 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-29T22:21:46.740309+00:00",
+    "details": {}
   }
 ]

@@ -710,5 +710,39 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+    "link": "https://www.techmeme.com/261129/p14#a261129p14",
+    "summary": "نفت شركة سبيس إكس رسمياً ما أوردته صحيفة واشنطن بوست حول استخدام القوات الإيرانية لخدمة الاتصالات عبر الأقمار الصناعية ستارلينك في شن هجمات ضد أهداف أمريكية. من جانبها، شككت وزارة الدفاع الأمريكية في صحة إحدى جزئيات التقرير الصحفي دون الإفصاح عن تفاصيل إضافية بشأن استخدام الخدمة.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "iran-starlink-us-forces-spacex-restrictions",
+    "event_key": "spacex|2026 11|أعمال وتقنية|starlink|الشرق الأوسط",
+    "company_name": "SpaceX",
+    "event_year_month": "2026-11",
+    "news_type": "أعمال وتقنية",
+    "product_name": "Starlink",
+    "region": "الشرق الأوسط",
+    "keywords": [
+      "SpaceX",
+      "Starlink",
+      "Iran",
+      "Pentagon"
+    ],
+    "month": "2026-11",
+    "posted_at": "2026-11-29T22:21:46.719000+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 338,
+    "telegram_message_url": "https://t.me/Eng_limitless/338",
+    "is_update": true,
+    "updates_event_key": "spacex|2026 11|أعمال وتقنية|starlink|الشرق الأوسط",
+    "update_summary": "سبيس إكس تنفي تقرير استخدام إيران لستارلينك والبنتاغون يشكك في بعض تفاصيل الادعاء.",
+    "new_facts": [
+      "نفي رسمي صريح من شركة سبيس إكس لتقرير صحيفة واشنطن بوست.",
+      "وزارة الدفاع الأمريكية (البنتاغون) تشكك في تفاصيل التقرير دون تأكيد استخدام الخدمة."
+    ],
+    "supersedes_posted_at": "2026-11-28T22:21:27.718982+00:00"
   }
 ]
