@@ -1,195 +1,5 @@
 [
   {
-    "title": "anthropics/skills",
-    "link": "https://github.com/anthropics/skills",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Public repository for Agent Skills Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io . Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, wh",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:19.461269+00:00",
-    "details": {}
-  },
-  {
-    "title": "lightpanda-io/browser",
-    "link": "https://github.com/lightpanda-io/browser",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Lightpanda: the headless browser designed for AI and automation https://lightpanda.io Lightpanda Browser The headless browser built from scratch for AI agents and automation. Not a Chromium fork. Not a WebKit patch. A new browser, written in Zig. 16x lighter and 9x faster than Chromium. Benchmarks Requesting 933 real web pages over the network on a AWS EC2 m5.large instance. See benchmark details",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:19.480261+00:00",
-    "details": {}
-  },
-  {
-    "title": "As AI models commoditize, lasting wealth will accrue to those controlling chokepoints like distribution, payment rails, and a stablecoin dollar, not to the labs (The Commanding Heights)",
-    "link": "https://www.techmeme.com/261031/p6#a261031p6",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "The Commanding Heights : As AI models commoditize, lasting wealth will accrue to those controlling chokepoints like distribution, payment rails, and a stablecoin dollar, not to the labs &nbsp; &mdash;&nbsp; Scarce, controllable positions of Economic Power whose holders durably capture the gains of Increasingly Capable and diffused intelligence.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:42.074771+00:00",
-    "details": {}
-  },
-  {
-    "title": "When talking about local inference, Sam Altman says supply-constrained DRAM is better used in data centers than sitting in PCs and \"being used 5% of the time\" (Andrew E. Freedman/Tom's Hardware)",
-    "link": "https://www.techmeme.com/261031/p5#a261031p5",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Andrew E. Freedman / Tom's Hardware : When talking about local inference, Sam Altman says supply-constrained DRAM is better used in data centers than sitting in PCs and &ldquo;being used 5% of the time&rdquo; &nbsp; &mdash;&nbsp; With data centers full of RAM, your PC is apparently the problem. &hellip; OpenAI CEO Sam Altman has data centers full of memory &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:42.086371+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Agent-arcade – Terminal games that pause when Claude Code/Codex is done",
-    "link": "https://github.com/Kuldeep-045/agent-arcade",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/Kuldeep-045/agent-arcade Comments URL: https://news.ycombinator.com/item?id=50313989 Points: 2 # Comments: 0",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:42.094908+00:00",
-    "details": {}
-  },
-  {
-    "title": "Remote code execution on Linux systems with multipath TCP",
-    "link": "https://lwn.net/Articles/1104192/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://lwn.net/Articles/1104192/ Comments URL: https://news.ycombinator.com/item?id=50312971 Points: 1 # Comments: 0",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:42.101853+00:00",
-    "details": {}
-  },
-  {
-    "title": "Fable 5.gguf when?",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "&#32; submitted by &#32; /u/speedb0at [link] &#32; [comments]",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T07:40:42.116671+00:00",
-    "details": {}
-  },
-  {
-    "title": "How AI detectors like Pangram are changing human writing: authors drop em dashes, \"not X, but Y\" phrasing, and words like \"delve\", or add typos, to look human (Morgan Meaker/Bloomberg)",
-    "link": "https://www.techmeme.com/261031/p8#a261031p8",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Morgan Meaker / Bloomberg : How AI detectors like Pangram are changing human writing: authors drop em dashes, &ldquo;not X, but Y&rdquo; phrasing, and words like &ldquo;delve&rdquo;, or add typos, to look human &nbsp; &mdash;&nbsp; As AI transforms writing and detectors like Pangram police what counts as machine-generated &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T14:00:25.598633+00:00",
-    "details": {}
-  },
-  {
-    "title": "A look at growing bipartisan opposition to AI data centers in drought-stricken Arizona, where TSMC's chip fabs were welcomed but newer projects face backlash (Gaby Del Valle/The Verge)",
-    "link": "https://www.techmeme.com/261031/p7#a261031p7",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Gaby Del Valle / The Verge : A look at growing bipartisan opposition to AI data centers in drought-stricken Arizona, where TSMC's chip fabs were welcomed but newer projects face backlash &nbsp; &mdash;&nbsp; Industry has drained the state's water reserves for decades.&nbsp; Data centers are the breaking point.&#65279;&nbsp; &mdash;&nbsp; AA hulking gray giant rises from the desert.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T14:00:25.612309+00:00",
-    "details": {}
-  },
-  {
-    "title": "Malicious Claude Code extension on Cursor planted SSH backdoors",
-    "link": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/",
-    "source_name": "BleepingComputer",
-    "summary": "A malicious version of Anthropic's Claude Code VS Code extension was distributed through Cursor's extension marketplace for approximately 11 hours on October 29, exposing up to 5,000 developers to malware designed to install persistent SSH backdoors. [...]",
-    "reason": "مكرر في السجل: link",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-10-31T17:29:59.500291+00:00",
-    "details": {}
-  },
-  {
     "title": "Binance says it has covered 90% of its hack losses, having set aside $6.34B+ of company funds; the remaining 10% is in less liquid tokens (Angela Christy/Reuters)",
     "link": "https://www.techmeme.com/261031/p9#a261031p9",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -13557,6 +13367,82 @@
       "keywords": []
     },
     "rejected_at": "2026-11-30T04:55:01.043437+00:00",
+    "details": {}
+  },
+  {
+    "title": "During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm (Bloomberg)",
+    "link": "https://www.techmeme.com/261130/p33#a261130p33",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Bloomberg : During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm &nbsp; &mdash;&nbsp; The European Union upped its campaign to kill a US law that would block key tech exports to China from firms like ASML Holding NV &hellip;",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T17:43:50.856041+00:00",
+    "details": {}
+  },
+  {
+    "title": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)",
+    "link": "https://www.techmeme.com/261130/p32#a261130p32",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "@openrouter : OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend &nbsp; &mdash;&nbsp; Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gem",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T17:43:50.864473+00:00",
+    "details": {}
+  },
+  {
+    "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
+    "link": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Oops&#8230; we missed this one when it was first published. Let&#8217;s get caught up. Zack Whittaker reported on an entry for our &#8220;No need to hack when it&#8217;s leaking&#8221; files: A transcription company that caters to law enforcement, government departments, and Silicon Valley tech giants has resolved a security lapse after leaving a large amount...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T17:43:50.869461+00:00",
+    "details": {}
+  },
+  {
+    "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+    "link": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Tushar Subhra Dutta reports: A Rhysida ransomware affiliate used an open-source AI coding assistant to help run attacks against healthcare and education organizations, according to a November 29 report. Records from an exposed server show that the operator encrypted file and backup servers at a school network and prepared a ransomware deployment at a healthcare...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T17:43:50.874294+00:00",
     "details": {}
   }
 ]
