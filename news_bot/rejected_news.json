@@ -1,29 +1,5 @@
 [
   {
-    "title": "Sources: OpenAI now seeks ~$20B at a $1.25T valuation for its latest round, from $30B at a $1.4T valuation, as some investors cut commitments amid an AI selloff (Financial Times)",
-    "link": "https://www.techmeme.com/261030/p30#a261030p30",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Financial Times : Sources: OpenAI now seeks ~$20B at a $1.25T valuation for its latest round, from $30B at a $1.4T valuation, as some investors cut commitments amid an AI selloff &nbsp; &mdash;&nbsp; ChatGPT maker is now seeking about $20bn at a $1.25tn valuation as it tempers its ambitions&nbsp; &mdash;&nbsp; OpenAI has slashed the target &hellip;",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "OpenAI",
-      "event_year_month": "2026-10",
-      "news_type": "ذكاء اصطناعي",
-      "product_name": "غير محدد",
-      "region": "أمريكا الشمالية",
-      "topic_key": "openai-funding-round-valuation-cut",
-      "keywords": [
-        "OpenAI",
-        "تمويل",
-        "تقييم",
-        "ذكاء اصطناعي"
-      ]
-    },
-    "rejected_at": "2026-10-31T01:12:54.758691+00:00",
-    "details": {}
-  },
-  {
     "title": "anthropics/skills",
     "link": "https://github.com/anthropics/skills",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -13524,6 +13500,63 @@
       "keywords": []
     },
     "rejected_at": "2026-11-29T22:21:46.740309+00:00",
+    "details": {}
+  },
+  {
+    "title": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)",
+    "link": "https://www.techmeme.com/261129/p20#a261129p20",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Yi Whan-woo / The Korea Times : South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% &nbsp; &mdash;&nbsp; President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the United States cited Korea's plans &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T04:55:01.031768+00:00",
+    "details": {}
+  },
+  {
+    "title": "AU:  Hi-View Resources loses $1.64 million in cyberattack",
+    "link": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jackson Chen reports: Hi-View Resources (CSE:GXLD) says it has been targeted in a cyberattack that resulted in the misappropriation of more than C$1.56 million ($1.64 million) in company funds. In a statement on 27 November, the Canadian explorer said the incident involved a fraudulent wire transfer of C$1,564,777.05 to a third-party account. Following the incident,...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T04:55:01.037303+00:00",
+    "details": {}
+  },
+  {
+    "title": "Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season",
+    "link": "https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Lillian Mann reports: Student registration and financial aid platforms run by College Board — the nonprofit that administers the SAT and Advanced Placement (AP) exams for millions of students — were hit by a cyberattack during the final weeks of college application season. The nonprofit said the attack appeared to involve “sophisticated AI tools” amid...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-11-30T04:55:01.043437+00:00",
     "details": {}
   }
 ]
