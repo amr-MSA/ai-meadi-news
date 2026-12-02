@@ -1,31 +1,5 @@
 [
   {
-    "title": "Gingko Bioworks Holdings issued a statement on October 8 about a data breach. Getting an update from them has been difficult.",
-    "link": "https://databreaches.net/2026/11/24/gingko-bioworks-holdings-issued-a-statement-on-october-8-about-a-data-breach-getting-an-update-from-them-has-been-difficult/",
-    "summary": "أدرجت مجموعة التهديد السيبراني FulcrumSec شركة الهندسة الحيوية Ginkgo Bioworks على موقع التسريبات التابع لها، مدعية الاستيلاء على 9.9 تيرابايت من البيانات المخزنة وتضم أكثر من 10.7 مليون ملف موزعة على 82 مستودع بيانات. يأتي نشر البيانات في أعقاب خرق أمني سابق أعلنت عنه الشركة، وسط صعوبة الحصول على تحديثات رسمية توضح الحجم الكامل للتسريب.",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "topic_key": "ginkgo-bioworks-data-leak-fulcrumsec",
-    "event_key": "ginkgo bioworks|2026 11|أمن سيبراني|غير محدد|أمريكا الشمالية",
-    "company_name": "Ginkgo Bioworks",
-    "event_year_month": "2026-11",
-    "news_type": "أمن سيبراني",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "ginkgo bioworks",
-      "fulcrumsec",
-      "تسريب بيانات",
-      "أمن سيبراني"
-    ],
-    "month": "2026-11",
-    "posted_at": "2026-11-25T00:13:15.919615+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 327,
-    "telegram_message_url": "https://t.me/Eng_limitless/327"
-  },
-  {
     "title": "CIA system breached in latest cyberattack targeting US intelligence agencies",
     "link": "https://databreaches.net/2026/11/24/cia-system-breached-in-latest-cyberattack-targeting-us-intelligence-agencies/",
     "summary": "كشفت تقارير صحفية نقلًا عن مصادر مطلعة عن تعرض شبكة إلكترونية غير سرية تابعة لوكالة الاستخبارات المركزية الأمريكية (CIA) لاختراق سيبراني حديث. وأفادت المصادر بأن الهجوم لم يستهدف معلومات أو بيانات شديدة الحساسية، وتمت معالجة الخرق واحتواء الحادثة.",
@@ -724,5 +698,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)",
+    "link": "https://www.techmeme.com/261202/p3#a261202p3",
+    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن سلسلة توريد شرائح وخوادم شركة إنفيديا الموجهة إلى السوق الصينية تشهد اضطرابات وتأخيرات أشد من المتوقع في حركة الشحنات، وذلك بسبب إجراءات التدقيق والقيود الصارمة المعمول بها حديثاً بموجب ضوابط التصدير الأمريكية.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "nvidia-supply-chain-us-export-controls",
+    "event_key": "nvidia|2026 12|أجهزة وعتاد|غير محدد|عالمي",
+    "company_name": "Nvidia",
+    "event_year_month": "2026-12",
+    "news_type": "أجهزة وعتاد",
+    "product_name": "غير محدد",
+    "region": "عالمي",
+    "keywords": [
+      "Nvidia",
+      "Supply Chain",
+      "Export Controls",
+      "China"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-02T07:24:08.297472+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 345,
+    "telegram_message_url": "https://t.me/Eng_limitless/345"
   }
 ]
