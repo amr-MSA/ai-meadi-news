@@ -1,138 +1,5 @@
 [
   {
-    "title": "spotify/portal-ai-plugins",
-    "link": "https://github.com/spotify/portal-ai-plugins",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Spotify Portal AI Plugins Bring Spotify Portal into Claude Code, Codex, Cursor, and pi. This plugin provides focused workflows for the Portal CLI : set up authentication, search your software catalog, build service briefings, run diagnostics, and invoke Portal actions. Highlights Set up the Portal CLI for your current coding-agent environment. Run read-only diagnostics to verify plugin, CLI, authe",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:41:38.959990+00:00",
-    "details": {}
-  },
-  {
-    "title": "floci-io/floci",
-    "link": "https://github.com/floci-io/floci",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Light, fluffy, and always free - The AWS Local Emulator alternative https://floci.io/floci/ Any Cloud. Locally. Light, fluffy, and always free No account. No auth token. No feature gates. Just docker compose up . Quick Start · Features · Services · SDKs · Testcontainers · Migration · Docs What is Floci? Floci is a free, open-source local AWS emulator for development, testing, and CI. It gives you",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:41:38.968935+00:00",
-    "details": {}
-  },
-  {
-    "title": "Usagi-org/ai-goofish-monitor",
-    "link": "https://github.com/Usagi-org/ai-goofish-monitor",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。 闲鱼智能监控系统 [中文] ｜ English 基于 Playwright 和 AI 的闲鱼多任务实时监控，提供完整的 Web 管理界面。 核心特性 Web 可视化管理 : 任务管理、账号管理、AI 标准编辑、运行日志、结果浏览 AI 驱动 : 自然语言创建任务，多模态模型深度分析商品 多任务并发 : 独立配置关键词、价格、筛选条件和 AI Prompt 高级筛选 : 包邮、新发布时间范围、省/市/区三级区域筛选 即时通知 : 支持 ntfy.sh 、企业微信、Bark、Telegram、Webhook等多渠道 定时调度 : 支持 Cron 配置周期性任务 账号与代理轮换 : 多账号管理、任务绑定账号、代理池轮换与失败重试 Docker 部",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:41:38.977295+00:00",
-    "details": {}
-  },
-  {
-    "title": "Elon Musk's preferred US midterm candidates, including Ken Paxton and Vivek Ramaswamy, lost almost everywhere; Musk spent $446M, a record for a non-candidate (Calder Mchugh/Politico)",
-    "link": "https://www.techmeme.com/261104/p19#a261104p19",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Calder Mchugh / Politico : Elon Musk's preferred US midterm candidates, including Ken Paxton and Vivek Ramaswamy, lost almost everywhere; Musk spent $446M, a record for a non-candidate &nbsp; &mdash;&nbsp; Plans for buildout of data centers across Texas in doubt after Democrats won a surprise sweep.&nbsp; &mdash;&nbsp; WASHINGTON &mdash; Tech billionaire &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:42:07.007088+00:00",
-    "details": {}
-  },
-  {
-    "title": "Analysis: SpaceX revises its 2027 data center capacity target up to a record ~13GW, roughly equivalent to all of Google's capacity from 1999-2026 in 1.5 years (SemiAnalysis)",
-    "link": "https://www.techmeme.com/261104/p18#a261104p18",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "SemiAnalysis : Analysis: SpaceX revises its 2027 data center capacity target up to a record ~13GW, roughly equivalent to all of Google's capacity from 1999-2026 in 1.5 years &nbsp; &mdash;&nbsp; Making 13GW in 1.5 Years A Reality, Repurposing Rocket Ship Campuses, A Datacenter at TeraFab?&nbsp; &mdash;&nbsp; Reyk Knuhtsen, Jeremie Eliahou Ontiveros, and Dylan Patel",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:42:07.021079+00:00",
-    "details": {}
-  },
-  {
-    "title": "Revolut sidelines Claude Code for a self-hosted Chinese model, says it pays 90% less",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xnhq66/revolut_sidelines_claude_code_for_a_selfhosted/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Great for them, I think more and more companies that have the resources will start doing this &#32; submitted by &#32; /u/mawcopolow [link] &#32; [comments]",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:42:07.041981+00:00",
-    "details": {}
-  },
-  {
-    "title": "AU: Criminal investigation after NSW Health hit by cyber breach",
-    "link": "https://databreaches.net/2026/11/03/au-criminal-investigation-after-nsw-health-hit-by-cyber-breach/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Richard Wood reports: A major cyber breach has been declared at NSW Health, but officials say patient data has not been affected. A spokesperson for Cyber Security NSW says investigations are under way. “Cyber Security NSW is responding to a cyber breach impacting an isolated server within NSW Health. “The breach has been declared a...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-04T11:42:07.059699+00:00",
-    "details": {}
-  },
-  {
     "title": "Meta acquires Conductor, which lets developers run multiple AI coding agents in parallel; CEO Charlie Holtz says the team will join Meta Superintelligence Labs (Madison Mills/Axios)",
     "link": "https://www.techmeme.com/261104/p46#a261104p46",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -12216,6 +12083,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-04T07:02:01.745591+00:00",
+    "details": {}
+  },
+  {
+    "title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
+    "link": "https://www.techmeme.com/261204/p18#a261204p18",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Reuters : Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining &nbsp; &mdash;&nbsp; Chinese AI startups StepFun and Infinigence have halted plans to list in Hong Kong following the downfall of Shanghai Communist &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-04T16:30:44.971246+00:00",
+    "details": {}
+  },
+  {
+    "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
+    "link": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Roma Patel of Robinson + Cole writes: In a previous blog post, we covered the 2024 PowerSchool data breach and the court’s decision to let a medical-privacy claim against PowerSchool proceed. On November 23, 2026, the court allowed school districts to pursue negligence, negligent training, and negligent supervision claims against Movate, PowerSchool’s technical support subcontractor....",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-04T16:30:44.974864+00:00",
+    "details": {}
+  },
+  {
+    "title": "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails",
+    "link": "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Reuters reports: An Iran-linked hacking group with a history of targeting US organizations stole data about inmates in several states and used their computer tablets to send bomb threats to multiple jails, according to the group, interviews with jail officials and a review of the stolen data. The group, which calls itself Handala Team, claimed...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-04T16:30:44.979238+00:00",
     "details": {}
   }
 ]
