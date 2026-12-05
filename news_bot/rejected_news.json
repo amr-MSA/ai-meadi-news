@@ -12141,5 +12141,100 @@
     },
     "rejected_at": "2026-12-04T21:22:22.875542+00:00",
     "details": {}
+  },
+  {
+    "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters)",
+    "link": "https://www.techmeme.com/261204/p42#a261204p42",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Reuters : The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony &nbsp; &mdash;&nbsp; US lawmakers on Friday released a transcript of Nvidia (NVDA.O) CEO Jensen Huang's Tuesday testimony to the House Foreign Affairs Committee and the Select Committee &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T00:20:11.871359+00:00",
+    "details": {}
+  },
+  {
+    "title": "Xolotl: Open-source engine for running MoE models on a normal PC",
+    "link": "https://github.com/Indras-Mirror/Xolotl",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/Indras-Mirror/Xolotl Comments URL: https://news.ycombinator.com/item?id=50768307 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T00:20:11.876676+00:00",
+    "details": {}
+  },
+  {
+    "title": "I turned coding agents into Pokémon inside VS Code",
+    "link": "https://github.com/LeonardLeroy/poke-agents",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/LeonardLeroy/poke-agents Comments URL: https://news.ycombinator.com/item?id=50767979 Points: 4 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T00:20:11.881628+00:00",
+    "details": {}
+  },
+  {
+    "title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
+    "link": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Wisevoter reports: The Information Regulator of South Africa issued an enforcement notice to the South African Social Security Agency (SASSA) on 3 December 2026, requiring destruction of a backlog of 7.15 million social grant holder records from all nine provinces. The Regulator found SASSA breached the Protection of Personal Information Act (POPIA) by failing to...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T00:20:11.886729+00:00",
+    "details": {}
+  },
+  {
+    "title": "Attackers exploit OpenEMR vulnerabilities that CISA KEV doesn’t even mention?",
+    "link": "https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jessica Lyons reports: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T00:20:11.892257+00:00",
+    "details": {}
   }
 ]
