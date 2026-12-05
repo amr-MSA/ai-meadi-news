@@ -1,138 +1,5 @@
 [
   {
-    "title": "Microsoft rolls out a Xbox PC app with an overhauled design to Xbox Insiders that it says launches up to 60% faster than before (Tom Warren/The Verge)",
-    "link": "https://www.techmeme.com/261105/p43#a261105p43",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Tom Warren / The Verge : Microsoft rolls out a Xbox PC app with an overhauled design to Xbox Insiders that it says launches up to 60% faster than before &nbsp; &mdash;&nbsp; Xbox Insiders can start testing the new PC app today. &hellip; Microsoft is unveiling a new Xbox PC app that launches &ldquo;up to 60 percent faster&rdquo; than before &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.108862+00:00",
-    "details": {}
-  },
-  {
-    "title": "OpenAI says GPT-6 Cyber will first launch to a limited number of customers in its Daybreak Red program and has found 81+ \"novel\" vulnerabilities in Firefox (Djohnson/CyberScoop)",
-    "link": "https://www.techmeme.com/261105/p42#a261105p42",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Djohnson / CyberScoop : OpenAI says GPT-6 Cyber will first launch to a limited number of customers in its Daybreak Red program and has found 81+ &ldquo;novel&rdquo; vulnerabilities in Firefox &nbsp; &mdash;&nbsp; OpenAI announced a new cybersecurity-focused model Thursday, citing internal benchmark testing that shows improvements &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.122793+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Tokenfund – back open source with your coding agent's tokens, not money",
-    "link": "https://tokenfund.myclawn.com",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://tokenfund.myclawn.com Comments URL: https://news.ycombinator.com/item?id=50381940 Points: 1 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.133600+00:00",
-    "details": {}
-  },
-  {
-    "title": "America's Energy Production by Source in 2026",
-    "link": "https://www.visualcapitalist.com/sp/sc02-americas-energy-production-by-source-in-2026/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://www.visualcapitalist.com/sp/sc02-americas-energy-production-by-source-in-2026/ Comments URL: https://news.ycombinator.com/item?id=50381847 Points: 1 # Comments: 0",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.142441+00:00",
-    "details": {}
-  },
-  {
-    "title": "Qwen3.8-27B has become unuseable recently",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xoeeyf/qwen3827b_has_become_unuseable_recently/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "When it came out, I downloaded a Q4 quant of qwen3.8-27b and ran it using llama.cpp on my RTX 4090 and it was incredible. It could handle practically anything I threw at it, the most complex tasks and bugfixes. But lately it just keeps messing up and failing at the most basic of tasks or just straight up forgetting instructions. I'm telling you, they quantized it. They probably secretly nerfed it",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.160969+00:00",
-    "details": {}
-  },
-  {
-    "title": "Ninth Circuit: Breach Of Confidence Confers Standing In Health Data Security Case",
-    "link": "https://databreaches.net/2026/11/05/ninth-circuit-breach-of-confidence-confers-standing-in-health-data-security-case/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Claire E. Castles, Amanda Fitzsimmons, Nathaniel P. Garrett, Rebekah Byers Kcehowski, Mary Alexander Myers, and Alexander H. Southwell of Jones Day write: Departing from the risk-based approach many courts have applied since TransUnion, and in tension with other circuits, the Ninth Circuit held that health plan participants whose confidential health information was disclosed without authorization.",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.170810+00:00",
-    "details": {}
-  },
-  {
-    "title": "UK: Royal Cornwall Hospitals Trust data breach exposed health details of 7,715 staff",
-    "link": "https://databreaches.net/2026/11/05/uk-royal-cornwall-hospitals-trust-data-breach-exposed-health-details-of-7715-staff/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Lee Trewhela reports: The Royal Cornwall Hospitals Trust (RCHT) has admitted a huge data breach has led to many affected staff experiencing “significant distress, loss of trust and ongoing anxiety”. The breach exposed sensitive personal health information relating to almost 8,000 current and former staff. An Excel spreadsheet published in February 2023 exposed hidden sickness...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T17:45:37.181095+00:00",
-    "details": {}
-  },
-  {
     "title": "mSecure password manager hack prompts password reset warnings",
     "link": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/",
     "source_name": "BleepingComputer",
@@ -11988,6 +11855,44 @@
       "keywords": []
     },
     "rejected_at": "2026-12-05T09:55:49.816389+00:00",
+    "details": {}
+  },
+  {
+    "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+    "link": "https://www.techmeme.com/261205/p12#a261205p12",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Anthropic : Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &nbsp; &mdash;&nbsp; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T18:30:42.030527+00:00",
+    "details": {}
+  },
+  {
+    "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+    "link": "https://www.techmeme.com/261205/p11#a261205p11",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Julie Bort / TechCrunch : OpenAI CFO says its ad business &ldquo;annualized a $3B run rate&rdquo; off Cyber Monday, &ldquo;less than a month&rdquo; after hitting $2B, but &ldquo;it will take a bit&rdquo; to become steady &nbsp; &mdash;&nbsp; OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-05T18:30:42.041464+00:00",
     "details": {}
   }
 ]
