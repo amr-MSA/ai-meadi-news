@@ -1,81 +1,5 @@
 [
   {
-    "title": "The Nasdaq 100 drops 6%, losing a record $2.3T in value, and the Philadelphia chip index plunges 12%, on concerns over the AI trade after Democrats won Congress (Natalia Kniazhevich/Bloomberg)",
-    "link": "https://www.techmeme.com/261105/p55#a261105p55",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Natalia Kniazhevich / Bloomberg : The Nasdaq 100 drops 6%, losing a record $2.3T in value, and the Philadelphia chip index plunges 12%, on concerns over the AI trade after Democrats won Congress &nbsp; &mdash;&nbsp; Technology stocks plunged the most since 2020 on Thursday as investors exited the sector on concerns over the artificial intelligence trade &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T22:59:36.024447+00:00",
-    "details": {}
-  },
-  {
-    "title": "GOP leaders of three House committees ask Jensen Huang for a closed-door briefing on his ties with Megaspeed executive Alice Huang, reportedly a Chinese asset (Kevin Breuninger/CNBC)",
-    "link": "https://www.techmeme.com/261105/p54#a261105p54",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Kevin Breuninger / CNBC : GOP leaders of three House committees ask Jensen Huang for a closed-door briefing on his ties with Megaspeed executive Alice Huang, reportedly a Chinese asset &nbsp; &mdash;&nbsp; Three House Republican committee leaders asked Nvidia CEO Jensen Huang to sit for a closed-door briefing on his relationship &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T22:59:36.032688+00:00",
-    "details": {}
-  },
-  {
-    "title": "Trying and Failing to Draw a Line Between Code and Art",
-    "link": "https://em-tg.github.io/artcodesteam/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://em-tg.github.io/artcodesteam/ Comments URL: https://news.ycombinator.com/item?id=50385603 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T22:59:36.037999+00:00",
-    "details": {}
-  },
-  {
-    "title": "Z.ai chief scientist Jie Tang just revealed the training pipeline behind the upcoming GLM-5.5 (32B, 122B, and 256B)",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xossr5/zai_chief_scientist_jie_tang_just_revealed_the/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Smaller GLM models are coming! GLM 5.5 will have a 32B model! &#32; submitted by &#32; /u/wapswaps [link] &#32; [comments]",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-05T22:59:36.050354+00:00",
-    "details": {}
-  },
-  {
     "title": "Perplexity rolls out Teammates, an always-on AI agent system that integrates with Computer to handle multiple roles and execute large-scale tasks simultaneously (Emma Roth/The Verge)",
     "link": "https://www.techmeme.com/261105/p69#a261105p69",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11779,6 +11703,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-05T21:09:52.786413+00:00",
+    "details": {}
+  },
+  {
+    "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+    "link": "https://www.techmeme.com/261205/p15#a261205p15",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T01:20:30.549590+00:00",
+    "details": {}
+  },
+  {
+    "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+    "link": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Florida hospice giant Empath Health remained silent this week after the Daixin cybercrime group published data containing 191,000 purported patient records—a figure verified through an independent review of the leaked files. Trustbridge and Empath Health (now collectively known as Empath Health) comprise Florida’s largest non-profit hospice network. In addition to offering hospice care, they provi",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T01:20:30.554147+00:00",
+    "details": {}
+  },
+  {
+    "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+    "link": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Paul Parashchak reports: The Hong Kong Institute of Certified Public Accountants (HKICPA) has confirmed a cybersecurity breach exposing personal information belonging to approximately 110,000 current and former members. The stolen records have reportedly appeared for sale on the dark web for just $300, alongside alleged administrator credentials that could provide access to the institute’s website",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T01:20:30.558738+00:00",
     "details": {}
   }
 ]
