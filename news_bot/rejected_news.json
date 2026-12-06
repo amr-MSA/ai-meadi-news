@@ -1,138 +1,5 @@
 [
   {
-    "title": "lz4/lz4",
-    "link": "https://github.com/lz4/lz4",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Extremely Fast Compression algorithm http://www.lz4.org LZ4 - Extremely fast compression LZ4 is a lossless compression algorithm, providing compression speed &gt; 500 MB/s per core, scalable with multi-core CPUs. It features an extremely fast decoder, with speed in multiple GB/s per core, typically reaching RAM speed limits on multi-core systems. Compression speed can be tuned dynamically, by sele",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:43.273885+00:00",
-    "details": {}
-  },
-  {
-    "title": "google/skills",
-    "link": "https://github.com/google/skills",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Agent Skills for Google products and technologies Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud . Installation npx skills add google/skills When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global). If npx is not available in your environment, install Node.js",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:43.281914+00:00",
-    "details": {}
-  },
-  {
-    "title": "vercel-labs/agent-browser",
-    "link": "https://github.com/vercel-labs/agent-browser",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Browser automation CLI for AI agents https://agent-browser.dev agent-browser Browser automation for AI agents: open pages, read them as an accessibility tree, and act on elements from the shell. agent-browser is a native Rust CLI that gives an AI agent a browser it can drive one command at a time. snapshot returns the page as compact text with a ref such as @e1 for each element. The agent acts on",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:43.290229+00:00",
-    "details": {}
-  },
-  {
-    "title": "ConardLi/garden-skills",
-    "link": "https://github.com/ConardLi/garden-skills",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more. https://github.com/ConardLi/garden-skills Garden Skills A curated collection of production-ready Agent Skills for Claude Code, Cursor, Codex, and other AI coding agents. motion-showreel Code-rendered short video web-video-presentation Web video / presentation web-design-engineer Design",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:43.308411+00:00",
-    "details": {}
-  },
-  {
-    "title": "microsoft/VibeVoice",
-    "link": "https://github.com/microsoft/VibeVoice",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Open-Source Frontier Voice AI https://microsoft.github.io/VibeVoice/ 🎙️ VibeVoice: Open-Source Frontier Voice AI 📰 News 2026-09-03: 🚀 We released VibeVoice-ASR-Streaming , a unified streaming ASR model that continuously transcribes ''who said what'' as speech arrives, with support for customized hotwords and 10 languages. [ Demo ] [ Models ] [ Report ] 2026-07-23: ⚡ We released VibeVoice-ASR-BitNe",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:43.316539+00:00",
-    "details": {}
-  },
-  {
-    "title": "Sources: Democrats are eyeing Apple, Meta, and Elon Musk-led companies as early congressional investigation targets, after winning House and Senate majorities (Pranshu Verma/Washington Post)",
-    "link": "https://www.techmeme.com/261106/p9#a261106p9",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Pranshu Verma / Washington Post : Sources: Democrats are eyeing Apple, Meta, and Elon Musk-led companies as early congressional investigation targets, after winning House and Senate majorities &nbsp; &mdash;&nbsp; Democrats are laying the groundwork to investigate some of the country's largest companies, setting off a scramble among executives who courted the president.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:59.195425+00:00",
-    "details": {}
-  },
-  {
-    "title": "Asking questions to a 0.5b model is hillarious",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xp8as6/asking_questions_to_a_05b_model_is_hillarious/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Yes IK it's supposed to be this dumb, but it's still funny (Qwen2 0.5b Q4_K_M) &#32; submitted by &#32; /u/Pro-editor-1105 [link] &#32; [comments]",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T11:49:59.213702+00:00",
-    "details": {}
-  },
-  {
     "title": "The US DOJ indicts three foreign nationals for allegedly using AI to impersonate CEOs and attorneys at major international law firms in a $129M+ fraud scheme (Rebecca Cohen/NBC News)",
     "link": "https://www.techmeme.com/261106/p17#a261106p17",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11703,6 +11570,272 @@
       "keywords": []
     },
     "rejected_at": "2026-12-06T09:36:55.514486+00:00",
+    "details": {}
+  },
+  {
+    "title": "Niko1221/Strata",
+    "link": "https://github.com/Niko1221/Strata",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. Run powerful AI on your own computer. Chat, code and work with images, locally. Models · Install · Hardware · Tools · Help · Support English · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski Free, open source, and yours to r",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.536315+00:00",
+    "details": {}
+  },
+  {
+    "title": "bitcoin/bitcoin",
+    "link": "https://github.com/bitcoin/bitcoin",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Bitcoin Core integration/staging tree https://bitcoincore.org/en/download Bitcoin Core integration/staging tree https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/ . What is Bitcoin Core? Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also inclu",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.541662+00:00",
+    "details": {}
+  },
+  {
+    "title": "andrewyng/openworker",
+    "link": "https://github.com/andrewyng/openworker",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "http://openworker.com OpenWorker A Desktop App for everyday work. A Harness SDK to power your AI ideas. openworker.com · Desktop App · Harness SDK · Issues Use the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK . Bring your choice of cloud or local models. S",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.547393+00:00",
+    "details": {}
+  },
+  {
+    "title": "jundot/omlx",
+    "link": "https://github.com/jundot/omlx",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar https://omlx.ai oMLX LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar. junkim.dot@gmail.com · https://omlx.ai/me Install · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai English · 中文 · 한국어 · 日本",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.553534+00:00",
+    "details": {}
+  },
+  {
+    "title": "Infisical/infisical",
+    "link": "https://github.com/Infisical/infisical",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. https://infisical.com The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform. Community | Infisical Cloud | Self-Hosting | Docs | Website | X | Hiring (Remote/SF) Introduction Infisical is the open source security in",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.559181+00:00",
+    "details": {}
+  },
+  {
+    "title": "debpalash/VoiceStudio",
+    "link": "https://github.com/debpalash/VoiceStudio",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. https://voicestudio.sh VoiceStudio AI voice studio. On your device. Clone, design, dub, dictate, transcribe and narrate in 646 languages. Runs on your laptop, desktop, servers, phone, tablets and more Website · Download · G",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.567160+00:00",
+    "details": {}
+  },
+  {
+    "title": "RinDig/icm-architect",
+    "link": "https://github.com/RinDig/icm-architect",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.572733+00:00",
+    "details": {}
+  },
+  {
+    "title": "unslothai/unsloth",
+    "link": "https://github.com/unslothai/unsloth",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.578621+00:00",
+    "details": {}
+  },
+  {
+    "title": "thesysdev/openui",
+    "link": "https://github.com/thesysdev/openui",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The Open Standard for Generative UI https://www.openui.com OpenUI - The Open Standard for Generative UI OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfac",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.584248+00:00",
+    "details": {}
+  },
+  {
+    "title": "ArnasDon/wacrm",
+    "link": "https://github.com/ArnasDon/wacrm",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. https://wacrm.tech wacrm — open-source WhatsApp CRM Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations on the official WhatsApp Business API. Fork it, brand it, host it. Webs",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:21:49.589730+00:00",
+    "details": {}
+  },
+  {
+    "title": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+    "link": "https://www.techmeme.com/261206/p9#a261206p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Zeynep Tufekci / New York Times : AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &nbsp; &mdash;&nbsp; As I sat in a medical waiting room early Monday morning, I was startled to see the local TV news move from the Thanksgiving parade &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:22:42.776377+00:00",
+    "details": {}
+  },
+  {
+    "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+    "link": "https://www.techmeme.com/261206/p8#a261206p8",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models &nbsp; &mdash;&nbsp; Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:22:42.786314+00:00",
+    "details": {}
+  },
+  {
+    "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+    "link": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "The Hong Kong government reports: The Department of Health announced today (December 6) that it is following up on an internet security incident reported by Hong Kong Baptist Hospital on December 4 involving unauthorised access to personal data on the hospital’s website. Expressing deep concern over the breach, the department immediately launched an investigation. According...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:22:42.792578+00:00",
+    "details": {}
+  },
+  {
+    "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+    "link": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jonas Borchgrevink reports: Data belonging to up to 225,000 patients is affected by a ransomware attack on the Sonnen-Gesundheitszentrum network, Bavarian cybercrime prosecutors said on December 4. Investigators said there were extortion attempts, but they do not yet know who was responsible or whether patient data has been made public, according to a German Press...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-06T18:22:42.799503+00:00",
     "details": {}
   }
 ]
