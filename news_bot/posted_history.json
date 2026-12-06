@@ -625,5 +625,31 @@
     "reliability_level": "🟡",
     "telegram_message_id": 354,
     "telegram_message_url": "https://t.me/Eng_limitless/354"
+  },
+  {
+    "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+    "link": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+    "summary": "نشرت مجموعة الجريمة السيبرانية Daixin بيانات تتضمن نحو 191 ألف سجل طبي وشخصي تابعة لمؤسسة Empath Health للرعاية الصحية في فلوريدا. وأكدت مراجعات مستقلة صحة البيانات المسرّبة على الشبكة المظلمة، في حين تلتزم المؤسسة الصمت ولم تصدر تعليقًا رسميًا بعد.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "empath-health-daixin-data-leak",
+    "event_key": "empath health|2026 12|أمن سيبراني|غير محدد|أمريكا الشمالية",
+    "company_name": "Empath Health",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Empath Health",
+      "Daixin",
+      "تسريب بيانات",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-06T09:36:55.485292+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 355,
+    "telegram_message_url": "https://t.me/Eng_limitless/355"
   }
 ]
