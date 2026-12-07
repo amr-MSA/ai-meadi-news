@@ -1,43 +1,5 @@
 [
   {
-    "title": "Meta introduces specialized versions of its existing models, trained using Muse Wonder, bringing Active Memory and Active Focus to all Muse and Meta AI users (Frederic Lardinois/The New Stack)",
-    "link": "https://www.techmeme.com/261106/p28#a261106p28",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Frederic Lardinois / The New Stack : Meta introduces specialized versions of its existing models, trained using Muse Wonder, bringing Active Memory and Active Focus to all Muse and Meta AI users &nbsp; &mdash;&nbsp; Starting on Friday, everyone using Meta's Muse agent and Meta AI gets new models the company trained using Muse Wonder, its frontier model.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T03:34:41.878853+00:00",
-    "details": {}
-  },
-  {
-    "title": "Six Pallets of NVIDIA Hardware Worth $11.4 Million Stolen on the Way to Texas",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xpqx1p/six_pallets_of_nvidia_hardware_worth_114_million/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "&#32; submitted by &#32; /u/chemist_slime [link] &#32; [comments]",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T03:34:41.892934+00:00",
-    "details": {}
-  },
-  {
     "title": "zed-industries/zed",
     "link": "https://github.com/zed-industries/zed",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11608,6 +11570,139 @@
       "keywords": []
     },
     "rejected_at": "2026-12-07T01:35:08.186665+00:00",
+    "details": {}
+  },
+  {
+    "title": "jesdga95/basalt",
+    "link": "https://github.com/jesdga95/basalt",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Local inference engine optimized for NVIDIA Blackwell https://basalt.jgulfo.com Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next , DeepSeek-V4.1-Flash , Qwen3.8-27B , Qwen4-35B-A3B , Qwen3.6-35B-A3B , Hy4-flash , Inkling 2 Mini , ERNIE-5.5-Flash , Gemma 4 and GLM-5.3-Flash . It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:40:41.041215+00:00",
+    "details": {}
+  },
+  {
+    "title": "BitterSecurity/Decepticon",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose. \"Another AI hacker? Let us guess — it runs nmap and writes a report.\" Open-source CLI demo Install The",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:40:41.068376+00:00",
+    "details": {}
+  },
+  {
+    "title": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+    "link": "https://www.techmeme.com/261207/p24#a261207p24",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Daniel Thomas / Financial Times : The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines &nbsp; &mdash;&nbsp; The technology is leading to faster discoveries for key metals such as copper, lithium and rare earth elements",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:41:40.643632+00:00",
+    "details": {}
+  },
+  {
+    "title": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+    "link": "https://www.techmeme.com/261207/p23#a261207p23",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Sarah Neville / Financial Times : Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI &nbsp; &mdash;&nbsp; Doctors and nurses are increasingly using the technology for diagnosing and treating illness &mdash; but it has limitations",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:41:40.650817+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local",
+    "link": "https://github.com/tonylee2016/guardians_of_the_token",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/tonylee2016/guardians_of_the_token Comments URL: https://news.ycombinator.com/item?id=50792919 Points: 1 # Comments: 0",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:41:40.656311+00:00",
+    "details": {}
+  },
+  {
+    "title": "Sonic Source Code Notes",
+    "link": "https://hiddenpalace.org/Sonic_Source_Code_Notes",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://hiddenpalace.org/Sonic_Source_Code_Notes Comments URL: https://news.ycombinator.com/item?id=50792744 Points: 2 # Comments: 1",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:41:40.660335+00:00",
+    "details": {}
+  },
+  {
+    "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+    "link": "https://databreaches.net/2026/12/06/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Elias Schisgall reports: DeepSeek said it may not release its most advanced artificial intelligence models as open-weight, citing cyber offenses, chemical or biological risks, harmful manipulation, and loss of control. The Chinese AI company outlined its policies around AI risk in a report released this month, saying that if the risks of its most powerful...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T10:41:40.665209+00:00",
     "details": {}
   }
 ]

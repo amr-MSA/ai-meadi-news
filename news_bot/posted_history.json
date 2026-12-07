@@ -1,31 +1,5 @@
 [
   {
-    "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
-    "link": "https://www.techmeme.com/261129/p19#a261129p19",
-    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن شركة Mercor الناشئة والمتخصصة في بيانات الذكاء الاصطناعي تجري محادثات غير معلنة مع شركات ذكاء اصطناعي صينية لتقييم حجم الطلب على خدماتها وبيانات التدريب الخاصة بها، وذلك بالتزامن مع استعداداتها لافتتاح مكتب إقليمي في آسيا بحلول عام 2027.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "mercor-talks-chinese-ai-data-services",
-    "event_key": "mercor|2026 11|ذكاء اصطناعي|غير محدد|أسيا",
-    "company_name": "Mercor",
-    "event_year_month": "2026-11",
-    "news_type": "ذكاء اصطناعي",
-    "product_name": "غير محدد",
-    "region": "أسيا",
-    "keywords": [
-      "Mercor",
-      "ذكاء اصطناعي",
-      "بيانات التدريب",
-      "الصين"
-    ],
-    "month": "2026-11",
-    "posted_at": "2026-11-30T04:55:01.020849+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 339,
-    "telegram_message_url": "https://t.me/Eng_limitless/339"
-  },
-  {
     "title": "New Google Authenticator update locks iOS 27 users out of accounts",
     "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
     "summary": "أطلقت شركة جوجل تحديثًا جديدًا لتطبيق Google Authenticator تسبب في تعطل التطبيق فور تشغيله على هواتف آيفون العاملة بنظام iOS، مما حرم المستخدمين من الوصول إلى رموز المصادقة الثنائية وتسبب في إغلاق دخولهم إلى حساباتهم الإلكترونية.",
