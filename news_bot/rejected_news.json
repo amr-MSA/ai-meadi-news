@@ -1,81 +1,5 @@
 [
   {
-    "title": "Apple says the App Store has over 100K apps built for the iPhone Duo and \"thousands of optimized apps are being added to the store each day\" (Jay Peters/The Verge)",
-    "link": "https://www.techmeme.com/261106/p26#a261106p26",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Jay Peters / The Verge : Apple says the App Store has over 100K apps built for the iPhone Duo and &ldquo;thousands of optimized apps are being added to the store each day&rdquo; &nbsp; &mdash;&nbsp; Even though a lot of apps have been updated for the iPhone Duo, they sometimes still have issues.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T23:52:07.831746+00:00",
-    "details": {}
-  },
-  {
-    "title": "We are cooked. My QFN 3.8 NVFP4 just drew a dog freehand in MS Paint (using new Open WebUI 0.13.0 and Open Terminal 0.17.2)",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xpmvf2/we_are_cooked_my_qfn_38_nvfp4_just_drew_a_dog/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Forget stupid pelican on a bike SVG bullshit. Forget cheating by drawing using Python code. I just loaded up QFN 3.8 in the new Open WebUI 0.13.0 and it just said “hold my beer” and started drawing with the friggin’ mouse coordinates inside a VM. I’m going to print this and hang it on my wall like a proud parent. Seriously tho, this is all possible because of the new Open WebUI 0.13.0 features tha",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T23:52:07.844843+00:00",
-    "details": {}
-  },
-  {
-    "title": "NousResearch/Arete-27B · Hugging Face (Qwen finetune)",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xpmj33/nousresearcharete27b_hugging_face_qwen_finetune/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "https://huggingface.co/bartowski/NousResearch_Arete-27B-GGUF from NousResearch: Arete-27B We post-trained over Alibaba's Qwen3.8-27B to reinforce western values on a Chinese-trained model. We call this new model Arete-27B. Open source models give labs the raw tools to mold intelligence to varied preferences. The values a model ships with should not be the only values its users get to choose from.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T23:52:07.854598+00:00",
-    "details": {}
-  },
-  {
-    "title": "State attorneys general secure up to $10 million and corrective action plan from Perry Johnson companies after 2023 breach",
-    "link": "https://databreaches.net/2026/11/06/state-attorneys-general-secure-up-to-10-million-and-corrective-action-plan-from-perry-johnson-companies-after-2023-breach/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "A press release from NYS Attorney General Letitia James: NEW YORK – New York Attorney General Letitia James and a coalition of three other attorneys general today secured $10 million from Perry Johnson &#38; Associates, Inc. (PJ&#38;A), Perry Johnson, Inc. (PJI), Perry Johnson &#38; Associates Coding, Inc., Perry Johnson &#38; Associates Radiology, Inc., and Medical...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-06T23:52:07.865926+00:00",
-    "details": {}
-  },
-  {
     "title": "Meta introduces specialized versions of its existing models, trained using Muse Wonder, bringing Active Memory and Active Focus to all Muse and Meta AI users (Frederic Lardinois/The New Stack)",
     "link": "https://www.techmeme.com/261106/p28#a261106p28",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11646,6 +11570,44 @@
       "keywords": []
     },
     "rejected_at": "2026-12-06T21:09:47.895384+00:00",
+    "details": {}
+  },
+  {
+    "title": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
+    "link": "https://www.techmeme.com/261206/p15#a261206p15",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Bloomberg : Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on &nbsp; &mdash;&nbsp; Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T01:35:08.180205+00:00",
+    "details": {}
+  },
+  {
+    "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
+    "link": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Nuttapakron Ngamsopa reports: Bangkok Dusit Medical Services Public Company Limited (BDMS) issued a statement on Sunday (December 6, 2026) confirming that some affiliated hospitals had come under cyberattack in recent weeks. The company was responding to posts on several online platforms offering to sell what the sellers claimed was personal data belonging to people who...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-07T01:35:08.186665+00:00",
     "details": {}
   }
 ]
