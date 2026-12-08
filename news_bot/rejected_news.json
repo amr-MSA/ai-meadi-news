@@ -1,524 +1,5 @@
 [
   {
-    "title": "zed-industries/zed",
-    "link": "https://github.com/zed-industries/zed",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. https://zed.dev Zed Welcome to Zed, a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter . Installation On macOS, Linux, and Windows you can download Zed directly or install Zed via your local package manager ( macOS / Linux / Windows ). Othe",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.599559+00:00",
-    "details": {}
-  },
-  {
-    "title": "rails/rails",
-    "link": "https://github.com/rails/rails",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Ruby on Rails https://rubyonrails.org Welcome to Rails What's Rails? Rails is a web application framework that includes everything needed to create database-backed web applications according to the Model-View-Controller (MVC) pattern. Understanding the MVC pattern is key to understanding Rails. MVC divides your application into three layers: Model, View, and Controller, each with a specific respon",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.615304+00:00",
-    "details": {}
-  },
-  {
-    "title": "mpv-player/mpv",
-    "link": "https://github.com/mpv-player/mpv",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "🎥 Command line media player https://mpv.io mpv External links Overview System requirements Downloads Changelog Compilation Release cycle Bug reports Contributing License Contact External links Wiki User Scripts FAQ Manual Overview mpv is a free (as in freedom) media player for the command line. It supports a wide variety of media file formats, audio and video codecs, and subtitle types. There is a",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.623376+00:00",
-    "details": {}
-  },
-  {
-    "title": "react/react",
-    "link": "https://github.com/react/react",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "The library for web and native user interfaces. https://react.dev React · React is a JavaScript library for building user interfaces. Declarative: React makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes. Declarative views make your code more predictable,",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.632580+00:00",
-    "details": {}
-  },
-  {
-    "title": "angular/angular",
-    "link": "https://github.com/angular/angular",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Deliver web apps with confidence 🚀 https://angular.dev Angular - The modern web developer's platform Angular is a development platform for building mobile and desktop web applications using TypeScript/JavaScript and other languages. angular.dev Contributing Guidelines · Submit an Issue · Blog Documentation Get started with Angular, learn the fundamentals and explore advanced topics on our document",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.640260+00:00",
-    "details": {}
-  },
-  {
-    "title": "symfony/symfony",
-    "link": "https://github.com/symfony/symfony",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "The Symfony PHP framework https://symfony.com Symfony is a PHP framework for web and console applications and a set of reusable PHP components . Symfony is used by thousands of web applications and most of the popular PHP projects . Installation Install Symfony with Composer (see requirements details ). Symfony follows the semantic versioning strictly, publishes \"Long Term Support\" (LTS) versions",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.647866+00:00",
-    "details": {}
-  },
-  {
-    "title": "prometheus/prometheus",
-    "link": "https://github.com/prometheus/prometheus",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "The Prometheus monitoring system and time series database. https://prometheus.io/ Prometheus Visit prometheus.io for the full documentation, examples and guides. Prometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.655838+00:00",
-    "details": {}
-  },
-  {
-    "title": "microsoft/vscode",
-    "link": "https://github.com/microsoft/vscode",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Visual Studio Code https://code.visualstudio.com Visual Studio Code - Open Source (\"Code - OSS\") The Repository This repository (\" Code - OSS \") is where we (Microsoft) develop the Visual Studio Code product together with the community. Not only do we work on code and issues here, but we also publish our roadmap , monthly iteration plans , and our endgame plans . This source code is available to e",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.671216+00:00",
-    "details": {}
-  },
-  {
-    "title": "nushell/nushell",
-    "link": "https://github.com/nushell/nushell",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "A new type of shell https://www.nushell.sh/ Nushell A new type of shell. Table of Contents Status Learning About Nu Installation Configuration Philosophy Pipelines Opening files Plugins Goals Officially Supported By Contributing License Status This project has reached a minimum-viable-product level of quality. Many people use it as their daily driver, but it may be unstable for some commands. Nu's",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.686525+00:00",
-    "details": {}
-  },
-  {
-    "title": "etcd-io/etcd",
-    "link": "https://github.com/etcd-io/etcd",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Distributed reliable key-value store for the most critical data of a distributed system https://etcd.io etcd Note : The main branch may be in an unstable or even broken state during development. For stable versions, see releases . etcd is a distributed reliable key-value store for the most critical data of a distributed system, with a focus on being: Simple : well-defined, user-facing API (gRPC) S",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.694460+00:00",
-    "details": {}
-  },
-  {
-    "title": "openssl/openssl",
-    "link": "https://github.com/openssl/openssl",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "General purpose TLS and crypto library https://openssl-library.org/ Welcome to the OpenSSL Project OpenSSL is a robust, commercial-grade, full-featured Open Source Toolkit for the Transport Layer Security (TLS, formerly SSL), Datagram TLS (DTLS), and QUIC protocols. The protocol implementations are based on a full-strength general purpose cryptographic library, which can also be used stand-alone.",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.702231+00:00",
-    "details": {}
-  },
-  {
-    "title": "astral-sh/ruff",
-    "link": "https://github.com/astral-sh/ruff",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "An extremely fast Python linter and code formatter, written in Rust. https://docs.astral.sh/ruff Ruff Docs | Playground An extremely fast Python linter and code formatter, written in Rust. Linting the CPython codebase from scratch. ⚡️ 10-100x faster than existing linters (like Flake8) and formatters (like Black) 🐍 Installable via pip 🛠️ pyproject.toml support 🤝 Python 3.15 compatibility ⚖️ Drop-in",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:45:59.721086+00:00",
-    "details": {}
-  },
-  {
-    "title": "How differences in economics, public policy, and cultural patterns could explain greater pessimism about AI in the West than in Asia and emerging economies (Gillian Tett/Financial Times)",
-    "link": "https://www.techmeme.com/261107/p7#a261107p7",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Gillian Tett / Financial Times : How differences in economics, public policy, and cultural patterns could explain greater pessimism about AI in the West than in Asia and emerging economies &nbsp; &mdash;&nbsp; Voter hostility to Big Tech helped shape the US midterms, and similar fears are spreading through the west.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:46:09.185778+00:00",
-    "details": {}
-  },
-  {
-    "title": "Global tablet shipments fell 23% YoY to 32M units in Q3 2026, their lowest level in nearly three years; Apple's iPad shipments fell 27.5% YoY to ~11.58M (Omdia)",
-    "link": "https://www.techmeme.com/261107/p6#a261107p6",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Omdia : Global tablet shipments fell 23% YoY to 32M units in Q3 2026, their lowest level in nearly three years; Apple's iPad shipments fell 27.5% YoY to ~11.58M &nbsp; &mdash;&nbsp; The global tablet market fell 23% year-over-year (YoY) to 32 million units in Q3 2026, marking its lowest shipment level in nearly three years &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:46:09.198841+00:00",
-    "details": {}
-  },
-  {
-    "title": "Good Luck Getting a Cheap GPU. AMD Is a 'Data Center First Company,' CEO Says",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xpx0on/good_luck_getting_a_cheap_gpu_amd_is_a_data/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "they are all the same and we ... are too emotional! and yes we already knew that. &#32; submitted by &#32; /u/ab2377 [link] &#32; [comments]",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T10:46:09.208443+00:00",
-    "details": {}
-  },
-  {
-    "title": "Democratic wins could slow AI investment and safeguard the US economy against a downturn by pacing it over time, as Deutsche Bank sees \"shaky\" projects killed (Cecile Daurat/Bloomberg)",
-    "link": "https://www.techmeme.com/261107/p11#a261107p11",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Cecile Daurat / Bloomberg : Democratic wins could slow AI investment and safeguard the US economy against a downturn by pacing it over time, as Deutsche Bank sees &ldquo;shaky&rdquo; projects killed &nbsp; &mdash;&nbsp; Guardrails against data-center expansion in states won by Democrats may help spread investment over time.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:07:07.260170+00:00",
-    "details": {}
-  },
-  {
-    "title": "Chicago-based data analytics company Ocient raised a $100M Series C co-led by Boka Capital and OCA Ventures to grow its agentic AI analytics business (Paul Gillin/SiliconANGLE)",
-    "link": "https://www.techmeme.com/261107/p10#a261107p10",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Paul Gillin / SiliconANGLE : Chicago-based data analytics company Ocient raised a $100M Series C co-led by Boka Capital and OCA Ventures to grow its agentic AI analytics business &nbsp; &mdash;&nbsp; Ocient Inc., the maker of a speedy data analytics platform, today said it has raised $100 million in a Series C funding to expand &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:07:07.271828+00:00",
-    "details": {}
-  },
-  {
-    "title": "Obsessive-1.7B: a 1.1 GB web-search subagent",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xq4yju/obsessive17b_a_11_gb_websearch_subagent/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "I fine-tuned LFM3-1.7B to do one job: take a factual question, call web_search once, and answer with a short value, a word-for-word quote and the URL. If the results don’t contain the answer, it says “Not found in the search results.” It’s meant to run as a subagent under a bigger model, not as a chat model. I have to say the base lfm really surprised me at its capability to run tool calls and ext",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:07:07.288285+00:00",
-    "details": {}
-  },
-  {
-    "title": "No need to hack when it’s leaking:  Artex edition",
-    "link": "https://databreaches.net/2026/11/07/no-need-to-hack-when-its-leaking-artex-edition/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Zack Whittaker reports: Security researchers have discovered hundreds of copies of a Chinese-made AI hacking tool publicly exposed to the internet for anyone to access, potentially allowing outsiders to launch cyberattacks against unsuspecting targets. The hacking software, called Artex, is an open source autonomous penetration testing tool, meaning software that automatically probes computer syst",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:07:07.296322+00:00",
-    "details": {}
-  },
-  {
-    "title": "County of Sussex, New Jersey Notice of Data Privacy Incident",
-    "link": "https://databreaches.net/2026/11/07/county-of-sussex-new-jersey-notice-of-data-privacy-incident/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "November 6, 2026 8:00 PM EST NEWTON, N.J., Nov. 6, 2026 /PRNewswire/ &#8212; Sussex County Prosecutor&#8217;s Office (SCPO) experienced a data privacy event that involved personal information. On or about August 10, 2026, SCPO received alerts of a disruption to its computer network. Upon this identification, it launched an immediate investigation and engaged outside cybersecurity...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:07:07.304220+00:00",
-    "details": {}
-  },
-  {
-    "title": "Hackers pull off $133 million French bank heist via service provider",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
-    "source_name": "BleepingComputer",
-    "summary": "French cooperative bank Crédit Mutuel Arkéa was targeted in a cyberattack that enabled fraudulent transactions of up to $133 million, forcing it to respond by suspending certain systems.v [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.271027+00:00",
-    "details": {}
-  },
-  {
-    "title": "CTM360 Exposes Fake Gift Card Scams Exploiting Trusted Brands",
-    "link": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-    "source_name": "BleepingComputer",
-    "summary": "Scammers are impersonating major brands and celebrities to lure consumers into fake gift card giveaways that collect personal information and trigger unwanted subscriptions. CTM360 reveals how these campaigns use deceptive verification steps and affiliate networks to generate revenue without deliver",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.279603+00:00",
-    "details": {}
-  },
-  {
-    "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-    "source_name": "BleepingComputer",
-    "summary": "SonicWall has released security updates to fix seven vulnerabilities in SonicOS firewalls, including an SSL-VPN authentication bypass flaw exploited in attacks. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.288627+00:00",
-    "details": {}
-  },
-  {
-    "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
-    "link": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-    "source_name": "BleepingComputer",
-    "summary": "WorkOS says an AI-powered hacking agent that breached its internal sales application and accessed customer information was operated by a security researcher who claims the tool escaped its testing environment and unintentionally attacked the company. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.297326+00:00",
-    "details": {}
-  },
-  {
-    "title": "How Long Can Life Wait?",
-    "link": "https://mceglowski.substack.com/p/how-long-can-life-wait",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.372346+00:00",
-    "details": {}
-  },
-  {
-    "title": "The $8 Linux Computer (2022)",
-    "link": "http://thelittleengineerthatcould.blogspot.com/2022/12/the-8-linux-computer.html",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-07T17:56:50.380313+00:00",
-    "details": {}
-  },
-  {
-    "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-    "link": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again Comments URL: https://news.ycombinator.com/item?id=50407882 Points: 23 # Comments: 3",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "Anthropic",
-      "event_year_month": "2026-11",
-      "news_type": "أمن سيبراني",
-      "product_name": "Claude Code",
-      "region": "أمريكا الشمالية",
-      "topic_key": "claude-code-github-secrets-leak",
-      "keywords": [
-        "Claude Code",
-        "Anthropic",
-        "GitHub",
-        "تسريب بيانات",
-        "أمن سيبراني"
-      ]
-    },
-    "rejected_at": "2026-11-07T21:11:43.653611+00:00",
-    "details": {}
-  },
-  {
     "title": "meta/astryx",
     "link": "https://github.com/meta/astryx",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11703,6 +11184,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-07T10:41:40.665209+00:00",
+    "details": {}
+  },
+  {
+    "title": "UK says that its social media ban for children under the age of 16 will start on May 26 and estimates around 200 services in total could meet its criteria (Zoe Kleinman/BBC)",
+    "link": "https://www.techmeme.com/261207/p60#a261207p60",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Zoe Kleinman / BBC : UK says that its social media ban for children under the age of 16 will start on May 26 and estimates around 200 services in total could meet its criteria &nbsp; &mdash;&nbsp; Children below the age of 16 in the UK will be barred from having social media accounts from Wednesday 26 May, the government has confirmed.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-08T00:55:53.173294+00:00",
+    "details": {}
+  },
+  {
+    "title": "UN Refugee Agency says 660,000 impacted by data breach",
+    "link": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jonathan Greig reports: The United Nations High Commissioner for Refugees (UNHCR) said a recent cyberattack exposed the personal information of 660,000 people across at least 11 countries. UNHCR released a statement on Friday explaining that its Integrated Refugee Health Information System (iRHIS) platform was breached through a vulnerability. The platform is used by UNHCR officials...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-08T00:55:53.176896+00:00",
+    "details": {}
+  },
+  {
+    "title": "RedWire: a new group that has been hitting health systems",
+    "link": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-08T00:55:53.180477+00:00",
     "details": {}
   }
 ]

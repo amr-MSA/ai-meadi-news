@@ -636,5 +636,41 @@
     "reliability_level": "🟡",
     "telegram_message_id": 358,
     "telegram_message_url": "https://t.me/Eng_limitless/358"
+  },
+  {
+    "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+    "link": "https://www.techmeme.com/261207/p61#a261207p61",
+    "summary": "كشفت مصادر لصحيفة نيويورك تايمز أن الخلل التشفيري الذي اكتشفته أنثروبيك في أكتوبر وأعادت أوبن إيه آي إنتاجه في نوفمبر يستهدف تشفير المنحنيات الإهليلجية (ECC) المستعمل على نطاق واسع عبر الإنترنت، مما أثار إنذارات ومخاوف أمنية جادة لدى وكالة الأمن القومي الأمريكية (NSA).",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "anthropic-openai-elliptic-curve-cryptography-nsa",
+    "event_key": "anthropic|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
+    "company_name": "Anthropic",
+    "event_year_month": "2026-12",
+    "news_type": "ذكاء اصطناعي",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Anthropic",
+      "OpenAI",
+      "Cryptography",
+      "ECC",
+      "NSA"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-08T00:55:53.165988+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 361,
+    "telegram_message_url": "https://t.me/Eng_limitless/361",
+    "is_update": true,
+    "updates_event_key": "anthropic|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
+    "update_summary": "تفاصيل جديدة تكشف أن الخلل يتعلق بتشفير المنحنيات الإهليلجية وكان سببًا في استنفار أمني لدى وكالة الأمن القومي الأمريكية.",
+    "new_facts": [
+      "الضعف التشفيري المُكتشف يتركز تحديدًا في خوارزميات تشفير المنحنيات الإهليلجية (Elliptic Curve Cryptography).",
+      "اكتشفت أنثروبيك الخلل في شهر أكتوبر 2026 ونجحت أوبن إيه آي في محاكاته وتأكيده خلال نوفمبر.",
+      "النتائج أثارت قلقًا ومخاوف أمنية رفيعة المستوى داخل وكالة الأمن القومي الأمريكية (NSA) والإدارة الأمريكية."
+    ],
+    "supersedes_posted_at": "2026-12-02T11:52:08.873263+00:00"
   }
 ]
