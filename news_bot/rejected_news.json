@@ -11565,5 +11565,119 @@
     },
     "rejected_at": "2026-12-08T23:55:02.177061+00:00",
     "details": {}
+  },
+  {
+    "title": "Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 (Aoyon Ashraf/CoinDesk)",
+    "link": "https://www.techmeme.com/261208/p61#a261208p61",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Aoyon Ashraf / CoinDesk : Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 &nbsp; &mdash;&nbsp; GameStop (GME) sold $328.7 million worth of bitcoin during the quarter ended Oct. 31, exiting its cryptocurrency holdings less &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.492818+00:00",
+    "details": {}
+  },
+  {
+    "title": "The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood (Elizabeth Dias/New York Times)",
+    "link": "https://www.techmeme.com/261208/p60#a261208p60",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Elizabeth Dias / New York Times : The Faith Family Technology Network releases a statement signed by 150+ Christian leaders, academics, and others opposing AI agents' legal and moral personhood &nbsp; &mdash;&nbsp; Christians across traditions and political leanings are joining forces to defend humanity from A.I.'s potential threats &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.500038+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",
+    "link": "https://cloud.hemmingway.io/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://cloud.hemmingway.io/ Comments URL: https://news.ycombinator.com/item?id=50816693 Points: 1 # Comments: 1",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.505570+00:00",
+    "details": {}
+  },
+  {
+    "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
+    "link": "https://jaz-lang.ai/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://jaz-lang.ai/ Comments URL: https://news.ycombinator.com/item?id=50816454 Points: 2 # Comments: 0",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.510637+00:00",
+    "details": {}
+  },
+  {
+    "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+    "link": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Alexander Martin reports: A private clinic in Paris has canceled two days of surgeries and is transferring patients requiring urgent operations to other facilities following a reported ransomware attack. Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled, although consultations were still going ahead. The...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.515714+00:00",
+    "details": {}
+  },
+  {
+    "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
+    "link": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Graham Cluley reports: Inmates held in several US county jails have found themselves the unwitting recipients of bomb threats, after a hacking group linked to Iran targeted their tablet devices. The Handala Team hacking group, which security researchers and US government have previously linked to Iran&#8217;s Ministry of Intelligence and Security, emailed journalists at Reuters...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T00:25:23.520617+00:00",
+    "details": {}
   }
 ]
