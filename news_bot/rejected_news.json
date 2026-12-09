@@ -1,62 +1,5 @@
 [
   {
-    "title": "How Sequoia's Alfred Lin and Pat Grady erased Roelof Botha's legacy, halving GPs and unwinding his fund; sources say he joined SpaceX's board behind their backs (Financial Times)",
-    "link": "https://www.techmeme.com/261108/p18#a261108p18",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Financial Times : How Sequoia's Alfred Lin and Pat Grady erased Roelof Botha's legacy, halving GPs and unwinding his fund; sources say he joined SpaceX's board behind their backs &nbsp; &mdash;&nbsp; Closures of London office and permanent capital fund mark latest efforts to streamline Silicon Valley VC firm",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-09T01:17:48.750905+00:00",
-    "details": {}
-  },
-  {
-    "title": "Google rolls out a Googlebook update that frees up 3GB-6GB of RAM via on-device AI optimizations, reduces Chrome crashes, patches ~60 Android flaws, and more (Jay Bonggolto/Android Central)",
-    "link": "https://www.techmeme.com/261109/p4#a261109p4",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Jay Bonggolto / Android Central : Google rolls out a Googlebook update that frees up 3GB-6GB of RAM via on-device AI optimizations, reduces Chrome crashes, patches ~60 Android flaws, and more &nbsp; &mdash;&nbsp; Google's latest Googlebook update frees up to 6GB of RAM and fixes Chrome crashes. &hellip; Google is rolling out its November update for Googlebook &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-09T08:49:24.377729+00:00",
-    "details": {}
-  },
-  {
-    "title": "Joined the 4x R9700 Club | Initial Benchmarks for QFN 3.8 Below",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xrcia4/joined_the_4x_r9700_club_initial_benchmarks_for/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Posted this on the r/R9700 subreddit as well, but figured I'd share my initial findings here. tl;dr - One user writes at about 190 tok/s. Prefill runs at about 6,800 tok/s total no matter how many users there are. Agent follow-ups start in 0.2 to 2.5 s and write at 80 to 225 tok/s per user, even with 8 users at 128K context each. The worst case, 8 users each sending a fresh 128K prompt at the same",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-09T08:49:24.392667+00:00",
-    "details": {}
-  },
-  {
     "title": "Anthropic prices Fable 5.2 and Mythos 5.2 at $8/1M input and $40/1M output tokens, down 20% from 5.1; fast mode costs $16/1M input and $80/1M output tokens (Frederic Lardinois/The New Stack)",
     "link": "https://www.techmeme.com/261109/p40#a261109p40",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11678,6 +11621,139 @@
       "keywords": []
     },
     "rejected_at": "2026-12-09T00:25:23.520617+00:00",
+    "details": {}
+  },
+  {
+    "title": "hindsightai/hindsight",
+    "link": "https://github.com/hindsightai/hindsight",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember. It eliminates t",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.047316+00:00",
+    "details": {}
+  },
+  {
+    "title": "mksglu/context-mode",
+    "link": "https://github.com/mksglu/context-mode",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps a",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.057350+00:00",
+    "details": {}
+  },
+  {
+    "title": "PurpleDoubleD/locally-uncensored",
+    "link": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. https://locallyuncensored.com Locally Uncensored The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go. Free and open source. In loc",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.062331+00:00",
+    "details": {}
+  },
+  {
+    "title": "langbot-app/LangBot",
+    "link": "https://github.com/langbot-app/LangBot",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow https://space.langbot.app/cloud Production-grade platform",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.066628+00:00",
+    "details": {}
+  },
+  {
+    "title": "ethanplusai/sellbird",
+    "link": "https://github.com/ethanplusai/sellbird",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. https://sellbird.ai The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan. Sellbird finds companies that need what you sell, finds the pers",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.071051+00:00",
+    "details": {}
+  },
+  {
+    "title": "XiaomingX/ai-money-maker-handbook",
+    "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. https://mp.jobleap4u.com/ 兼职赚钱方案博物馆 贡献方式 欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。 贡献方法 欢迎投稿，推荐或自荐文章/软件/资源，请 提交 issue 。 AI副业赚钱资讯合集 这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。 如何开始",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:32.079331+00:00",
+    "details": {}
+  },
+  {
+    "title": "Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee (Deborah Sophia/Reuters)",
+    "link": "https://www.techmeme.com/261209/p28#a261209p28",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Deborah Sophia / Reuters : Megaspeed says Chinese businessman Shuwei Shao, whom the DOJ accused of working with the company to divert Nvidia servers to China, has never been an employee &nbsp; &mdash;&nbsp; Megaspeed on Wednesday said Chinese businessman Shuwei Shao, whom the US Justice Department has accused of working with the Singaporean firm &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-09T13:52:53.273636+00:00",
     "details": {}
   }
 ]
