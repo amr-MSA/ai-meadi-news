@@ -11394,5 +11394,100 @@
     },
     "rejected_at": "2026-12-10T03:55:56.401810+00:00",
     "details": {}
+  },
+  {
+    "title": "NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% (Keira Wright/Bloomberg)",
+    "link": "https://www.techmeme.com/261209/p63#a261209p63",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Keira Wright / Bloomberg : NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% &nbsp; &mdash;&nbsp; Nextdc Ltd. said it's open to a takeover and is in talks with potential bidders after Goodman Group and Digital Realty Trust Inc. increased &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-10T04:47:47.523104+00:00",
+    "details": {}
+  },
+  {
+    "title": "Productive Friction: Keep Learning When Agents Write the Code",
+    "link": "https://thelastsoftwareengineer.substack.com/p/productive-friction-keep-learning",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://thelastsoftwareengineer.substack.com/p/productive-friction-keep-learning Comments URL: https://news.ycombinator.com/item?id=50833137 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-10T04:47:47.527721+00:00",
+    "details": {}
+  },
+  {
+    "title": "I Built Claude Code. Here's Where I Think A.I. Is Headed",
+    "link": "https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://www.nytimes.com/2026/12/09/special-series/boris-cherny-future-claude.html Comments URL: https://news.ycombinator.com/item?id=50832138 Points: 4 # Comments: 1",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-10T04:47:47.532612+00:00",
+    "details": {}
+  },
+  {
+    "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
+    "link": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Geoff Mulvihill reports: Cyberattacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an affected state, who was not authorized to speak publicly about the situation, said the U.S. Labor Department...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-10T04:47:47.538064+00:00",
+    "details": {}
+  },
+  {
+    "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+    "link": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-10T04:47:47.543263+00:00",
+    "details": {}
   }
 ]

@@ -776,5 +776,40 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Researchers say attackers are exploiting NemesIIS, a critical Microsoft IIS flaw disclosed Tuesday; Huntress: 1,500+ servers at 1,400+ orgs have been impacted (David Jones/Cybersecurity Dive)",
+    "link": "https://www.techmeme.com/261209/p64#a261209p64",
+    "summary": "كشف باحثون أمنيون وشركة Huntress للأمن السيبراني عن بدء استغلال ثغرة NemesIIS الحرجة في خوادم Microsoft IIS بشكل فعلي في الهجمات السيبرانية. ورصدت التقرير تعرض أكثر من 1500 خادم في أكثر من 1400 مؤسسة للاختراق، وسط تحذيرات من استهداف المهاجمين لسرقة أسرار الأنظمة والبيانات الحساسة.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "microsoft-iis-nemesiis-vulnerability",
+    "event_key": "microsoft|2026 12|أمن سيبراني|microsoft iis|عالمي",
+    "company_name": "Microsoft",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "Microsoft IIS",
+    "region": "عالمي",
+    "keywords": [
+      "NemesIIS",
+      "Microsoft IIS",
+      "Huntress",
+      "أمن سيبراني",
+      "استغلال ثغرة"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-10T04:47:47.509137+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 367,
+    "telegram_message_url": "https://t.me/Eng_limitless/367",
+    "is_update": true,
+    "updates_event_key": "microsoft|2026 12|أمن سيبراني|microsoft iis|عالمي",
+    "update_summary": "تأكيد بدء الاستغلال الفعلي لثغرة NemesIIS في خوادم Microsoft IIS وتضرر أكثر من 1500 خادم.",
+    "new_facts": [
+      "رصد استغلال فعلي وميداني لثغرة NemesIIS الحرجة في هجمات سيبرانية نشطة.",
+      "تأثر أكثر من 1500 خادم تابعة لأكثر من 1400 مؤسسة وفق شركة Huntress الألمانية للأمن السيبراني."
+    ],
+    "supersedes_posted_at": "2026-12-10T03:55:56.340239+00:00"
   }
 ]
