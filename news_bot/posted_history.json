@@ -811,5 +811,31 @@
       "تأثر أكثر من 1500 خادم تابعة لأكثر من 1400 مؤسسة وفق شركة Huntress الألمانية للأمن السيبراني."
     ],
     "supersedes_posted_at": "2026-12-10T03:55:56.340239+00:00"
+  },
+  {
+    "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+    "link": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+    "summary": "كشف عضو بارز في الكونغرس الأمريكي أن الاختراق السيبراني الذي استهدف مكتب التحقيقات الفيدرالي (FBI) طال البيانات الشخصية وتصاريح أمنية لأكثر من 100 ألف شخص. وأوضح التقرير أن البيانات المسرّبة تتجاوز الموظفين الحاليين والسابقين للوكالة لتشمل قضاة فيدراليين وموظفين في البيت الأبيض والكونغرس.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "fbi-data-breach-lawmaker-disclosure",
+    "event_key": "fbi|2026 12|أمن سيبراني|غير محدد|أمريكا الشمالية",
+    "company_name": "FBI",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "FBI",
+      "أمن سيبراني",
+      "اختراق",
+      "تسريب بيانات"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-10T21:34:07.316672+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 368,
+    "telegram_message_url": "https://t.me/Eng_limitless/368"
   }
 ]
