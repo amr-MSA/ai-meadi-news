@@ -1,31 +1,5 @@
 [
   {
-    "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
-    "link": "https://www.techmeme.com/261204/p4#a261204p4",
-    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن شركة تيروولف تسعى للحصول على تمويل ديون بقيمة 5 مليارات دولار بقيادة مورغان ستانلي، بالإضافة إلى التزام بمليار دولار من رأس المال، لتمويل إنشاء مركز بيانات بقدرة 401 ميغاوات في ولاية كنتاكي مُؤجَّر لشركة الذكاء الاصطناعي أنثروبيك بعقد مدته 20 عاماً.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "terawulf-anthropic-kentucky-data-center",
-    "event_key": "terawulf|2026 12|سحابة ومراكز بيانات|غير محدد|أمريكا الشمالية",
-    "company_name": "TeraWulf",
-    "event_year_month": "2026-12",
-    "news_type": "سحابة ومراكز بيانات",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "TeraWulf",
-      "Anthropic",
-      "Morgan Stanley",
-      "Data Center"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-04T07:02:01.701209+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 348,
-    "telegram_message_url": "https://t.me/Eng_limitless/348"
-  },
-  {
     "title": "Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)",
     "link": "https://www.techmeme.com/261204/p19#a261204p19",
     "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن منصة يوتيوب تجري محادثات غير معلنة لإتاحة بيع مساحاتها الإعلانية عبر منصات تقنية إعلانية خارجية مثل Yahoo وThe Trade Desk، وذلك بحلول الربع الأول. وتأتي هذه الخطوة في ظل تباطؤ نمو الإعلانات، وتمثل تحولاً بارزاً عن سياسة الشركة الممتدة لأكثر من عقد والتي كانت تفرض استخدام أدوات جوجل حصراً لشراء وإدارة الإعلانات.",
@@ -920,5 +894,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
+    "link": "https://www.techmeme.com/261211/p4#a261211p4",
+    "summary": "كشفت تقارير صحفية نقلاً عن وكالة رويترز أن شركة OpenAI أسست شركة فرعية متخصصة في إدارة سلاسل الإمداد في مدينة شانغهاي، لتكون أول كيان تابع لها في البر الرئيسي للصين. وتأتي هذه الخطوة في إطار خطط مطورة نموذج ChatGPT للتوسع في مجال تطوير وإنتاج الأجهزة الإلكترونية الاستهلاكية.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "openai-shanghai-supply-chain-subsidiary",
+    "event_key": "openai|2026 12|أعمال وتقنية|غير محدد|آسيا",
+    "company_name": "OpenAI",
+    "event_year_month": "2026-12",
+    "news_type": "أعمال وتقنية",
+    "product_name": "غير محدد",
+    "region": "آسيا",
+    "keywords": [
+      "OpenAI",
+      "الصين",
+      "شانغهاي",
+      "سلاسل الإمداد",
+      "أجهزة استهلاكية"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-11T11:15:28.082223+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 371,
+    "telegram_message_url": "https://t.me/Eng_limitless/371"
   }
 ]

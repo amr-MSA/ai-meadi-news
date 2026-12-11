@@ -1,62 +1,5 @@
 [
   {
-    "title": "addyosmani/agent-skills",
-    "link": "https://github.com/addyosmani/agent-skills",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Production-grade engineering skills for AI coding agents. https://skills.addy.ie Agent Skills Production-grade engineering skills for AI coding agents. Skills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development. DEFINE PLAN BUILD VERIFY REVIEW SHIP ┌",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-11T08:34:29.415299+00:00",
-    "details": {}
-  },
-  {
-    "title": "we-promise/sure",
-    "link": "https://github.com/we-promise/sure",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "The personal finance app for everyone (by everyone) https://sure.am Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Sure: The personal finance app for everyone Get involved: Discord • Website • Issues Important This repository is a community fork of the now-abandoned Maybe Finance project. Learn more in their final release doc. Backstory The Maybe Finance (archived/abandoned re",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-11T08:34:29.439278+00:00",
-    "details": {}
-  },
-  {
-    "title": "tokio-rs/topcoat",
-    "link": "https://github.com/tokio-rs/topcoat",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "A batteries-included framework for building web apps The full full-stack framework for Rust Topcoat is a modular, batteries-included Rust framework for building full-stack apps. It prioritizes simplicity and productivity. See Learn Topcoat to get started, or the Roadmap for what's coming next. Early-stage and experimental. Expect breaking changes. use topcoat::{ Result, context::Cx, router::{modul",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-11T08:34:29.471560+00:00",
-    "details": {}
-  },
-  {
     "title": "Sources: self-driving simulation software maker Applied Intuition is in talks to raise at least $1.5B led by General Catalyst at a ~$30B pre-money valuation (Bloomberg)",
     "link": "https://www.techmeme.com/261111/p36#a261111p36",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11621,6 +11564,44 @@
       "keywords": []
     },
     "rejected_at": "2026-12-11T06:24:03.908277+00:00",
+    "details": {}
+  },
+  {
+    "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+    "link": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-11T11:14:28.342134+00:00",
+    "details": {}
+  },
+  {
+    "title": "TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia)",
+    "link": "https://www.techmeme.com/261211/p3#a261211p3",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Cheng Ting-Fang / Nikkei Asia : TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area &nbsp; &mdash;&nbsp; PHOENIX, Arizona &mdash; Jenny Huang worked as a display industry engineer in Taiwan before quitting to move to Arizona in early 2023 &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-11T11:15:28.098132+00:00",
     "details": {}
   }
 ]
