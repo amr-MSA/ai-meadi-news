@@ -1,30 +1,5 @@
 [
   {
-    "title": "Sources: the Commerce Department is finalizing a semiconductor control update that would prevent remote access and chip smuggling into China via data centers (Leo Schwartz/The Information)",
-    "link": "https://www.techmeme.com/261111/p53#a261111p53",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Leo Schwartz / The Information : Sources: the Commerce Department is finalizing a semiconductor control update that would prevent remote access and chip smuggling into China via data centers &nbsp; &mdash;&nbsp; The Commerce Department is finalizing a long-awaited rule that will prevent Chinese AI firms from remotely accessing advanced AI &hellip;",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "2026-11",
-      "news_type": "أجهزة وعتاد",
-      "product_name": "غير محدد",
-      "region": "أمريكا الشمالية",
-      "topic_key": "us-commerce-dept-ai-chip-remote-access-controls",
-      "keywords": [
-        "وزارة التجارة الأمريكية",
-        "رقائق الذكاء الاصطناعي",
-        "الصين",
-        "مراكز البيانات",
-        "الوصول عن بعد"
-      ]
-    },
-    "rejected_at": "2026-11-12T04:44:05.417928+00:00",
-    "details": {}
-  },
-  {
     "title": "GoogleChrome/modern-web-guidance-src",
     "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11374,6 +11349,253 @@
       "keywords": []
     },
     "rejected_at": "2026-12-12T04:41:54.890252+00:00",
+    "details": {}
+  },
+  {
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "source_name": "BleepingComputer",
+    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:20:54.901075+00:00",
+    "details": {}
+  },
+  {
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "source_name": "BleepingComputer",
+    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.009957+00:00",
+    "details": {}
+  },
+  {
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "source_name": "BleepingComputer",
+    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.015349+00:00",
+    "details": {}
+  },
+  {
+    "title": "Czech government shuts down IT systems to contain cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "source_name": "BleepingComputer",
+    "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.020571+00:00",
+    "details": {}
+  },
+  {
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "source_name": "BleepingComputer",
+    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.025936+00:00",
+    "details": {}
+  },
+  {
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "source_name": "BleepingComputer",
+    "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.031520+00:00",
+    "details": {}
+  },
+  {
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "source_name": "BleepingComputer",
+    "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.037041+00:00",
+    "details": {}
+  },
+  {
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "source_name": "BleepingComputer",
+    "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.042825+00:00",
+    "details": {}
+  },
+  {
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "source_name": "BleepingComputer",
+    "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.048333+00:00",
+    "details": {}
+  },
+  {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source_name": "BleepingComputer",
+    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.054188+00:00",
+    "details": {}
+  },
+  {
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "source_name": "BleepingComputer",
+    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.059399+00:00",
+    "details": {}
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.074345+00:00",
+    "details": {}
+  },
+  {
+    "title": "Cosmopolitan v5.0",
+    "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-12T06:21:20.078798+00:00",
     "details": {}
   }
 ]
