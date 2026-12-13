@@ -1,32 +1,5 @@
 [
   {
-    "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
-    "link": "https://www.techmeme.com/261205/p14#a261205p14",
-    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن مجموعة سوفت بنك استحوذت سراً خلال هذا العام على الذراع الأمريكية لشركة مراكز البيانات SkyVault AI، لكنها سارعت إلى التخلي عنها وتصفيتها لاحقاً بعد تصاعد المخاوف والتحفظات بشأن ارتباطاتها بشركة Megaspeed.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "softbank-skyvault-ai-divestment-megaspeed",
-    "event_key": "softbank|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
-    "company_name": "SoftBank",
-    "event_year_month": "2026-12",
-    "news_type": "ذكاء اصطناعي",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "SoftBank",
-      "SkyVault AI",
-      "Megaspeed",
-      "Data Center",
-      "Acquisition"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-06T01:20:30.540847+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 354,
-    "telegram_message_url": "https://t.me/Eng_limitless/354"
-  },
-  {
     "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
     "link": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
     "summary": "نشرت مجموعة الجريمة السيبرانية Daixin بيانات تتضمن نحو 191 ألف سجل طبي وشخصي تابعة لمؤسسة Empath Health للرعاية الصحية في فلوريدا. وأكدت مراجعات مستقلة صحة البيانات المسرّبة على الشبكة المظلمة، في حين تلتزم المؤسسة الصمت ولم تصدر تعليقًا رسميًا بعد.",
