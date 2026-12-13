@@ -830,5 +830,30 @@
     "reliability_level": "🟢",
     "telegram_message_id": 375,
     "telegram_message_url": "https://t.me/Eng_limitless/375"
+  },
+  {
+    "title": "EVE Online data breach exposes players’ real-world identities",
+    "link": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+    "summary": "تعرضت لعبة EVE Online لاختراق أمني أدى إلى كشف بيانات تسمح بربط شخصيات اللاعبين داخل اللعبة بهوياتهم في العالم الحقيقي. وشملت البيانات المسرّبة عناوين البريد الإلكتروني وأسماء المستخدمين والأسماء الكاملة وتواريخ الميلاد، بينما لم يشمل الخرق كلمات المرور أو معلومات الدفع المالي.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "eve-online-data-breach",
+    "event_key": "fenris creations|2026 12|أمن سيبراني|eve online|عالمي",
+    "company_name": "Fenris Creations",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "EVE Online",
+    "region": "عالمي",
+    "keywords": [
+      "EVE Online",
+      "تسريب بيانات",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-13T09:22:24.038256+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 376,
+    "telegram_message_url": "https://t.me/Eng_limitless/376"
   }
 ]

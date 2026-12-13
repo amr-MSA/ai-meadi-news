@@ -11421,5 +11421,43 @@
     },
     "rejected_at": "2026-12-13T05:01:43.821217+00:00",
     "details": {}
+  },
+  {
+    "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
+    "link": "https://www.techmeme.com/261213/p10#a261213p10",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running &nbsp; &mdash;&nbsp; Fully automated setups would conduct experiments from A to Z &mdash; designing, executing, analyzing, then planning the next round &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-13T09:22:24.050284+00:00",
+    "details": {}
+  },
+  {
+    "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
+    "link": "https://www.techmeme.com/261213/p9#a261213p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "TechNode : China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A &nbsp; &mdash;&nbsp; Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-13T09:22:24.059480+00:00",
+    "details": {}
   }
 ]
