@@ -1,562 +1,5 @@
 [
   {
-    "title": "pookjw/HermesEnabler",
-    "link": "https://github.com/pookjw/HermesEnabler",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Enable Hermès Watch Faces on any Apple Watch devices HermesEnabler 2 English · Tiếng Việt · 한국어 · 简体中文 · 繁體中文 · 日本語 · Español · Français · Deutsch · Português Supported only on watchOS 27.0 through 27.3 beta 1. Installation macOS On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode. Either way, the iPhone must be paired with the target Apple Watch, and the",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T11:40:49.384367+00:00",
-    "details": {}
-  },
-  {
-    "title": "QwenLM/qwen-code",
-    "link": "https://github.com/QwenLM/qwen-code",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "An open-source AI coding agent that lives in your terminal. https://qwenlm.github.io/qwen-code-docs/en/users/overview The open-source AI coding agent for your terminal, editor, desktop, browser, and chat. 中文 | Deutsch | français | 日本語 | Русский | Português (Brasil) | 한국어 Qwen Code 1.0 Preview Qwen Code 1.0 Preview brings together the agent harness capabilities of Qoder and Qwen Code in an open-sou",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T11:40:49.396578+00:00",
-    "details": {}
-  },
-  {
-    "title": "ashhart/TensorFold",
-    "link": "https://github.com/ashhart/TensorFold",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "LLM Inference Engine for Metal, CUDA and Vulkan. https://tensorfold.dev TensorFold TensorFold serves language models from a Zig binary on Apple Silicon and NVIDIA GPUs. The engine reads checkpoints, tokenizes requests and runs Metal or CUDA kernels directly. Serving needs no Python or MLX installation. Building with a coding agent? Have it load the contributor skill before it writes any code. Cont",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T11:40:49.403967+00:00",
-    "details": {}
-  },
-  {
-    "title": "Alishahryar1/free-claude-code",
-    "link": "https://github.com/Alishahryar1/free-claude-code",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Quick Start · Providers · Clients · Integrations · Manage Independent open-source project. Not affiliated with or",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T11:40:49.430204+00:00",
-    "details": {}
-  },
-  {
-    "title": "ggml-org/llama.cpp",
-    "link": "https://github.com/ggml-org/llama.cpp",
-    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
-    "summary": "LLM inference in C/C++ https://llama.app llama.cpp LLM inference in C/C++ ggml / ops / maintainer PRs / dev stats / lib llama API / llama-server REST API Quick start A few options to get llama.cpp installed on your machine: # curl curl -LsSf https://llama.app/install.sh | sh # powershell irm https://llama.app/install.ps1 | iex Visit https://llama.app and follow the instructions Run with Docker - s",
-    "reason": "لا يوجد تاريخ موثوق",
-    "rejection_stage": "fetch",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T11:40:49.436466+00:00",
-    "details": {}
-  },
-  {
-    "title": "A review of Chinese contracts, disclosures, and other documents identifies $3.2B+ in compute projects built or planned around Nvidia GPUs restricted by the US (Eduardo Baptista/Reuters)",
-    "link": "https://www.techmeme.com/261113/p7#a261113p7",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Eduardo Baptista / Reuters : A review of Chinese contracts, disclosures, and other documents identifies $3.2B+ in compute projects built or planned around Nvidia GPUs restricted by the US &nbsp; &mdash;&nbsp; Nvidia has said US export controls have effectively shut it out of China's AI data-centre market, but a Reuters review has identified &hellip;",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "Nvidia",
-      "event_year_month": "2026-11",
-      "news_type": "أجهزة وعتاد",
-      "product_name": "Nvidia AI Chips",
-      "region": "آسيا",
-      "topic_key": "china-restricted-nvidia-gpu-projects",
-      "keywords": [
-        "Nvidia",
-        "China",
-        "GPUs",
-        "Export Controls",
-        "AI Compute"
-      ]
-    },
-    "rejected_at": "2026-11-13T11:41:22.624618+00:00",
-    "details": {}
-  },
-  {
-    "title": "Some in China question the timing of reports on the relationship between Jensen Huang and Alice Huang; Trump is set to meet Xi Jinping in Shenzhen next week (Mithil Aggarwal/NBC News)",
-    "link": "https://www.techmeme.com/261113/p22#a261113p22",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Mithil Aggarwal / NBC News : Some in China question the timing of reports on the relationship between Jensen Huang and Alice Huang; Trump is set to meet Xi Jinping in Shenzhen next week &nbsp; &mdash;&nbsp; Reports of resigned CEO Jensen Huang's relationship with an alleged Chinese spy may lead to tighter restrictions on U.S. chip sales &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.214311+00:00",
-    "details": {}
-  },
-  {
-    "title": "Microsoft says Microsoft 365 availability is improving as the outage stretches into a second day, disrupting governments, hospitals, and businesses globally (Bruce Gil/Gizmodo)",
-    "link": "https://www.techmeme.com/261113/p21#a261113p21",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Bruce Gil / Gizmodo : Microsoft says Microsoft 365 availability is improving as the outage stretches into a second day, disrupting governments, hospitals, and businesses globally &nbsp; &mdash;&nbsp; The tech giant is racing to fully restore Outlook, Teams, and other Microsoft 365 services following a widespread outage.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.225439+00:00",
-    "details": {}
-  },
-  {
-    "title": "Xc: Compile the same source for GPUs and CPUs",
-    "link": "https://github.com/ThrudTheBarbarian/xc",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/ThrudTheBarbarian/xc Comments URL: https://news.ycombinator.com/item?id=50487155 Points: 1 # Comments: 1",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.232901+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Altar: Open-source launch command center for indie devs",
-    "link": "https://github.com/iampal/altar",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/iampal/altar Comments URL: https://news.ycombinator.com/item?id=50486200 Points: 1 # Comments: 0",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.240903+00:00",
-    "details": {}
-  },
-  {
-    "title": "llama.cpp v1.0 is here 🦙",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xv8t2e/llamacpp_v10_is_here/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Hey folks, it's Merve from Hugging Face. Today, llama.cpp releases v1! Moving forward, we’ll keep covering every platform and every model type, while keeping llama.cpp robust and lean for downstream applications that build on it. While I'm here, want to announce that we've been shipping Llama desktop apps to lower the barrier of entry to local AI to few clicks, built-on llama.cpp. I will leave lin",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.249381+00:00",
-    "details": {}
-  },
-  {
-    "title": "Hospitals, airlines and governments hit by Microsoft outage as employee risk warnings mount",
-    "link": "https://databreaches.net/2026/11/13/hospitals-airlines-and-governments-hit-by-microsoft-outage-as-employee-risk-warnings-mount/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Sheriff&#8217;s offices, courts, state agencies and hospitals lost email as the Microsoft 365 failure ran past 12 hours. The bigger risk for insurers may be what staff did to keep working. An insurance perspective on the outage from Insurance News. From a post by Matthew Sellers: For US brokers, the outage raises three coverage questions....",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.257925+00:00",
-    "details": {}
-  },
-  {
-    "title": "Crackdown on UK medical record snooping after staff reported sneaking 300+ times this year",
-    "link": "https://databreaches.net/2026/11/13/crackdown-on-uk-medical-record-snooping-after-staff-reported-sneaking-300-times-this-year/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Carly Page reports: Britain&#8217;s privacy watchdog has put healthcare bosses on notice after receiving more than 300 reports of staff snooping through medical records this year, demanding that executives personally confirm they&#8217;re doing enough to keep prying eyes out of patient files. The Information Commissioner&#8217;s Office (ICO) said on Thursday that it had written to...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T18:53:29.266480+00:00",
-    "details": {}
-  },
-  {
-    "title": "German military drone operations disrupted by cyberattack",
-    "link": "https://www.bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack/",
-    "source_name": "BleepingComputer",
-    "summary": "German defense technology company Quantum Systems confirmed that it detected an incident in late October that was part of an active cyberattack by \"hostile actors.\" [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.756461+00:00",
-    "details": {}
-  },
-  {
-    "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
-    "link": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
-    "source_name": "BleepingComputer",
-    "summary": "Vulnerable Check Point Security Gateway instances have been targeted in PHP2Shell attacks that deployed data-wiping malware on VMware ESXi hosts. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.765165+00:00",
-    "details": {}
-  },
-  {
-    "title": "How one AI agent exposed five critical enterprise security gaps",
-    "link": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-    "source_name": "BleepingComputer",
-    "summary": "An AI agent built to automate invoice processing could be manipulated into changing vendor bank details through a malicious email, without triggering traditional security alerts. Token Security examines five critical AI agent security gaps and shares practical guidance from industry security leaders",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.773538+00:00",
-    "details": {}
-  },
-  {
-    "title": "Microsoft says November security updates cause printing issues",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues/",
-    "source_name": "BleepingComputer",
-    "summary": "Microsoft warned customers earlier this week that the November 2026 security updates may break printing for documents with complex formatting. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.781670+00:00",
-    "details": {}
-  },
-  {
-    "title": "Check Point warns of zero-day flaw exploited for root access",
-    "link": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-    "source_name": "BleepingComputer",
-    "summary": "Check Point Software has released emergency hotfixes to address a high-severity flaw that hackers have been exploiting to gain root privileges and establish persistence on vulnerable devices since late October. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.790232+00:00",
-    "details": {}
-  },
-  {
-    "title": "Microsoft confirms Windows activation failures after November updates",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/",
-    "source_name": "BleepingComputer",
-    "summary": "Microsoft has confirmed that this month's Patch Tuesday security updates are causing Windows activation and licensing failures with 0x80041008 error codes. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.798717+00:00",
-    "details": {}
-  },
-  {
-    "title": "Police arrest 354 suspects in dark web cybercrime crackdown",
-    "link": "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/",
-    "source_name": "BleepingComputer",
-    "summary": "Authorities arrested 354 suspects in a joint international operation targeting vendors and buyers on the Archetyp, Nemesis, Tor2Door, Bohemia, and Kingdom dark web marketplaces. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.807023+00:00",
-    "details": {}
-  },
-  {
-    "title": "New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/new-worm-like-sckit-malware-targets-msps-in-screenconnect-attacks/",
-    "source_name": "BleepingComputer",
-    "summary": "A new worm-like malware toolkit named SCKit was deployed in the recent ScreenConnect attacks targeting managed service providers (MSPs), designed to spread from infected customer devices to MSP technicians' computers and compromise additional managed networks. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.815839+00:00",
-    "details": {}
-  },
-  {
-    "title": "Hackers compromise 4,800 GitHub accounts to steal cloud credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/",
-    "source_name": "BleepingComputer",
-    "summary": "A new campaign dubbed 'wfx-loot' has unfolded on GitHub where threat actors used 4,837 compromised accounts to probe 61,764 repositories, open pull requests, and push secrets-stealing malware. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.824539+00:00",
-    "details": {}
-  },
-  {
-    "title": "Massive Microsoft 365 outage disrupts Outlook, Teams, Copilot worldwide",
-    "link": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/",
-    "source_name": "BleepingComputer",
-    "summary": "Microsoft is investigating a widespread outage affecting multiple Microsoft 365 services, including Outlook, Microsoft Teams, and Copilot, as users report connectivity problems worldwide. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.833299+00:00",
-    "details": {}
-  },
-  {
-    "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-    "link": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-    "source_name": "BleepingComputer",
-    "summary": "Hackers are actively exploiting a newly disclosed N-able N-central zero-day vulnerability dubbed \"4EverAble2Shell\" to compromise servers and deploy cryptocurrency miners, with researchers reporting at least 21 affected systems, including 19 running the company's latest security update. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.842384+00:00",
-    "details": {}
-  },
-  {
-    "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
-    "source_name": "BleepingComputer",
-    "summary": "A critical vulnerability in the HTTP/2 module of Apache HTTP Server could be exploited by an unauthenticated attacker to obtain remote code execution (RCE). [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.851123+00:00",
-    "details": {}
-  },
-  {
-    "title": "New Windows SignDrop zero-day gives hackers SYSTEM privileges",
-    "link": "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
-    "source_name": "BleepingComputer",
-    "summary": "Security researcher Abdelhamid Naceri (also known as Nightmare Eclipse) has released a new Windows zero-day exploit that can let attackers gain SYSTEM privileges. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.859561+00:00",
-    "details": {}
-  },
-  {
-    "title": "Police dismantle Gootloader, CastleRAT, StealC malware infrastructure",
-    "link": "https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure/",
-    "source_name": "BleepingComputer",
-    "summary": "Europol and law enforcement partners from nine countries have seized hundreds of servers and domains used by the Gootloader, CastleRAT, and StealC malware operations. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-13T20:19:54.868149+00:00",
-    "details": {}
-  },
-  {
-    "title": "ASI, developer of AI tool SMART, says the FAA outage \"is not based on or a result of the SMART system, any product of ASI, or our integration with FAA and ATC\" (Asi/@airspaceintel)",
-    "link": "https://www.techmeme.com/261113/p34#a261113p34",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Asi / @airspaceintel : ASI, developer of AI tool SMART, says the FAA outage &ldquo;is not based on or a result of the SMART system, any product of ASI, or our integration with FAA and ATC&rdquo; &nbsp; &mdash;&nbsp; The current ground stop is not based on or a result of the SMART system, any product of ASI or our integration with FAA and ATC.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-14T00:32:38.460612+00:00",
-    "details": {}
-  },
-  {
-    "title": "Curious about “Curious Worm”",
-    "link": "https://databreaches.net/2026/11/13/curious-about-curious-worm/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "There have been so many new groups, individuals, or rebrands that it&#8217;s hard to keep track of every group attacking the healthcare sector. Today, an entity called &#8220;Curious Worm&#8221; caught my eye. It appears to have emerged in October and November, and more than half of the 12 incidents on its dark web leak site...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-14T00:32:38.474049+00:00",
-    "details": {}
-  },
-  {
     "title": "alibaba/open-code-review",
     "link": "https://github.com/alibaba/open-code-review",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11458,6 +10901,196 @@
       "keywords": []
     },
     "rejected_at": "2026-12-13T09:22:24.059480+00:00",
+    "details": {}
+  },
+  {
+    "title": "KeygraphHQ/shannon",
+    "link": "https://github.com/KeygraphHQ/shannon",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. https://keygraph.io/ Note Git worktrees, run limits and OpenAI cyber access checks : scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. S",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:26:49.375580+00:00",
+    "details": {}
+  },
+  {
+    "title": "AlexsJones/llmfit",
+    "link": "https://github.com/AlexsJones/llmfit",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations. 🖧 New: cluster mode — the biggest model your GPU cluster can",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:26:49.378738+00:00",
+    "details": {}
+  },
+  {
+    "title": "shiyu-coder/Kronos",
+    "link": "https://github.com/shiyu-coder/Kronos",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Kronos: A Foundation Model for the Language of Financial Markets Kronos: A Foundation Model for the Language of Financial Markets Deutsch | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Kronos is the first open-source foundation model for financial candlesticks (K-lines), trained on data from over 45 global exchanges . 📰 News 🚩 [2025.11.10] Kronos has been accpeted by AAAI 2026. 🚩 [202",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:26:49.384986+00:00",
+    "details": {}
+  },
+  {
+    "title": "antoniaci/blackbird",
+    "link": "https://github.com/antoniaci/blackbird",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "An OSINT tool to search for accounts by username and email in social networks. https://p1ngul1n0.gitbook.io/blackbird/ Blackbird Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Featur",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:26:49.391644+00:00",
+    "details": {}
+  },
+  {
+    "title": "abhinavxd/libredesk",
+    "link": "https://github.com/abhinavxd/libredesk",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. https://libredesk.io Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary. Visit libredesk.io for more info. Check out the live demo . Features Inbox and channels Shared inbox: Handle email, live chat, and What",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:26:49.394525+00:00",
+    "details": {}
+  },
+  {
+    "title": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (Simon Sharwood/The Register)",
+    "link": "https://www.techmeme.com/261213/p22#a261213p22",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Simon Sharwood / The Register : An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it &ldquo;found no evidence of a cybersecurity event&rdquo; &nbsp; &mdash;&nbsp; Looks like a bad update is the cause rather than an AI-powered cyberattack&nbsp; &mdash;&nbsp; Microsoft's Azure storage service &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:27:38.487960+00:00",
+    "details": {}
+  },
+  {
+    "title": "Pairloom – switch between Claude Code and Codex without losing context",
+    "link": "https://pairloomai.com/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://pairloomai.com/ Comments URL: https://news.ycombinator.com/item?id=50883771 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:27:38.491642+00:00",
+    "details": {}
+  },
+  {
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 28 # Comments: 5",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:27:38.495459+00:00",
+    "details": {}
+  },
+  {
+    "title": "SinCity Hosting LLC’s “Request for Official Company Documentation”",
+    "link": "https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "This episode of &#8220;Chilling Effects&#8221; is brought to you by SinCity Hosting LLC&#8217;s &#8220;Executive Management,&#8221; Cornel-Ilarie Munteanu. As background: DataBreaches reported on a data security incident the firm experienced, and we requested documentation to support some of its claims. They responded with a &#8220;Formal Legal Notice&#8221; email with demands and requests, some o",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:27:38.499102+00:00",
+    "details": {}
+  },
+  {
+    "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
+    "link": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 minutes. One every 28 seconds. A year ago, analysts treated scenarios like this as predictions. This autumn, they made headlines. Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target. They...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-14T01:27:38.503280+00:00",
     "details": {}
   }
 ]
