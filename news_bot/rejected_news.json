@@ -11168,5 +11168,62 @@
     },
     "rejected_at": "2026-12-15T10:35:37.883182+00:00",
     "details": {}
+  },
+  {
+    "title": "Analysis: global shipments of smartphones with recycled or refurbished memory are set to grow from ~20M units in 2026 to 50M+ in 2027 amid the memory crunch (Counterpoint Research)",
+    "link": "https://www.techmeme.com/261215/p23#a261215p23",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Counterpoint Research : Analysis: global shipments of smartphones with recycled or refurbished memory are set to grow from ~20M units in 2026 to 50M+ in 2027 amid the memory crunch &nbsp; &mdash;&nbsp; - Smartphones shipped with recycled (refurbished) memory are forecast to more than double from around 20 million units in 2026 &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-15T13:32:18.643611+00:00",
+    "details": {}
+  },
+  {
+    "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+    "link": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter &#38; Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-15T13:32:18.647308+00:00",
+    "details": {}
+  },
+  {
+    "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+    "link": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Daryna Antoniiuk reports: A Moscow film school has suspended one of its instructors and launched an internal investigation after hackers defaced its website over the weekend with accusations that the faculty member sexually harassed female students. The Moscow Institute of Film and Television (GITR) said Monday that it had set up an independent commission to...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-15T13:32:18.651583+00:00",
+    "details": {}
   }
 ]

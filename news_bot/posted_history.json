@@ -794,5 +794,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation (Yuliya Chernova/Wall Street Journal)",
+    "link": "https://www.techmeme.com/261215/p24#a261215p24",
+    "summary": "أفادت تقارير صحفية نقلاً عن مصادر مطلعة أن شركة All Purpose الناشئة والمتخصصة في منصات تنسيق وكلاء الذكاء الاصطناعي المتعددين، جمعت 180 مليون دولار في جولة تمويلية من الفئة (A)، مما يرفع تقييمها إلى أكثر من مليار دولار. وتأتي هذه الجولة للشركة التي احتضنها شريك شركة NEA أندرو شون بعد أشهر قليلة من تأسيسها.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "all-purpose-ai-series-a-funding",
+    "event_key": "all purpose|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
+    "company_name": "All Purpose",
+    "event_year_month": "2026-12",
+    "news_type": "ذكاء اصطناعي",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "All Purpose",
+      "AI Agents",
+      "Venture Capital",
+      "Series A"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-15T13:32:18.604928+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 383,
+    "telegram_message_url": "https://t.me/Eng_limitless/383"
   }
 ]
