@@ -1,32 +1,5 @@
 [
   {
-    "title": "Sources: US officials are scrutinizing the role of AWS and Microsoft in facilitating Chinese entities' access to advanced Nvidia-powered servers and AI models (Tim Culpan/Culpium)",
-    "link": "https://www.techmeme.com/261209/p27#a261209p27",
-    "summary": "أفادت تقارير صحفية نقلاً عن مصادر مطلعة أن مسؤولين أمريكيين يدققون في الدور الذي تلعبه كبرى شركات تقديم الخدمات السحابية مثل AWS وميكروسوفت، في تمكين الكيانات الصينية من الوصول إلى خوادم نيفيديا المتقدمة ونماذج الذكاء الاصطناعي عبر البنية التحتية السحابية.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "us-scrutiny-aws-microsoft-china-nvidia-access",
-    "event_key": "aws|2026 12|أعمال وتقنية|غير محدد|أمريكا الشمالية",
-    "company_name": "AWS",
-    "event_year_month": "2026-12",
-    "news_type": "أعمال وتقنية",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "AWS",
-      "Microsoft",
-      "Nvidia",
-      "China",
-      "AI servers"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-09T13:52:53.263244+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 365,
-    "telegram_message_url": "https://t.me/Eng_limitless/365"
-  },
-  {
     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
     "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
     "summary": "أعلنت شركة هاشيكورب (HashiCorp) التابعة لشركة IBM تعليق خدمات منصتها السحابية HCP Terraform بشكل مؤقت، عقب رصد وصول غير مصرح به إلى بيئتها السحابية أثناء التحقيقات المستمرة في الاختراق الأمني المعلن عنه سابقاً هذا الأسبوع.",
@@ -847,5 +820,31 @@
     "reliability_level": "🟢",
     "telegram_message_id": 386,
     "telegram_message_url": "https://t.me/Eng_limitless/386"
+  },
+  {
+    "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
+    "link": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
+    "summary": "كشف تقرير أمني عن العثور على خادم مكشوف تابع لأحد المهاجمين يحتوي على أكثر من 742,000 سجل حجز طيران مسرّب لشركة Frontier Airlines. وشملت البيانات المسرّبة معلومات شخصية للمسافرين بالإضافة إلى تفاصيل كاملة لبطاقات الدفع المصرفية.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "frontier-airlines-data-breach-leak",
+    "event_key": "frontier airlines|2026 12|أمن سيبراني|غير محدد|أمريكا الشمالية",
+    "company_name": "Frontier Airlines",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Frontier Airlines",
+      "تسريب بيانات",
+      "بطاقات دفع",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-16T18:31:01.864313+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 387,
+    "telegram_message_url": "https://t.me/Eng_limitless/387"
   }
 ]
