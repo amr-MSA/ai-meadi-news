@@ -820,5 +820,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Filings: Oracle will refund customers ~$13.3B in \"certain pre-payments\" after the US Commerce Department restricted Chinese companies' access to chips overseas (Rafe Rosner-Uddin/Financial Times)",
+    "link": "https://www.techmeme.com/261216/p7#a261216p7",
+    "summary": "أظهرت إفصاحات مالية رسمية نقلتها صحيفة فاينانشال تايمز أن شركة أوراكل ستعيد مبالغ مدفوعة مقدماً تصل إلى نحو 13.3 مليار دولار لعملائها، وذلك عقب التخلي عن صفقات وإلغائها بعد فرض وزارة التجارة الأمريكية قيوداً جديدة تمنع الشركات الصينية من الوصول إلى الرقائق المتقدمة عبر مراكز البيانات الخارجية.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "oracle-refund-china-chip-restrictions",
+    "event_key": "oracle|2026 12|أعمال وتقنية|غير محدد|أمريكا الشمالية",
+    "company_name": "Oracle",
+    "event_year_month": "2026-12",
+    "news_type": "أعمال وتقنية",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Oracle",
+      "China",
+      "Chips",
+      "Commerce Department",
+      "Refund"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-16T06:51:03.722292+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 386,
+    "telegram_message_url": "https://t.me/Eng_limitless/386"
   }
 ]

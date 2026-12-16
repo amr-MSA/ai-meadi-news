@@ -10940,5 +10940,157 @@
     },
     "rejected_at": "2026-12-16T06:20:09.373386+00:00",
     "details": {}
+  },
+  {
+    "title": "mattpocock/skills",
+    "link": "https://github.com/mattpocock/skills",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Skills for Real Engineers. Straight from my .agents directory. https://aihero.dev/skills Skills For Real Engineers My agent skills that I use every day to do real engineering - not vibe coding. Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:50:23.941690+00:00",
+    "details": {}
+  },
+  {
+    "title": "danieldaeschle/rusty-teams",
+    "link": "https://github.com/danieldaeschle/rusty-teams",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "A fast, native Microsoft Teams chat client. https://danieldaeschle.github.io/rusty-teams/ Rusty Teams A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in. Install · Features · How it works · Roadmap · Discord https://github.com/user-attachments/assets/64a73c8e-b39c-4b4b-9c9c-74acef432cda Note Unofficial, not affiliated with Microsoft. It uses the same w",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:50:23.947137+00:00",
+    "details": {}
+  },
+  {
+    "title": "openai/plugins",
+    "link": "https://github.com/openai/plugins",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/&lt;name&gt;/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:50:23.951822+00:00",
+    "details": {}
+  },
+  {
+    "title": "OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks (Casey Newton/Platformer)",
+    "link": "https://www.techmeme.com/261216/p8#a261216p8",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Casey Newton / Platformer : OpenAI's Skydive could make computers far easier to use for people with disabilities and help a much larger group struggling with everyday computing tasks &nbsp; &mdash;&nbsp; On Friday afternoon, Ari Weinstein gave a product demonstration that blew my mind.&nbsp; &mdash;&nbsp; Weinstein, who works on computer use &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:51:03.734302+00:00",
+    "details": {}
+  },
+  {
+    "title": "Vale brings code-like linting to prose",
+    "link": "https://vale.sh",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://vale.sh Comments URL: https://news.ycombinator.com/item?id=50915783 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:51:03.739712+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces",
+    "link": "https://github.com/ezbz/meshy",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/ezbz/meshy Comments URL: https://news.ycombinator.com/item?id=50915580 Points: 1 # Comments: 1",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:51:03.746475+00:00",
+    "details": {}
+  },
+  {
+    "title": "Praxis EMR Listed by Three Threat Groups",
+    "link": "https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Good catch by Steve Alder over on HIPAA Journal: Three threat actors (two ransomware groups and one data theft and extortion group) have added Praxis EMR to their data leak sites. The Insomnia ransomware group added Praxis EMR to its data leak site in early October 2026. Insomnia’s attack is estimated to have occurred on...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:51:03.751831+00:00",
+    "details": {}
+  },
+  {
+    "title": "IT impersonators hack Austin Health and other key Victorian health services",
+    "link": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Alexander Darling reports: Hackers have gained unauthorised access to the systems of Melbourne’s Austin Health, after impersonating IT staff and convincing employees to provide access. A Department of Health source not authorised to speak publicly on the matter confirmed to The Age that this technique &#8211; known as “social engineering” &#8211; has been used in...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:51:03.757873+00:00",
+    "details": {}
   }
 ]
