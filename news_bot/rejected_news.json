@@ -1,442 +1,5 @@
 [
   {
-    "title": "Investigation: Howard Lutnick pushed to narrow chip curbs affecting a client of his former firm Cantor Fitzgerald whose Malaysia data center may serve Tencent (New York Times)",
-    "link": "https://www.techmeme.com/261115/p9#a261115p9",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "New York Times : Investigation: Howard Lutnick pushed to narrow chip curbs affecting a client of his former firm Cantor Fitzgerald whose Malaysia data center may serve Tencent &nbsp; &mdash;&nbsp; The commerce secretary has been writing new rules that would affect Southeast Asian data centers, some of which are clients of his former firm.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T16:41:30.177335+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Claudette - Mistral models in Claude Code",
-    "link": "https://github.com/raed667/claudette",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/raed667/claudette Comments URL: https://news.ycombinator.com/item?id=50508283 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T16:41:30.184106+00:00",
-    "details": {}
-  },
-  {
-    "title": "Ask HN: Which open source LLM works best locally, and on what hardware?",
-    "link": "https://news.ycombinator.com/item?id=50508142",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Comments URL: https://news.ycombinator.com/item?id=50508142 Points: 3 # Comments: 5",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T16:41:30.191342+00:00",
-    "details": {}
-  },
-  {
-    "title": "EUROPA, the EU's open AI model, is aiming for nearly 1 trillion parameters",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xwr917/europa_the_eus_open_ai_model_is_aiming_for_nearly/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "One can hope &#32; submitted by &#32; /u/mawcopolow [link] &#32; [comments]",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T16:41:30.199270+00:00",
-    "details": {}
-  },
-  {
-    "title": "Hack at French postal unit exposes 22 million people’s data",
-    "link": "https://databreaches.net/2026/11/15/hack-at-french-postal-unit-exposes-22-million-peoples-data/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Türkiye Today and AFP report: A cyberattack on Maileva, a digital subsidiary of France’s national postal operator La Poste Group, exposed the personal data of about 22 million people, French media reported Sunday. La Poste confirmed on Saturday that the attack, which took place in mid-September, exposed the first names, last names and postal addresses...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T16:41:30.206220+00:00",
-    "details": {}
-  },
-  {
-    "title": "Cursor confirms security breach led to malicious Claude Code extension",
-    "link": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "source_name": "BleepingComputer",
-    "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-    "reason": "مكرر في السجل: link",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:09.003963+00:00",
-    "details": {}
-  },
-  {
-    "title": "TSMC employee data breach linked to cloud provider",
-    "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-    "source_name": "BleepingComputer",
-    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) confirmed that personal employee data has been leaked online after a threat actor put 6.9GB of information allegedly stolen from the company up for auction. [...]",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.716656+00:00",
-    "details": {}
-  },
-  {
-    "title": "All AI-generated code should be Open Source",
-    "link": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.780299+00:00",
-    "details": {}
-  },
-  {
-    "title": "A short explainer on how El Niño works [video]",
-    "link": "https://www.youtube.com/watch?v=7_JF3etiAv8",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.788880+00:00",
-    "details": {}
-  },
-  {
-    "title": "The MacBook Pro's OLED PWM Problem: When a 'Better' Display Becomes Worse to Use",
-    "link": "https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.798415+00:00",
-    "details": {}
-  },
-  {
-    "title": "Emacs Is My Browser",
-    "link": "https://joshblais.com/blog/emacs-as-my-browser/",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.805556+00:00",
-    "details": {}
-  },
-  {
-    "title": "Things That Turbo Pascal Is Smaller Than (2011)",
-    "link": "https://prog21.dadgum.com/116.html",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.813757+00:00",
-    "details": {}
-  },
-  {
-    "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
-    "link": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-    "source_name": "Hacker News",
-    "summary": "Comments",
-    "reason": "لم يُختر للنشر اليومي",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T19:14:25.823467+00:00",
-    "details": {}
-  },
-  {
-    "title": "Analysis: Huawei's Horinger data center, among China's largest for AI, has ~7% of the compute of SpaceX's Colossus 2 and may stay far behind until at least 2028 (Ben Cottier/Epoch AI)",
-    "link": "https://www.techmeme.com/261115/p16#a261115p16",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Ben Cottier / Epoch AI : Analysis: Huawei's Horinger data center, among China's largest for AI, has ~7% of the compute of SpaceX's Colossus 2 and may stay far behind until at least 2028 &nbsp; &mdash;&nbsp; This is a condensed version of a longer report on our website&nbsp; &mdash;&nbsp; Huawei, China's biggest AI chip developer, is drawing on China's abundant energy to build data centers.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T22:13:39.931149+00:00",
-    "details": {}
-  },
-  {
-    "title": "Megaspeed says Alice Huang left in August 2025 and has no current role, and that it runs a \"legitimate and lawful business\" as it opens an internal probe (Associated Press)",
-    "link": "https://www.techmeme.com/261115/p15#a261115p15",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Associated Press : Megaspeed says Alice Huang left in August 2025 and has no current role, and that it runs a &ldquo;legitimate and lawful business&rdquo; as it opens an internal probe &nbsp; &mdash;&nbsp; Singapore-based cloud computing company Megaspeed International said Sunday that Chinese businesswoman Alice Huang &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T22:13:39.938612+00:00",
-    "details": {}
-  },
-  {
-    "title": "Colbin: Serialization format faster and smaller than Protobuf. No code-gen",
-    "link": "https://github.com/ivanjoz/colbin",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/ivanjoz/colbin Comments URL: https://news.ycombinator.com/item?id=50511099 Points: 1 # Comments: 1",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T22:13:39.943922+00:00",
-    "details": {}
-  },
-  {
-    "title": "LeakRadar – 18-signal B2B domain and revenue leak auditor on Cloudflare Workers",
-    "link": "https://leakradar.leakradar.workers.dev",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://leakradar.leakradar.workers.dev Comments URL: https://news.ycombinator.com/item?id=50510110 Points: 1 # Comments: 0",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T22:13:39.949423+00:00",
-    "details": {}
-  },
-  {
-    "title": "I finally succeed the CMP 170HX voltage glitch and get 80GB VRAM + 126sm! !",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xwxzgj/i_finally_succeed_the_cmp_170hx_voltage_glitch/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "Ever since the information surfaced five days ago, I had intended to implement it right away. Having confirmed that it could be executed using 'pico,' I carried it out today. I had Astra write the script for the restricted write-access portion, and after nearly 15 hours of work, I finally managed to complete the task. I also plan to handle the second CMP later on. &#32; submitted by &#32; /u/Yaruk",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-15T22:13:39.955326+00:00",
-    "details": {}
-  },
-  {
-    "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-    "link": "https://databreaches.net/2026/11/15/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Lawrence Abrams reports: The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. In a FLASH advisory released Friday, the agency said multiple threat actors have weaponized the open-source frame",
-    "reason": "مكرر في السجل: title-similarity",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-16T03:34:59.793393+00:00",
-    "details": {}
-  },
-  {
-    "title": "Mount Thor, which is building cloud infrastructure for agentic AI on Apple silicon, raised $45M in a seed round and a Series A co-led by CRV and Conviction (Bradley C/9to5Mac)",
-    "link": "https://www.techmeme.com/261115/p23#a261115p23",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Bradley C / 9to5Mac : Mount Thor, which is building cloud infrastructure for agentic AI on Apple silicon, raised $45M in a seed round and a Series A co-led by CRV and Conviction &nbsp; &mdash;&nbsp; Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform.&nbsp; Mosyle is the only solution that integrates &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-16T03:35:43.158462+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: gavel: guided code review with your coding agent",
-    "link": "https://photostructure.com/coding/gavel/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Howdy! I've been working on an open-source tool that helps lighten the burden of reviewing what your coding agents write. You still see all the lines of code, but the agents write a \"tour guide\" that links you through the local PR, and as you have questions or comments, you chat with your agent in the context of the code, in a threaded conversation. I called it \"gavel\" (you make your agents build",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-16T03:35:43.167534+00:00",
-    "details": {}
-  },
-  {
-    "title": "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012",
-    "link": "https://visualbasic.world/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://visualbasic.world/ Comments URL: https://news.ycombinator.com/item?id=50511874 Points: 2 # Comments: 1",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-16T03:35:43.176797+00:00",
-    "details": {}
-  },
-  {
-    "title": "Why download abliterated Flash Next models when LoRA exists?",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1xxawbh/why_download_abliterated_flash_next_models_when/",
-    "source_name": "r/LocalLLaMA (شائعات نماذج AI)",
-    "summary": "I just wanted to post a kind of PSA for everyone out there downloading hundreds of GB of abliterated models. You don't need to do that -- the vast majority of abliteration techniques are rank-1 ablations, meaning their refusal projection can be encapsulated in a tiny LoRA and applied at runtime to a quant you already have on disk. It can even be applied per-request, so you can run an unmodified mo",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-16T03:35:43.186023+00:00",
-    "details": {}
-  },
-  {
     "title": "google-labs-code/stitch-skills",
     "link": "https://github.com/google-labs-code/stitch-skills",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11224,6 +10787,158 @@
       "keywords": []
     },
     "rejected_at": "2026-12-15T13:32:18.651583+00:00",
+    "details": {}
+  },
+  {
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "source_name": "BleepingComputer",
+    "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:19:33.495854+00:00",
+    "details": {}
+  },
+  {
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "source_name": "BleepingComputer",
+    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.321046+00:00",
+    "details": {}
+  },
+  {
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "source_name": "BleepingComputer",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.325354+00:00",
+    "details": {}
+  },
+  {
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "source_name": "BleepingComputer",
+    "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.329246+00:00",
+    "details": {}
+  },
+  {
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "source_name": "BleepingComputer",
+    "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [.",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.333450+00:00",
+    "details": {}
+  },
+  {
+    "title": "Woolworths reports $180 million sales loss after cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "source_name": "BleepingComputer",
+    "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.337460+00:00",
+    "details": {}
+  },
+  {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.369281+00:00",
+    "details": {}
+  },
+  {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "link": "https://github.com/lostfnm/hotd0g",
+    "source_name": "Hacker News",
+    "summary": "Comments",
+    "reason": "لم يُختر للنشر اليومي",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-16T06:20:09.373386+00:00",
     "details": {}
   }
 ]
