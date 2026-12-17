@@ -930,5 +930,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
+    "link": "https://www.techmeme.com/261216/p68#a261216p68",
+    "summary": "كشفت مذكرة داخلية مسربة أن شركة ميتا تخطط لفرض ميزانيات وحصص شهرية لرموز الذكاء الاصطناعي على جميع موظفيها بدوام كامل بداية من شهر يناير، في محاولة للسيطرة على التكاليف المتزايدة لاستخدام أدوات وبنية الذكاء الاصطناعي داخل الشركة.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "meta-internal-ai-token-budgets",
+    "event_key": "meta|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
+    "company_name": "Meta",
+    "event_year_month": "2026-12",
+    "news_type": "ذكاء اصطناعي",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Meta",
+      "AI Tokens",
+      "Internal Memo",
+      "Cost Control"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-17T01:12:29.520515+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 390,
+    "telegram_message_url": "https://t.me/Eng_limitless/390"
   }
 ]
