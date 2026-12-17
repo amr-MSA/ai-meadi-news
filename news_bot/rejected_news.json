@@ -10997,5 +10997,119 @@
     },
     "rejected_at": "2026-12-17T07:53:24.136099+00:00",
     "details": {}
+  },
+  {
+    "title": "In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)",
+    "link": "https://www.techmeme.com/261217/p35#a261217p35",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Alicia Diaz / Bloomberg : In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick defended his department's efforts to enforce export restrictions on advanced AI chips &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.682803+00:00",
+    "details": {}
+  },
+  {
+    "title": "US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted \"very soon\", but offers few details (Alicia Diaz/Bloomberg)",
+    "link": "https://www.techmeme.com/261217/p34#a261217p34",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Alicia Diaz / Bloomberg : US Commerce Secretary Howard Lutnick says he expects ex-Megaspeed exec Alice Huang and associate Kang Wei to be indicted &ldquo;very soon&rdquo;, but offers few details &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick said he expects former Megaspeed International Pte executive Alice Huang &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.691084+00:00",
+    "details": {}
+  },
+  {
+    "title": "Mocha – first JavaScript implementation – source code",
+    "link": "https://github.com/doodlewind/mocha1995",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/doodlewind/mocha1995 Comments URL: https://news.ycombinator.com/item?id=50936406 Points: 1 # Comments: 0",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.696343+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "link": "https://github.com/openspans/openspans",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans ([ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans )), an open-source router for agent traces. It'll send spans with PII redaction, per-destination sampling/filtering, and payload/schema mapping to 40+ backends (Langfuse, Braintrust, D",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.702318+00:00",
+    "details": {}
+  },
+  {
+    "title": "KR: Wonju disability center hit by ransomware",
+    "link": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jeong Dong-jin reports: The Wonju Comprehensive Welfare Center for People with Disabilities has begun restoring its computer systems and assessing the damage after its server was infected with ransomware. Although no actual leak of personal information has been confirmed so far, the center has openly informed users of the situation as a precaution. According to...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.707306+00:00",
+    "details": {}
+  },
+  {
+    "title": "Alberta government hit by cyberattack, personal data accessed: minister",
+    "link": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. &#8220;We are working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed,&#8221; the minister wrote. The...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T14:44:20.712765+00:00",
+    "details": {}
   }
 ]
