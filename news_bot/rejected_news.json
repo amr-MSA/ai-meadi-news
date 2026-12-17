@@ -11130,5 +11130,62 @@
     },
     "rejected_at": "2026-12-17T18:15:43.468505+00:00",
     "details": {}
+  },
+  {
+    "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+    "link": "https://www.techmeme.com/261217/p55#a261217p55",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Robert Hart / The Verge : Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more &nbsp; &mdash;&nbsp; Can OpenAI's flagship model be used to recover shredded documents, guess passwords, and read people's lips?&nbsp; Our results were mixed but concerning.&#65279;",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T20:06:38.441332+00:00",
+    "details": {}
+  },
+  {
+    "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+    "link": "https://www.techmeme.com/261217/p54#a261217p54",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Jyoti Mann / The Information : Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents &nbsp; &mdash;&nbsp; Meta Platforms plans to launch a version of its Muse AI assistant for large corporations in the first half of next year &hellip;",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T20:06:38.447169+00:00",
+    "details": {}
+  },
+  {
+    "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+    "link": "https://databreaches.net/2026/12/17/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Deven Desai writes: The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit on Dec. 16, 2026, against the makers of advanced artificial intelligence models, claiming that the companies are not doing enough to protect the public from the risks their technologies pose. The suit names U.S. AI companies...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-17T20:06:38.451235+00:00",
+    "details": {}
   }
 ]
