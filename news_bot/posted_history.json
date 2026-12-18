@@ -1,32 +1,5 @@
 [
   {
-    "title": "OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
-    "link": "https://www.techmeme.com/261211/p4#a261211p4",
-    "summary": "كشفت تقارير صحفية نقلاً عن وكالة رويترز أن شركة OpenAI أسست شركة فرعية متخصصة في إدارة سلاسل الإمداد في مدينة شانغهاي، لتكون أول كيان تابع لها في البر الرئيسي للصين. وتأتي هذه الخطوة في إطار خطط مطورة نموذج ChatGPT للتوسع في مجال تطوير وإنتاج الأجهزة الإلكترونية الاستهلاكية.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "openai-shanghai-supply-chain-subsidiary",
-    "event_key": "openai|2026 12|أعمال وتقنية|غير محدد|آسيا",
-    "company_name": "OpenAI",
-    "event_year_month": "2026-12",
-    "news_type": "أعمال وتقنية",
-    "product_name": "غير محدد",
-    "region": "آسيا",
-    "keywords": [
-      "OpenAI",
-      "الصين",
-      "شانغهاي",
-      "سلاسل الإمداد",
-      "أجهزة استهلاكية"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-11T11:15:28.082223+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟢",
-    "telegram_message_id": 371,
-    "telegram_message_url": "https://t.me/Eng_limitless/371"
-  },
-  {
     "title": "Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News)",
     "link": "https://www.techmeme.com/261211/p41#a261211p41",
     "summary": "أفادت تقارير صحفية نقلاً عن مسؤولين كبار في وزارة التجارة الأمريكية بأن النفوذ السياسي للمدير التنفيذي لشركة نيفيديا، جينسن هوانغ، دفع الوكالة إلى التريث وإبطاء إجراءات التحقيق المتعلقة بضوابط تصدير رقائق الذكاء الاصطناعي والتكنولوجيا المتقدمة إلى الصين.",
@@ -794,5 +767,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
+    "link": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/",
+    "summary": "كشفت مذكرة داخلية اطلعت عليها وكالة رويترز أن وزارة الخارجية الأمريكية قامت بإيقاف مجموعة من أنظمتها الرقمية عن العمل بشكل احترازي عقب رصد «حادث أمني محتمل». وأوضحت المذكرة أن فريق الاستجابة للحوادث السيبرانية التابع للوزارة بدأ تحقيقاً فورياً، مع الإبقاء على الأنظمة المتأثرة معطلة حتى انتهاء الفحص الأمني.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "us-state-dept-cyber-incident-systems-offline",
+    "event_key": "us state department|2026 12|أمن سيبراني|غير محدد|أمريكا الشمالية",
+    "company_name": "US State Department",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "وزارة الخارجية الأمريكية",
+      "أمن سيبراني",
+      "تسريب مذكرة",
+      "اختراق"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-18T14:31:03.411912+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 393,
+    "telegram_message_url": "https://t.me/Eng_limitless/393"
   }
 ]

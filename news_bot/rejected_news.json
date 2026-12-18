@@ -11187,5 +11187,62 @@
     },
     "rejected_at": "2026-12-18T07:27:58.578546+00:00",
     "details": {}
+  },
+  {
+    "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+    "link": "https://www.techmeme.com/261218/p14#a261218p14",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Wall Street Journal : Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands &nbsp; &mdash;&nbsp; Not all of the hacks were successful, but some disrupted unemployment payments&nbsp; &mdash;&nbsp; A wave of cyberattacks has affected close &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T14:31:03.423529+00:00",
+    "details": {}
+  },
+  {
+    "title": "TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge)",
+    "link": "https://www.techmeme.com/261218/p13#a261218p13",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Jess Weatherbed / The Verge : TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers &nbsp; &mdash;&nbsp; It's keeping the TP-Link branding on products, however.&#65279; &hellip; TP-Link Systems has changed its corporate name to Arqorem in an attempt &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T14:31:03.432815+00:00",
+    "details": {}
+  },
+  {
+    "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
+    "link": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Reuters and David Shepardson report: AT&#38;T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T14:31:03.440659+00:00",
+    "details": {}
   }
 ]
