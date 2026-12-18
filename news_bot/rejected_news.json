@@ -1,100 +1,5 @@
 [
   {
-    "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
-    "link": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
-    "source_name": "BleepingComputer",
-    "summary": "California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organi",
-    "reason": "مكرر في السجل: link",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-17T21:29:40.393190+00:00",
-    "details": {}
-  },
-  {
-    "title": "Sources detail how the Microsoft 365 outage began in Switzerland and spread as failover systems shifted traffic, leaving 80%+ of Exchange servers unresponsive (Tom Warren/The Verge)",
-    "link": "https://www.techmeme.com/261117/p60#a261117p60",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Tom Warren / The Verge : Sources detail how the Microsoft 365 outage began in Switzerland and spread as failover systems shifted traffic, leaving 80%+ of Exchange servers unresponsive &nbsp; &mdash;&nbsp; A bug took down Microsoft's email services for millions around the world. &hellip; At 9AM last Thursday, everything seemed normal.",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-17T23:13:57.834672+00:00",
-    "details": {}
-  },
-  {
-    "title": "On Q3 earnings call, Nvidia Chair Harvey Jones says the board does not intend to reinstate Jensen Huang as CEO (Hayden Field/The Verge)",
-    "link": "https://www.techmeme.com/261117/p59#a261117p59",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Hayden Field / The Verge : On Q3 earnings call, Nvidia Chair Harvey Jones says the board does not intend to reinstate Jensen Huang as CEO &nbsp; &mdash;&nbsp; The board said it would not take additional questions on the call about Huang's departure. &hellip; Starting Nvidia's quarterly earnings call on Tuesday, new board chair Harvey Jones &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-17T23:13:57.842971+00:00",
-    "details": {}
-  },
-  {
-    "title": "IE: Suspected data breach at 43 credit unions could affect hundreds of thousands of members",
-    "link": "https://databreaches.net/2026/11/17/ie-suspected-data-breach-at-43-credit-unions-could-affect-hundreds-of-thousands-of-members/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "The Irish Times reports: A possible data breach impacting more than 40 credit unions around the country has been described as “deeply concerning” by the Tánaiste and Minister for Finance, Simon Harris. The affected credit unions were contacted about the potential data breach earlier this week by Belfast-based IT company Wellington IT. It is understood...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-17T23:13:57.849647+00:00",
-    "details": {}
-  },
-  {
-    "title": "Highly classified NSA communications network is down — CNN sources",
-    "link": "https://databreaches.net/2026/11/17/highly-classified-nsa-communications-network-is-down-cnn-sources/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "CNN is reporting that the highly classified ‌network that ‌the US National Security ​Agency (NSA) uses for its internal communications is down. This is a developing story, and the NSA&#8217;s preliminary statement says there is no evidence that this was related to a cyberattack.",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-17T23:13:57.855857+00:00",
-    "details": {}
-  },
-  {
     "title": "YouTube is rolling out an update to include \"co-views\", or the estimated number of people watching together on TV, in the public view counts for videos (Emma Roth/The Verge)",
     "link": "https://www.techmeme.com/261117/p73#a261117p73",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11186,6 +11091,82 @@
       "keywords": []
     },
     "rejected_at": "2026-12-17T20:06:38.451235+00:00",
+    "details": {}
+  },
+  {
+    "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+    "link": "https://www.techmeme.com/261217/p64#a261217p64",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Thinking Machines Lab : Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents &nbsp; &mdash;&nbsp; In May, we shared a research preview of interaction models, built on a simple idea: interactivity should be part of the model itself rather than external scaffolding.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T01:08:06.105806+00:00",
+    "details": {}
+  },
+  {
+    "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+    "link": "https://www.techmeme.com/261217/p63#a261217p63",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Julie Jargon / Wall Street Journal : A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok &nbsp; &mdash;&nbsp; The first known wrongful-death lawsuit involving SpaceX's Grok alleges the AI chatbot fueled a man's sports-betting addiction",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T01:08:06.115082+00:00",
+    "details": {}
+  },
+  {
+    "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+    "link": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Settlement Marks OCR’s 24th Ransomware Enforcement Action and 15th Enforcement Action in OCR’s Risk Analysis Initiative WASHINGTON, D.C.—DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC (CKR) concerning a potential violation of the Health Insurance Portability and Account",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T01:08:06.121604+00:00",
+    "details": {}
+  },
+  {
+    "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
+    "link": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "The 420 reports: An international cybercrime investigation spanning Switzerland, Thailand, the United States and several other countries has reached a significant legal milestone. Swiss federal prosecutors have formally charged two Russian nationals suspected of belonging to the notorious 8Base ransomware network. The Office of the Attorney General of Switzerland announced the indictment on Thursd",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T01:08:06.128369+00:00",
     "details": {}
   }
 ]
