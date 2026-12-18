@@ -11339,5 +11339,119 @@
     },
     "rejected_at": "2026-12-18T18:00:18.223362+00:00",
     "details": {}
+  },
+  {
+    "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
+    "link": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a &#8220;potential security incident,&#8221; according to an internal memo seen by Reuters on Thursday. The State Department&#8217;s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated &#8220;while investigation and..",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:12:54.833394+00:00",
+    "details": {}
+  },
+  {
+    "title": "obra/superpowers",
+    "link": "https://github.com/obra/superpowers",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor De",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:12:55.244689+00:00",
+    "details": {}
+  },
+  {
+    "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
+    "link": "https://www.techmeme.com/261218/p30#a261218p30",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Blake Brittain / Reuters : A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on &ldquo;speculation&rdquo; &nbsp; &mdash;&nbsp; Apple (AAPL.O) has convinced a Delaware federal judge to reduce a $110.7 million verdict against it for infringing a wireless communications patent to $2.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:13:58.139097+00:00",
+    "details": {}
+  },
+  {
+    "title": "The Last Humans Writing Code Have One Move Left",
+    "link": "https://www.youtube.com/watch?v=a6qA68Wehkw",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://www.youtube.com/watch?v=a6qA68Wehkw Comments URL: https://news.ycombinator.com/item?id=50956701 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:13:58.145080+00:00",
+    "details": {}
+  },
+  {
+    "title": "Bank Bonds: Cracking the code on unpriced cyber risk",
+    "link": "https://bondvigilantes.com/blog/2026/12/bank-bonds-cracking-the-code-on-unpriced-cyber-risk/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://bondvigilantes.com/blog/2026/12/bank-bonds-cracking-the-code-on-unpriced-cyber-risk/ Comments URL: https://news.ycombinator.com/item?id=50956212 Points: 2 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:13:58.151233+00:00",
+    "details": {}
+  },
+  {
+    "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+    "link": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "mltzm reports: Woolworths customers in Australia and New Zealand will do their Christmas shopping in physical stores this year. The supermarket group has confirmed its online shopping services will not be restored until the new year, after two cyberattacks in December forced it to take websites and apps offline and disrupted the systems that pick,...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T20:13:58.165935+00:00",
+    "details": {}
   }
 ]

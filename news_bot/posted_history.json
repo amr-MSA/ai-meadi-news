@@ -933,5 +933,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
+    "link": "https://www.techmeme.com/261218/p31#a261218p31",
+    "summary": "أفاد مبلّغ عن المخالفات في شهادة قُدمت إلى الكونغرس الأمريكي، وفق تقرير لوكالة بلومبرغ، بأن التسرع في نشر أداة جديدة تسرّع إدارة الحركة الجوية بالذكاء الاصطناعي من قبل إدارة الطيران الفيدرالية (FAA) يربك مراقبي الطيران ويضع سلامة الرحلات الجوية في خطر.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "faa-ai-tool-whistleblower-flight-safety",
+    "event_key": "faa|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
+    "company_name": "FAA",
+    "event_year_month": "2026-12",
+    "news_type": "ذكاء اصطناعي",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "FAA",
+      "AI",
+      "whistleblower",
+      "aviation safety"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-18T20:13:58.126116+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 396,
+    "telegram_message_url": "https://t.me/Eng_limitless/396"
   }
 ]
