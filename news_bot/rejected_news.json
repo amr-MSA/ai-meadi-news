@@ -1,62 +1,5 @@
 [
   {
-    "title": "YouTube is rolling out an update to include \"co-views\", or the estimated number of people watching together on TV, in the public view counts for videos (Emma Roth/The Verge)",
-    "link": "https://www.techmeme.com/261117/p73#a261117p73",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Emma Roth / The Verge : YouTube is rolling out an update to include &ldquo;co-views&rdquo;, or the estimated number of people watching together on TV, in the public view counts for videos &nbsp; &mdash;&nbsp; YouTube view counts will now include estimates of how many people are watching a video together on TV.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T05:00:01.177906+00:00",
-    "details": {}
-  },
-  {
-    "title": "LanceDB, which makes a multimodal lakehouse for AI training, built on the open format Lance, raised a $57.5M Series B led by Bessemer and Innovation Endeavors (Kyt Dotson/SiliconANGLE)",
-    "link": "https://www.techmeme.com/261117/p72#a261117p72",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Kyt Dotson / SiliconANGLE : LanceDB, which makes a multimodal lakehouse for AI training, built on the open format Lance, raised a $57.5M Series B led by Bessemer and Innovation Endeavors &nbsp; &mdash;&nbsp; LanceDB Inc., the developer of database technology designed to speed up artificial intelligence models, today announced &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T05:00:01.190859+00:00",
-    "details": {}
-  },
-  {
-    "title": "Canada: Highland Shores Children’s Aid Reveals Cybersecurity Breach Involving Personal Information",
-    "link": "https://databreaches.net/2026/11/17/canada-highland-shores-childrens-aid-reveals-cybersecurity-breach-involving-personal-information/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Pete Fisher reports: Highland Shores Children’s Aid Society is notifying individuals that their personal information may have been compromised following a cybersecurity incident that involved unauthorized access to its computer network. In a public notice dated November 4, 2026, the Society said it discovered on August 25 that an unauthorized third party had gained access...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T05:00:01.200792+00:00",
-    "details": {}
-  },
-  {
     "title": "cursor/plugins",
     "link": "https://github.com/cursor/plugins",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11167,6 +11110,82 @@
       "keywords": []
     },
     "rejected_at": "2026-12-18T01:08:06.128369+00:00",
+    "details": {}
+  },
+  {
+    "title": "google-gemini/gemini-skills",
+    "link": "https://github.com/google-gemini/gemini-skills",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Skills for the Gemini API, SDK and model/agent interactions https://ai.google.dev/gemini-api/docs Gemini API skills A library of skills for the Gemini API, SDK and model interactions. About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a kn",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T07:27:40.483764+00:00",
+    "details": {}
+  },
+  {
+    "title": "commaai/openpilot",
+    "link": "https://github.com/commaai/openpilot",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. https://comma.ai/openpilot openpilot openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars. Docs · Roadmap · Contribute · Community · Try it on a comma four Quick start: bash &lt;(curl -fsSL openpilot.comma.ai",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T07:27:40.493240+00:00",
+    "details": {}
+  },
+  {
+    "title": "Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center (Bloomberg)",
+    "link": "https://www.techmeme.com/261218/p5#a261218p5",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Bloomberg : Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center &nbsp; &mdash;&nbsp; Black Box Ltd. shares soared Friday after the Indian digital infrastructure provider secured an additional $140 million order &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T07:27:58.573292+00:00",
+    "details": {}
+  },
+  {
+    "title": "Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable)",
+    "link": "https://www.techmeme.com/261218/p4#a261218p4",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Barry Schwartz / Search Engine Roundtable : Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 &nbsp; &mdash;&nbsp; Google Search now requires users to sign in to their Google accounts to view results beyond page three of the search results.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-18T07:27:58.578546+00:00",
     "details": {}
   }
 ]
