@@ -830,5 +830,32 @@
     "reliability_level": "🟡",
     "telegram_message_id": 396,
     "telegram_message_url": "https://t.me/Eng_limitless/396"
+  },
+  {
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "link": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+    "summary": "كشفت شركة دراغوس (Dragos) المتخصصة في أمن التقنيات التشغيلية عن رصد سلالة برمجية خبيثة جديدة يُطلق عليها اسم \"Turntag\" استُخدمت في هجمات استهدفت شبكات المياه في الولايات المتحدة. وتستهدف هذه البرمجية أنظمة التحكم الصناعي (ICS)، وتُعد السلالة العاشرة عالمياً المخصصة لتخريب وتعديل أعمال البنية التحتية الصناعية الحيوية.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "turntag-ics-malware-us-water-systems",
+    "event_key": "dragos|2026 12|أمن سيبراني|turntag|أمريكا الشمالية",
+    "company_name": "Dragos",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "Turntag",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Dragos",
+      "Turntag",
+      "ICS malware",
+      "أمن سيبراني",
+      "البنية التحتية"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-19T13:55:59.717590+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 397,
+    "telegram_message_url": "https://t.me/Eng_limitless/397"
   }
 ]

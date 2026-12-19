@@ -11382,5 +11382,62 @@
     },
     "rejected_at": "2026-12-19T07:10:19.138986+00:00",
     "details": {}
+  },
+  {
+    "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
+    "link": "https://www.techmeme.com/261219/p10#a261219p10",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Chainalysis : Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B &nbsp; &mdash;&nbsp; Summary&nbsp; &mdash; Crypto theft hit a record $10 billion in 2026.&nbsp; Losses more than doubled year over year, fueled by major attacks, including the record-breaking Binance hack.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T13:55:59.730335+00:00",
+    "details": {}
+  },
+  {
+    "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+    "link": "https://www.techmeme.com/261219/p9#a261219p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &nbsp; &mdash;&nbsp; An abandoned Nestl&eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T13:55:59.739855+00:00",
+    "details": {}
+  },
+  {
+    "title": "Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services",
+    "link": "https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided. Dempsey Spears pleaded guilty July 10. U.S. District Judge Alfred Bennett ordered Spears to serve 60 months in federal prison to be immediately followed by two years of supervised release. At the hearing,...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T13:55:59.746861+00:00",
+    "details": {}
   }
 ]
