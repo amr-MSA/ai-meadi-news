@@ -11420,5 +11420,119 @@
     },
     "rejected_at": "2026-12-19T17:27:52.653134+00:00",
     "details": {}
+  },
+  {
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "link": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jessica Lyons reports: The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag...",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T17:57:54.437385+00:00",
+    "details": {}
+  },
+  {
+    "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+    "link": "https://www.techmeme.com/261219/p13#a261219p13",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain &nbsp; &mdash;&nbsp; Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T18:00:29.846941+00:00",
+    "details": {}
+  },
+  {
+    "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+    "link": "https://www.techmeme.com/261219/p12#a261219p12",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &nbsp; &mdash;&nbsp; Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T18:00:29.854792+00:00",
+    "details": {}
+  },
+  {
+    "title": "Rigel – Open-source end-to-end API testing across HTTP, SQL, Kafka and email",
+    "link": "https://github.com/manish59/rigel",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/manish59/rigel Comments URL: https://news.ycombinator.com/item?id=50967941 Points: 1 # Comments: 0",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T18:00:29.860813+00:00",
+    "details": {}
+  },
+  {
+    "title": "Where the tokens go in verified code: measuring Rattle's zlib",
+    "link": "https://chakibbelgaid.com/writing/rattle-zlib-tokens/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://chakibbelgaid.com/writing/rattle-zlib-tokens/ Comments URL: https://news.ycombinator.com/item?id=50967498 Points: 1 # Comments: 0",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T18:00:29.866023+00:00",
+    "details": {}
+  },
+  {
+    "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+    "link": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Here&#8217;s another recent breach where threat actors reached out directly to those affected when a district didn&#8217;t respond to their demands. Makena Huey reports: Oxnard Union High School District administration confirmed Dec. 18 that some student&#8217;s and staff member&#8217;s personal data was compromised in a cyberattack two weeks earlier. The confirmation came in a message...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-19T18:00:29.870897+00:00",
+    "details": {}
   }
 ]
