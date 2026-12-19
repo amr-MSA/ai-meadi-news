@@ -1,100 +1,5 @@
 [
   {
-    "title": "OpenAI says its models improved power, performance, and area by up to 14% on AMD's flagship GPU IP; some changes are in a design AMD sent for manufacturing (OpenAI)",
-    "link": "https://www.techmeme.com/261118/p45#a261118p45",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "OpenAI : OpenAI says its models improved power, performance, and area by up to 14% on AMD's flagship GPU IP; some changes are in a design AMD sent for manufacturing &nbsp; &mdash;&nbsp; OpenAI's models are quickly improving the chips that power AI.&nbsp; In August, we shared how OpenAI engineers used our frontier models &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T22:45:33.411059+00:00",
-    "details": {}
-  },
-  {
-    "title": "Google rolls out Gemini 4 Neon, with \"fast end-to-end task completion\" across coding, knowledge work, and science, in the API, Antigravity, and the Gemini app (Koray Kavukcuoglu/Google)",
-    "link": "https://www.techmeme.com/261118/p44#a261118p44",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Koray Kavukcuoglu / Google : Google rolls out Gemini 4 Neon, with &ldquo;fast end-to-end task completion&rdquo; across coding, knowledge work, and science, in the API, Antigravity, and the Gemini app &nbsp; &mdash;&nbsp; Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T22:45:33.419125+00:00",
-    "details": {}
-  },
-  {
-    "title": "Sashiko: Lessons from building an agentic code review system for Linux",
-    "link": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system Comments URL: https://news.ycombinator.com/item?id=50553280 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T22:45:33.424032+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Starquix – Open-source local visual Astro website builder",
-    "link": "https://github.com/Mayhopar/Starquix",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Hi everyone. I love Astro and dislike other website builders, so I built Starquix. Code is a commodity today, so I open-sourced it. Would appreciate your feedback. Thanks! Comments URL: https://news.ycombinator.com/item?id=50553109 Points: 2 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T22:45:33.429175+00:00",
-    "details": {}
-  },
-  {
-    "title": "Russian national indicted for allegedly acting as a foreign agent targeting Silicon Valley tech and defense firm",
-    "link": "https://databreaches.net/2026/11/18/russian-national-indicted-for-allegedly-acting-as-a-foreign-agent-targeting-silicon-valley-tech-and-defense-firm/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "SAN FRANCISCO – A federal grand jury has indicted Igor D’iu, a Russian national, on charges of conspiring to act as an agent of a foreign government, acting as an agent of a foreign government without notice to the Attorney General, interstate stalking, and fraud in connection with identification documents, all in connection with an...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-18T22:45:33.434629+00:00",
-    "details": {}
-  },
-  {
     "title": "TfL photocard breach exposes 265,000 customers",
     "link": "https://www.bbc.co.uk/news/articles/c6n4kz3lgdz5o",
     "source_name": "Hacker News - بحث leak/breach",
@@ -11452,6 +11357,30 @@
       "keywords": []
     },
     "rejected_at": "2026-12-18T20:13:58.165935+00:00",
+    "details": {}
+  },
+  {
+    "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+    "link": "https://www.techmeme.com/261218/p42#a261218p42",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice &nbsp; &mdash;&nbsp; New accounts of the Nvidia chief's campaign against export controls during the Biden administration show how aggressive &hellip;",
+    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "Nvidia",
+      "event_year_month": "2026-12",
+      "news_type": "أعمال وتقنية",
+      "product_name": "غير محدد",
+      "region": "أمريكا الشمالية",
+      "topic_key": "nvidia-huang-biden-ai-diffusion-rule",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "AI export controls",
+        "Biden administration"
+      ]
+    },
+    "rejected_at": "2026-12-19T00:59:26.099532+00:00",
     "details": {}
   }
 ]
