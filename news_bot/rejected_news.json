@@ -11755,5 +11755,24 @@
     },
     "rejected_at": "2026-12-20T17:37:49.574821+00:00",
     "details": {}
+  },
+  {
+    "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+    "link": "https://www.techmeme.com/261220/p14#a261220p14",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Jake Conley / Yahoo Finance : The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday &nbsp; &mdash;&nbsp; The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T18:02:18.872682+00:00",
+    "details": {}
   }
 ]

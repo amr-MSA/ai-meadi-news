@@ -990,5 +990,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+    "link": "https://www.techmeme.com/261220/p13#a261220p13",
+    "summary": "كشفت تقارير صحفية نقلاً عن مصادر مطلعة أن المقرضين باتوا يطالبون بآجال سداد أقصر تمتد لثلاث سنوات بدلاً من خمس سنوات على الديون المضمونة بالرقائق الخاصة بشركة OpenAI، وذلك على خلفية اتساع الخسائر والإنفاق الضخم. وأوضحت المصادر أن شركة Broadcom توفر دعماً لمشروع Jalapeño، في حين قد تطلب شركات السحابة الناشئة ضمانات من Nvidia لتغطية صفقاتها مع OpenAI.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "openai-chip-backed-debt-lender-terms",
+    "event_key": "openai|2026 12|أعمال وتقنية|غير محدد|أمريكا الشمالية",
+    "company_name": "OpenAI",
+    "event_year_month": "2026-12",
+    "news_type": "أعمال وتقنية",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "OpenAI",
+      "Broadcom",
+      "Nvidia",
+      "تمويل",
+      "رقائق"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-20T18:02:18.861495+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 402,
+    "telegram_message_url": "https://t.me/Eng_limitless/402"
   }
 ]
