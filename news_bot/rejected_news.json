@@ -1,43 +1,5 @@
 [
   {
-    "title": "Anthropic shares fell ~5% in after-hours trading following its debut, after raising a record $107.3B in its IPO (Bloomberg)",
-    "link": "https://www.techmeme.com/261119/p61#a261119p61",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Bloomberg : Anthropic shares fell ~5% in after-hours trading following its debut, after raising a record $107.3B in its IPO &nbsp; &mdash;&nbsp; Anthropic PBC shares were down about 5% in post-market trading as the artificial intelligence developer wrapped up its first day as a public company after a record-setting $107.3 billion offering.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-20T04:43:24.352230+00:00",
-    "details": {}
-  },
-  {
-    "title": "California's AG subpoenas Nvidia to investigate whether Jensen Huang's actions resulted in China getting advanced chips, and whether Nvidia misled investors (Katie Nicora/CBS News)",
-    "link": "https://www.techmeme.com/261119/p60#a261119p60",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Katie Nicora / CBS News : California's AG subpoenas Nvidia to investigate whether Jensen Huang's actions resulted in China getting advanced chips, and whether Nvidia misled investors &nbsp; &mdash;&nbsp; California Attorney General Rob Bonta announced an investigative subpoena on chipmaker Nvidia on Thursday following allegations &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-20T04:43:24.361398+00:00",
-    "details": {}
-  },
-  {
     "title": "firecrawl/firecrawl",
     "link": "https://github.com/firecrawl/firecrawl",
     "source_name": "GitHub Trending (نشاط كود مفاجئ)",
@@ -11507,6 +11469,215 @@
       "keywords": []
     },
     "rejected_at": "2026-12-20T00:17:42.251279+00:00",
+    "details": {}
+  },
+  {
+    "title": "google/GNM",
+    "link": "https://github.com/google/GNM",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. https://google.github.io/GNM/ GNM: Generative aNthropometric Model and Ecosystem [ 🌐 Project Webpage ] Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Mo",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.213751+00:00",
+    "details": {}
+  },
+  {
+    "title": "sickn33/agentic-awesome-skills",
+    "link": "https://github.com/sickn33/agentic-awesome-skills",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills &amp; AAS Core Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tack",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.229912+00:00",
+    "details": {}
+  },
+  {
+    "title": "HiveForensics-AI/knolo-core",
+    "link": "https://github.com/HiveForensics-AI/knolo-core",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. https://knolo.org Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin i",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.236260+00:00",
+    "details": {}
+  },
+  {
+    "title": "antirez/ds4",
+    "link": "https://github.com/antirez/ds4",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal,",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.261113+00:00",
+    "details": {}
+  },
+  {
+    "title": "0x4m4/hexstrike-ai",
+    "link": "https://github.com/0x4m4/hexstrike-ai",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. https://www.hexstrike.com/ HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Autom",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.267305+00:00",
+    "details": {}
+  },
+  {
+    "title": "seemoo-lab/openhaystack",
+    "link": "https://github.com/seemoo-lab/openhaystack",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. https://owlink.org OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking tags that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetoot",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.272847+00:00",
+    "details": {}
+  },
+  {
+    "title": "immich-app/immich",
+    "link": "https://github.com/immich-app/immich",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "High performance self-hosted photo and video management solution. https://immich.app High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം Warning ⚠️ Always follow 3-2-1 backup plan for your precious photos and vi",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.278044+00:00",
+    "details": {}
+  },
+  {
+    "title": "HKUDS/Vibe-Trading",
+    "link": "https://github.com/HKUDS/Vibe-Trading",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "\"Vibe-Trading: Your Personal Trading Agent\" https://vibetrading.wiki/ English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent One Command to Empower Your Agent with Comprehensive Trading Capabilities 📄 Read the Technical Report &nbsp; GitHub topic rankings by stars · Nov 4, 2026 #1 Backtesting &nbsp;·&nbsp; #3 Algorithmic Trading &nbsp;·&nbsp; #4 Q",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:24.292528+00:00",
+    "details": {}
+  },
+  {
+    "title": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
+    "link": "https://www.techmeme.com/261220/p9#a261220p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Financial Times : S&amp;P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows &nbsp; &mdash;&nbsp; Shortages of water underline anxiety about the build-out of AI infrastructure&nbsp; &mdash;&nbsp; When US tech group Amazon started work &hellip;",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:51.467220+00:00",
+    "details": {}
+  },
+  {
+    "title": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+    "link": "https://www.techmeme.com/261220/p8#a261220p8",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Michael Gibney / Fierce Biotech : Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia &nbsp; &mdash;&nbsp; Terray Therapeutics has raised $157 million in series C funds to scale its AI platform and push new drugs through development.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:51.477344+00:00",
+    "details": {}
+  },
+  {
+    "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+    "link": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &#38; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T07:18:51.485238+00:00",
     "details": {}
   }
 ]
