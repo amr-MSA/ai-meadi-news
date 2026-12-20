@@ -1,88 +1,5 @@
 [
   {
-    "title": "Critical NGINX ‘NGINX2Root’ bugs let attackers hijack servers",
-    "link": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/",
-    "source_name": "BleepingComputer",
-    "summary": "Two critical NGINX vulnerabilities dubbed \"nginx2root\" allow unauthenticated attackers to execute code remotely on vulnerable web servers, with researchers demonstrating how the flaws can be chained with a Linux kernel bug to gain root access. [...]",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "NGINX",
-      "event_year_month": "2026-11",
-      "news_type": "أمن سيبراني",
-      "product_name": "NGINX Web Server",
-      "region": "دولي",
-      "topic_key": "nginx-nginx2root-vulnerabilities-rce",
-      "keywords": [
-        "NGINX",
-        "nginx2root",
-        "ثغرة أمنية",
-        "RCE",
-        "Linux",
-        "أمن سيبراني"
-      ]
-    },
-    "rejected_at": "2026-11-19T21:10:30.639505+00:00",
-    "details": {}
-  },
-  {
-    "title": "Sources: National Cyber Director Sean Cairncross is leaving now to let the White House get a successor confirmed before Democrats take the Senate in January (Axios)",
-    "link": "https://www.techmeme.com/261119/p53#a261119p53",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Axios : Sources: National Cyber Director Sean Cairncross is leaving now to let the White House get a successor confirmed before Democrats take the Senate in January &nbsp; &mdash;&nbsp; White House national cyber director Sean Cairncross is leaving his post, Axios has learned. &hellip; - Cairncross' departure was described as amicable.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-19T22:49:01.469350+00:00",
-    "details": {}
-  },
-  {
-    "title": "Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers",
-    "link": "https://databreaches.net/2026/11/19/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Ben Glickman and Alexander Saeedy report: Data from thousands of customers of Visa, Mastercard, and JPMorgan Chase have unnerved consumers in the last week. A Visa spokesman said no payments data, such as card numbers, were affected and Visa’s own systems weren’t involved or affected. It added that the incident involved a third-party service provider...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-19T22:49:01.477817+00:00",
-    "details": {}
-  },
-  {
-    "title": "Google spots first-ever autonomous AI cyberattack by Russian-speaking hackers targeting France",
-    "link": "https://databreaches.net/2026/11/19/google-spots-first-ever-autonomous-ai-cyberattack-by-russian-speaking-hackers-targeting-france/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Jonah Davidov reports: An AI tool developed by Russian-speaking hackers carried out the first-ever fully automated cyberattack, according to a Monday report by Google&#8217;s Threat Intelligence Group. Multiple threat actors have been observed &#8220;abusing open-source, agentic penetration (pentesting) frameworks to autonomously name discrete phases and specific operational tasks during live intr",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-19T22:49:01.486915+00:00",
-    "details": {}
-  },
-  {
     "title": "Anthropic shares fell ~5% in after-hours trading following its debut, after raising a record $107.3B in its IPO (Bloomberg)",
     "link": "https://www.techmeme.com/261119/p61#a261119p61",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11533,6 +11450,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-19T18:00:29.870897+00:00",
+    "details": {}
+  },
+  {
+    "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+    "link": "https://www.techmeme.com/261219/p15#a261219p15",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &nbsp; &mdash;&nbsp; Fully automated underground wastewater plant highlights the country's advances in water technology",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T00:17:42.239202+00:00",
+    "details": {}
+  },
+  {
+    "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+    "link": "https://www.techmeme.com/261219/p14#a261219p14",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 &nbsp; &mdash;&nbsp; They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T00:17:42.246505+00:00",
+    "details": {}
+  },
+  {
+    "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+    "link": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Jennifer Keiller reports: The province estimates about 350,000 people may be affected by the recent cyberattack on Alberta government systems. In a news release Saturday, the province said the number could fluctuate as it reviews the leaked data and identifies duplicate records. The province says the exposed personal information may include names, birthdates, addresses, health...",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-20T00:17:42.251279+00:00",
     "details": {}
   }
 ]

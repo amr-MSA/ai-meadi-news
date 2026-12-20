@@ -1,32 +1,5 @@
 [
   {
-    "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
-    "link": "https://www.techmeme.com/261212/p17#a261212p17",
-    "summary": "كشف تقرير صادر عن مراقب الخصوصية المعين من قبل محكمة الإفلاس أن منصة الذكاء الاصطناعي Character.AI جمعت بيانات شخصية لأكثر من 190 مليون مستخدم منذ عام 2021، من بينهم أكثر من 100 مليون مستخدم قد تكون أعمارهم دون سن الثامنة عشرة، مما أثار مخاوف وتدقيقاً أمنياً وقانونياً حول سلامة وخصوصية القاصرين على المنصة.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "character-ai-user-data-collection-minors",
-    "event_key": "character ai|2026 12|خصوصية وبيانات|character ai|أمريكا الشمالية",
-    "company_name": "Character.AI",
-    "event_year_month": "2026-12",
-    "news_type": "خصوصية وبيانات",
-    "product_name": "Character.AI",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "Character.AI",
-      "خصوصية",
-      "بيانات",
-      "قاصرين",
-      "ذكاء اصطناعي"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-12T21:12:08.256448+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟢",
-    "telegram_message_id": 375,
-    "telegram_message_url": "https://t.me/Eng_limitless/375"
-  },
-  {
     "title": "EVE Online data breach exposes players’ real-world identities",
     "link": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
     "summary": "تعرضت لعبة EVE Online لاختراق أمني أدى إلى كشف بيانات تسمح بربط شخصيات اللاعبين داخل اللعبة بهوياتهم في العالم الحقيقي. وشملت البيانات المسرّبة عناوين البريد الإلكتروني وأسماء المستخدمين والأسماء الكاملة وتواريخ الميلاد، بينما لم يشمل الخرق كلمات المرور أو معلومات الدفع المالي.",
