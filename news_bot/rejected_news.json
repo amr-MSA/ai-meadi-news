@@ -11691,5 +11691,62 @@
     },
     "rejected_at": "2026-12-20T22:56:49.483100+00:00",
     "details": {}
+  },
+  {
+    "title": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
+    "link": "https://www.techmeme.com/261220/p24#a261220p24",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Chris Metinko / Axios : Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M &nbsp; &mdash;&nbsp; QuamCore, a superconducting quantum computer developer, raised a $34 million Series A extension, co-founder and CEO Alon Cohen tells Axios Pro.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T02:57:53.638950+00:00",
+    "details": {}
+  },
+  {
+    "title": "Writing artisinal code still sparks joy",
+    "link": "https://getsmall.xyz/post/cmxwn47r80gopf70lxmhcq64b",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://getsmall.xyz/post/cmxwn47r80gopf70lxmhcq64b Comments URL: https://news.ycombinator.com/item?id=50984354 Points: 2 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T02:57:53.643805+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)",
+    "link": "https://github.com/techwithshadab/pqaudit",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/techwithshadab/pqaudit Comments URL: https://news.ycombinator.com/item?id=50983784 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T02:57:53.649910+00:00",
+    "details": {}
   }
 ]
