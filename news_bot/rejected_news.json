@@ -1,43 +1,5 @@
 [
   {
-    "title": "Sources: Masayoshi Son recently explored a possible $1T buyout of SK Hynix; SoftBank says the deal is \"no longer under active consideration\" (The Information)",
-    "link": "https://www.techmeme.com/261120/p45#a261120p45",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "The Information : Sources: Masayoshi Son recently explored a possible $1T buyout of SK Hynix; SoftBank says the deal is &ldquo;no longer under active consideration&rdquo; &nbsp; &mdash;&nbsp; SoftBank CEO Masayoshi Son recently approached Wall Street institutions about financing a possible trillion-dollar buyout of memory chip giant SK Hynix &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T04:38:20.026813+00:00",
-    "details": {}
-  },
-  {
-    "title": "Ransomware: What we know about the arrests of Chaos affiliates",
-    "link": "https://databreaches.net/2026/11/20/ransomware-what-we-know-about-the-arrests-of-chaos-affiliates/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Valéry Rieß-Marchive reports: The Ukraininan authorities have released further details regarding four individuals arrested as part of a wider ransomware investigation into the cyber criminal ransomware underground. The four detainees linked to the so-called Chaos ransomware operation – a group that has only recently come to light – are described as members of a 27-person...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T04:38:20.033340+00:00",
-    "details": {}
-  },
-  {
     "title": "An interview with Google DeepMind in-house philosopher Henry Shevlin on being hired to work on machine consciousness, human-AI relationships, and AGI readiness (Cristina Criddle/Financial Times)",
     "link": "https://www.techmeme.com/261121/p6#a261121p6",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11747,6 +11709,177 @@
       "keywords": []
     },
     "rejected_at": "2026-12-21T02:57:53.649910+00:00",
+    "details": {}
+  },
+  {
+    "title": "ag-ui-protocol/ag-ui",
+    "link": "https://github.com/ag-ui-protocol/ag-ui",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. https://ag-ui.com The open protocol that connects any agent to any app. Docs · Examples · Spec · Discord AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications. Agents don't fit the request/response model. They stream tokens, call tools mid-response,",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:11.479258+00:00",
+    "details": {}
+  },
+  {
+    "title": "1jehuang/jcode",
+    "link": "https://github.com/1jehuang/jcode",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows https://jcode.sh jcode High-performance coding agents. Run agents in parallel with one shared background process. jcode performance demonstration (1x speed) Installation # macOS &amp; Linux curl -fsSL https://jcode.sh/install | bash Windows: Open PowerShell (not Git Bash) and run: irm https://jcode.sh/",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:11.482731+00:00",
+    "details": {}
+  },
+  {
+    "title": "google-research/harness2",
+    "link": "https://github.com/google-research/harness2",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system. Harness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels o",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:11.497582+00:00",
+    "details": {}
+  },
+  {
+    "title": "SnailSploit/Claude-Red",
+    "link": "https://github.com/SnailSploit/Claude-Red",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. claude-red Offensive security skills for Claude — drop-in SKILL.md files that turn Claude into a context-aware red tea",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:11.501467+00:00",
+    "details": {}
+  },
+  {
+    "title": "openhackai/OpenHack",
+    "link": "https://github.com/openhackai/OpenHack",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. OpenHack does two things: Source scans map your codebase, assign focused source reviews, chall",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:11.512052+00:00",
+    "details": {}
+  },
+  {
+    "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)",
+    "link": "https://www.techmeme.com/261221/p17#a261221p17",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Grady McGregor / Bloomberg : After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a &ldquo;silicon curtain&rdquo; over AI, among the most senior officials to do so &nbsp; &mdash;&nbsp; China warned the US against raising a &ldquo;silicon curtain&rdquo; over artificial intelligence as Washington moves closer to enacting &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:32.939780+00:00",
+    "details": {}
+  },
+  {
+    "title": "Timothée Chalamet uses his SNL close to urge lawmakers to add AI \"guardrails\"; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X (Raquel Coronell Uribe/NBC News)",
+    "link": "https://www.techmeme.com/261221/p16#a261221p16",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Raquel Coronell Uribe / NBC News : Timoth&eacute;e Chalamet uses his SNL close to urge lawmakers to add AI &ldquo;guardrails&rdquo;; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X &nbsp; &mdash;&nbsp; Incoming Senate Majority Leader Chuck Schumer, D-N.Y., has said AI regulation will be a top priority in the new Congress.",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:32.946767+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Rattle-agent –Claude Code skill that proves code with Anthropic Rattle",
+    "link": "https://github.com/wantedvikas/rattle-agent",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/wantedvikas/rattle-agent Comments URL: https://news.ycombinator.com/item?id=50988530 Points: 1 # Comments: 1",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:32.951422+00:00",
+    "details": {}
+  },
+  {
+    "title": "Achieving memory reductions by compiling our code with Bun 1.5.0 AOT",
+    "link": "https://scrydon.com/insights/2026/12/20/bun-1-5-at-scrydon/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://scrydon.com/insights/2026/12/20/bun-1-5-at-scrydon/ Comments URL: https://news.ycombinator.com/item?id=50987792 Points: 3 # Comments: 1",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T11:19:32.955692+00:00",
     "details": {}
   }
 ]
