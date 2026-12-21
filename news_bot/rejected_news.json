@@ -1,138 +1,5 @@
 [
   {
-    "title": "An interview with Google DeepMind in-house philosopher Henry Shevlin on being hired to work on machine consciousness, human-AI relationships, and AGI readiness (Cristina Criddle/Financial Times)",
-    "link": "https://www.techmeme.com/261121/p6#a261121p6",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Cristina Criddle / Financial Times : An interview with Google DeepMind in-house philosopher Henry Shevlin on being hired to work on machine consciousness, human-AI relationships, and AGI readiness &nbsp; &mdash;&nbsp; The in-house philosopher on the problem of consciousness and what it might feel like to be an AI agent",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T13:51:05.577803+00:00",
-    "details": {}
-  },
-  {
-    "title": "How quantum computers built from laser-trapped atoms may correct qubit errors more easily than supercooled chips, speeding the race to a usable machine (Cade Metz/New York Times)",
-    "link": "https://www.techmeme.com/261121/p5#a261121p5",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Cade Metz / New York Times : How quantum computers built from laser-trapped atoms may correct qubit errors more easily than supercooled chips, speeding the race to a usable machine &nbsp; &mdash;&nbsp; Optical tools in a quantum computer at Harvard University.Lucy Lu for The New York Times&nbsp; &mdash;&nbsp; For almost a decade, a Google lab in Santa Barbara &hellip;",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T13:51:05.587327+00:00",
-    "details": {}
-  },
-  {
-    "title": "PHP security updates fix 18 flaws, including critical RCE bugs",
-    "link": "https://databreaches.net/2026/11/21/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Lawrence Abrams reports: The PHP dev team released security updates for 18 vulnerabilities, including critical flaws that could allow unauthenticated attackers to remotely execute code on vulnerable servers. The updates were released Thursday, November 19, for all supported PHP branches, with PHP 8.5.13, 8.4.28, 8.3.37, and 8.2.36 now available. Security firm Aikido reports that the...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T13:51:05.593675+00:00",
-    "details": {}
-  },
-  {
-    "title": "FBI hacked again; criminal information database targeted",
-    "link": "https://databreaches.net/2026/11/21/fbi-hacked-again-criminal-information-database-targeted/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "First Post reports: The database of the Federal Bureau of Investigation (FBI) was hacked yet again, raising concerns over growing cyberattacks against governmental institutions in the United States. Two sources close to the matter told CNN that there has been an apparent breach of its nationwide criminal information database that serves as a lifeline between...",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T13:51:05.599765+00:00",
-    "details": {}
-  },
-  {
-    "title": "Investigation: Alice Huang had ties to gaming firms, alleged Prince Group figures and hundreds of shell companies in a network moving Nvidia chips to China (Financial Times)",
-    "link": "https://www.techmeme.com/261121/p9#a261121p9",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Financial Times : Investigation: Alice Huang had ties to gaming firms, alleged Prince Group figures and hundreds of shell companies in a network moving Nvidia chips to China &nbsp; &mdash;&nbsp; Chinese executive in romantic relationship with former Nvidia CEO Jensen Huang had connections to the lucrative trade moving chips to China",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T20:18:36.817783+00:00",
-    "details": {}
-  },
-  {
-    "title": "Show HN: Openski.org – Open-source ski map editor and navigator",
-    "link": "https://openski.org/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://openski.org/ Comments URL: https://news.ycombinator.com/item?id=50593198 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T20:18:36.827039+00:00",
-    "details": {}
-  },
-  {
-    "title": "The People's Code",
-    "link": "https://thepeoplescode.us/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://thepeoplescode.us/ Comments URL: https://news.ycombinator.com/item?id=50592120 Points: 1 # Comments: 2",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-21T20:18:36.833941+00:00",
-    "details": {}
-  },
-  {
     "title": "Researchers used canary credentials in requests to AI routers like OpenRouter and Vercel, even under \"ZDR\" policies, and saw \"privacy\" often broken, keys stolen (Dan Goodin/Ars Technica)",
     "link": "https://www.techmeme.com/261121/p10#a261121p10",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11880,6 +11747,82 @@
       "keywords": []
     },
     "rejected_at": "2026-12-21T11:19:32.955692+00:00",
+    "details": {}
+  },
+  {
+    "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+    "link": "https://www.techmeme.com/261221/p38#a261221p38",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Russell Brandom / TechCrunch : Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software &nbsp; &mdash;&nbsp; On Monday, Anthropic updated its Sonnet and Opus models to version 5.6.&nbsp; The update comes roughly three months after the release &hellip;",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T20:32:07.592811+00:00",
+    "details": {}
+  },
+  {
+    "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Claude)",
+    "link": "https://www.techmeme.com/261221/p37#a261221p37",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Claude : Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset &nbsp; &mdash;&nbsp; From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T20:32:07.598442+00:00",
+    "details": {}
+  },
+  {
+    "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
+    "link": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T20:32:07.603181+00:00",
+    "details": {}
+  },
+  {
+    "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
+    "link": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Saptam Modak reports: A criminal group calling itself Ven0m posted what it says is data lifted from the civil servants’ database of Wallis, the Swiss canton, late on Saturday, 19 December. AFP reported the breach on Sunday, 20 December, at 8:21 pm IST (9:51 am EST). Ven0m claims 20,000 email addresses. More than half are...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-21T20:32:07.607603+00:00",
     "details": {}
   }
 ]
