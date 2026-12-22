@@ -1,81 +1,5 @@
 [
   {
-    "title": "Researchers used canary credentials in requests to AI routers like OpenRouter and Vercel, even under \"ZDR\" policies, and saw \"privacy\" often broken, keys stolen (Dan Goodin/Ars Technica)",
-    "link": "https://www.techmeme.com/261121/p10#a261121p10",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Dan Goodin / Ars Technica : Researchers used canary credentials in requests to AI routers like OpenRouter and Vercel, even under &ldquo;ZDR&rdquo; policies, and saw &ldquo;privacy&rdquo; often broken, keys stolen &nbsp; &mdash;&nbsp; Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services &hellip;",
-    "reason": "مكرر في السجل: link",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T01:44:49.188999+00:00",
-    "details": {}
-  },
-  {
-    "title": "Matchmakers say more tech workers fear romantic espionage after the Jensen Huang scandal; an AI companion app pitches \"zero espionage\" executive girlfriends (Wired)",
-    "link": "https://www.techmeme.com/261121/p11#a261121p11",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Wired : Matchmakers say more tech workers fear romantic espionage after the Jensen Huang scandal; an AI companion app pitches &ldquo;zero espionage&rdquo; executive girlfriends &nbsp; &mdash;&nbsp; The Jensen Huang scandal is the latest fuel for dating anxieties among newly rich and powerful tech workers.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T01:45:06.890426+00:00",
-    "details": {}
-  },
-  {
-    "title": "I made my daily notes app open source with free iOS<>Mac syncing",
-    "link": "https://github.com/zlwaterfield/cue",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://github.com/zlwaterfield/cue Comments URL: https://news.ycombinator.com/item?id=50595419 Points: 1 # Comments: 0",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T01:45:06.896789+00:00",
-    "details": {}
-  },
-  {
-    "title": "Open-Source FPGA The \"startup idea\" to \"go big fast\"",
-    "link": "https://news.ycombinator.com/item?id=50595097",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "FPGAs are general purpose and can be made to do anything. They are basically a function of the number of repeated elements. They are \"commodity items\" except for one fact. The current FPGA manufacturers won't disclose the details of the design internals to \"protect their intellectual property\". Only small FPGAs have been reverse engineered and there are some high-quality tools that have been devel",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T01:45:06.902729+00:00",
-    "details": {}
-  },
-  {
     "title": "Current and former officials from the US and other countries describe the Chinese spy agency MSS' campaign to help Chinese companies acquire advanced AI chips (New York Times)",
     "link": "https://www.techmeme.com/261122/p5#a261122p5",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11823,6 +11747,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-21T20:32:07.607603+00:00",
+    "details": {}
+  },
+  {
+    "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+    "link": "https://www.techmeme.com/261221/p48#a261221p48",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Hewa : An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months &nbsp; &mdash;&nbsp; A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T02:56:38.766760+00:00",
+    "details": {}
+  },
+  {
+    "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+    "link": "https://www.techmeme.com/261221/p47#a261221p47",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Ana Maria Constantin / The Next Web : Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland &nbsp; &mdash;&nbsp; Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or Switzerland.&nbsp; Free users can now run its agents in the cloud.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T02:56:38.772189+00:00",
+    "details": {}
+  },
+  {
+    "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
+    "link": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "It&#8217;s been a busy day for news related to ShinyHunters. The following is a press release from the DOJ, which just unsealed a second superseding indictment against Adel el Mainey and Rafael Lenoir that they have been sitting on since December 2025: A grand jury indictment unsealed today in U.S. District Court for the Western...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T02:56:38.775828+00:00",
     "details": {}
   }
 ]
