@@ -1,100 +1,5 @@
 [
   {
-    "title": "Jony Ive, ex-OpenAI product designer Joey Flynn, and others on Silicon Valley's obsession with \"taste\" as a moat against AI slop and whether AI can learn it (Jonah Weiner/New York Times)",
-    "link": "https://www.techmeme.com/261122/p7#a261122p7",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Jonah Weiner / New York Times : Jony Ive, ex-OpenAI product designer Joey Flynn, and others on Silicon Valley's obsession with &ldquo;taste&rdquo; as a moat against AI slop and whether AI can learn it &nbsp; &mdash;&nbsp; To move through A.I.-era San Francisco as a relatively normal person is to confront the sheer volume of bewildering concepts that tech has lately thrust upon us.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T17:28:38.934950+00:00",
-    "details": {}
-  },
-  {
-    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-    "link": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://bjin.github.io/go-codegolf-benchmark/#leaderboard Comments URL: https://news.ycombinator.com/item?id=50601280 Points: 2 # Comments: 1",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T17:28:38.944061+00:00",
-    "details": {}
-  },
-  {
-    "title": "Checking agent code against your intent",
-    "link": "https://leangineer.com/blog/checking-agent-code/",
-    "source_name": "Hacker News - بحث leak/breach",
-    "summary": "Article URL: https://leangineer.com/blog/checking-agent-code/ Comments URL: https://news.ycombinator.com/item?id=50600875 Points: 1 # Comments: 1",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T17:28:38.951428+00:00",
-    "details": {}
-  },
-  {
-    "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
-    "link": "https://databreaches.net/2026/11/22/dialing-for-data-inside-the-coms-high-profile-heists/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "From a new article by Unit 42: Unit 42 has tracked and responded to numerous waves of vishing attacks conducted by Com-affiliated threat actors in recent months. The attacks have led to data theft and extortion attempts. This activity has targeted data-rich industries, such as financial services, healthcare and legal services. Targeted organizations were primarily...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T17:28:38.960040+00:00",
-    "details": {}
-  },
-  {
-    "title": "Information and Privacy Commissioner confirms health authority updates following snooping incidents related to Lapu Lapu Day Festival",
-    "link": "https://databreaches.net/2026/11/22/information-and-privacy-commissioner-confirms-health-authority-updates-following-snooping-incidents-related-to-lapu-lapu-day-festival/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "The Office of the Information and Privacy Commissioner of British Columbia issued a news release: Following a February 2026 investigation report that revealed 71 snooping incidents by 36 healthcare workers related to the 2025 Lapu Lapu Day Festival, Information and Privacy Commissioner Michael Harvey has confirmed that the health authorities involved (the Fraser Health Authority,...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-22T17:28:38.970033+00:00",
-    "details": {}
-  },
-  {
     "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
     "source_name": "BleepingComputer",
@@ -11951,6 +11856,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-22T10:55:53.203568+00:00",
+    "details": {}
+  },
+  {
+    "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more (No Priors on YouTube)",
+    "link": "https://www.techmeme.com/261222/p33#a261222p33",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "No Priors on YouTube : An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more &nbsp; &mdash;&nbsp; NVIDIA's next chapter could reshape not just AI, but America's economy, national security, and the future of the company itself.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T18:27:51.948340+00:00",
+    "details": {}
+  },
+  {
+    "title": "Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more (Mistral Blog)",
+    "link": "https://www.techmeme.com/261222/p32#a261222p32",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Mistral Blog : Mistral announces Mistral Discovery, an internal Bell Labs-style research team of ~12 focused on fundamental scientific problems, physical simulations, and more &nbsp; &mdash;&nbsp; Recent months have brought extraordinary advances in mathematics, biology and computer science.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T18:27:51.958041+00:00",
+    "details": {}
+  },
+  {
+    "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+    "link": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Ayesha Irum MS reports: Britain&#8217;s tax authority, HM Revenue and Customs (HMRC), is facing scrutiny after a 2023 cyberattack exposed personal information linked to 8.5 million taxpayers through an unpatched server vulnerability. The UK&#8217;s Information Commissioner&#8217;s Office (ICO) reprimanded the agency over its security failures, while questions have emerged about why affected indivi",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-22T18:27:51.965412+00:00",
     "details": {}
   }
 ]

@@ -1,31 +1,5 @@
 [
   {
-    "title": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation (Yuliya Chernova/Wall Street Journal)",
-    "link": "https://www.techmeme.com/261215/p24#a261215p24",
-    "summary": "أفادت تقارير صحفية نقلاً عن مصادر مطلعة أن شركة All Purpose الناشئة والمتخصصة في منصات تنسيق وكلاء الذكاء الاصطناعي المتعددين، جمعت 180 مليون دولار في جولة تمويلية من الفئة (A)، مما يرفع تقييمها إلى أكثر من مليار دولار. وتأتي هذه الجولة للشركة التي احتضنها شريك شركة NEA أندرو شون بعد أشهر قليلة من تأسيسها.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "all-purpose-ai-series-a-funding",
-    "event_key": "all purpose|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
-    "company_name": "All Purpose",
-    "event_year_month": "2026-12",
-    "news_type": "ذكاء اصطناعي",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "All Purpose",
-      "AI Agents",
-      "Venture Capital",
-      "Series A"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-15T13:32:18.604928+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 383,
-    "telegram_message_url": "https://t.me/Eng_limitless/383"
-  },
-  {
     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     "summary": "تعرضت البنية التحتية لخوادم تحديث برنامج SerDia المستخدَم في فحص وتشخيص محركات شركة DEUTZ لخرق أمني ضمن هجوم استهدف سلسلة التوريد، مما أسفر عن إصابة مئات المؤسسات ببرمجيات خبيثة متخصصة في سرقة البيانات الاعتمادية والبيانات الحساسة.",
@@ -858,5 +832,31 @@
     "reliability_level": "🟡",
     "telegram_message_id": 404,
     "telegram_message_url": "https://t.me/Eng_limitless/404"
+  },
+  {
+    "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+    "link": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "summary": "أكدت خدمة البريد بالولايات المتحدة (USPS) وقوع حادث أمني بعد أن زعمت مجموعة الابتزاز والقرصنة المعروفة باسم 'The Cabal' سرقة بيانات مالية وشخصية تعود للموظفين والعملاء. وأوضحت الهيئة أن الحادث تم احتواؤه وأن أنظمتها التشغيلية لا تزال تعمل بشكل طبيعي.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "usps-cabal-cyberattack-data-theft",
+    "event_key": "usps|2026 12|أمن سيبراني|غير محدد|أمريكا الشمالية",
+    "company_name": "USPS",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "USPS",
+      "The Cabal",
+      "cyberattack",
+      "data breach"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-22T18:27:51.935528+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 405,
+    "telegram_message_url": "https://t.me/Eng_limitless/405"
   }
 ]
