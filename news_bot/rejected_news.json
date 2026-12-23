@@ -1,43 +1,5 @@
 [
   {
-    "title": "Alexandr Wang says the Riemann Hypothesis proof shows AI will surpass humans in every field, including AI research, and calls for AI safety and alignment (Alexandr Wang/@alexandr_wang)",
-    "link": "https://www.techmeme.com/261122/p19#a261122p19",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Alexandr Wang / @alexandr_wang : Alexandr Wang says the Riemann Hypothesis proof shows AI will surpass humans in every field, including AI research, and calls for AI safety and alignment &nbsp; &mdash;&nbsp; Superintelligence is Arriving",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-23T04:32:38.535018+00:00",
-    "details": {}
-  },
-  {
-    "title": "Arva AI, which builds AI agents for banks' financial-crime compliance teams and counts Wise as a customer, raised a $20M Series A led by Arthur Ventures (Ryan Lawler/Axios)",
-    "link": "https://www.techmeme.com/261122/p18#a261122p18",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Ryan Lawler / Axios : Arva AI, which builds AI agents for banks' financial-crime compliance teams and counts Wise as a customer, raised a $20M Series A led by Arthur Ventures &nbsp; &mdash;&nbsp; Arva AI, which builds AI agents for banks' financial-crime compliance teams, has raised $20 million in Series A funding, CEO Rhim Shah tells Axios Pro exclusively.",
-    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-23T04:32:38.547361+00:00",
-    "details": {}
-  },
-  {
     "title": "Nvidia's board says it is starting a search to fill a new position, Chief Compliance Officer, reporting to the Nominating and Corporate Governance Committee (Anhata Rooprai/Reuters)",
     "link": "https://www.techmeme.com/261123/p28#a261123p28",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -11970,6 +11932,272 @@
       "keywords": []
     },
     "rejected_at": "2026-12-23T00:02:01.940591+00:00",
+    "details": {}
+  },
+  {
+    "title": "NVIDIA/NOCA",
+    "link": "https://github.com/NVIDIA/NOCA",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. https://docs.nvidia.com/noca/docs/overview Run AI agents across multiple desktops from one terminal. Docs &nbsp;·&nbsp; Quick Start &nbsp;·&nbsp; CLI Reference &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Blog &nbsp;·&nbsp; Security NOCA is an experi",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.527158+00:00",
+    "details": {}
+  },
+  {
+    "title": "google/skills",
+    "link": "https://github.com/google/skills",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Agent Skills for Google products and technologies Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud . Installation npx skills add google/skills When prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global). If npx is not available in your environment, install Node.js",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.541072+00:00",
+    "details": {}
+  },
+  {
+    "title": "alibaba/open-code-review",
+    "link": "https://github.com/alibaba/open-code-review",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. https://open-codereview.ai OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia |",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.574348+00:00",
+    "details": {}
+  },
+  {
+    "title": "twbs/bootstrap",
+    "link": "https://github.com/twbs/bootstrap",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. https://getbootstrap.com Bootstrap Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog Bootstrap 6 Our default branch is for development of our Bootstrap 6 release. Head to the v5-dev bra",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.594646+00:00",
+    "details": {}
+  },
+  {
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 Bahasa Indonesia | 🇯🇵 日本語 | 🇰🇷 한국어 | 🇻🇳 Tiếng Việt | 🇨🇳 简体中文 | 🇭🇰 繁體中文 | 🇺🇸 English | 🇺🇦 Українська | 🇫🇷 Français | 🇮🇷 فارسی | 🇹🇷 Türkçe An AI skill that provides design intelligence for building professional UI/UX across mult",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.601365+00:00",
+    "details": {}
+  },
+  {
+    "title": "earendil-works/pi",
+    "link": "https://github.com/earendil-works/pi",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md . Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with extensions , skills , prompt templates , and theme",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.610606+00:00",
+    "details": {}
+  },
+  {
+    "title": "Jakubantalik/transitions.dev",
+    "link": "https://github.com/Jakubantalik/transitions.dev",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. https://transitions.dev/ Transitions.dev Transitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each. Live site: https://transitions.dev/ Transitions # Name What it shows",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.615573+00:00",
+    "details": {}
+  },
+  {
+    "title": "vitejs/vite",
+    "link": "https://github.com/vitejs/vite",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Next generation frontend tooling. It's fast! http://vite.dev Vite ⚡ Next Generation Frontend Tooling 💡 Instant Server Start ⚡️ Lightning Fast HMR 🛠️ Rich Features 📦 Optimized Build 🔩 Universal Plugin Interface 🔑 Fully Typed APIs Vite (French word for \"quick\", pronounced /viːt/ , like \"veet\") is a build tool that aims to provide a faster and leaner development experience for modern web projects. It",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.620005+00:00",
+    "details": {}
+  },
+  {
+    "title": "hacksider/Deep-Live-Cam",
+    "link": "https://github.com/hacksider/Deep-Live-Cam",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "real time face swap and one-click video deepfake with only a single image https://deeplivecam.net/ Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click and only a single image. Disclaimer This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even us",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:13.629066+00:00",
+    "details": {}
+  },
+  {
+    "title": "Q&A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more (Dwarkesh Patel/Dwarkesh Podcast)",
+    "link": "https://www.techmeme.com/261223/p4#a261223p4",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Dwarkesh Patel / Dwarkesh Podcast : Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more &nbsp; &mdash;&nbsp; The most important and neglected trend in AI.&nbsp; &mdash;&nbsp; Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:40.787526+00:00",
+    "details": {}
+  },
+  {
+    "title": "Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom (Financial Times)",
+    "link": "https://www.techmeme.com/261223/p3#a261223p3",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Financial Times : Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom &nbsp; &mdash;&nbsp; Makers of genetic sequencers, beakers and test tubes add $270bn to market valuations in 2026, according to FT analysis",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:40.796688+00:00",
+    "details": {}
+  },
+  {
+    "title": "The End of Open CI/CD: Why Code Access Shouldn't Equal Production Authority",
+    "link": "https://www.harness.io/blog/the-end-of-open-ci-cd-why-code-access-shouldnt-equal-production-authority",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://www.harness.io/blog/the-end-of-open-ci-cd-why-code-access-shouldnt-equal-production-authority Comments URL: https://news.ycombinator.com/item?id=51019507 Points: 3 # Comments: 0",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:40.803153+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
+    "link": "https://github.com/Kanai2003/shelp",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/Kanai2003/shelp Comments URL: https://news.ycombinator.com/item?id=51019356 Points: 8 # Comments: 0",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:40.809530+00:00",
+    "details": {}
+  },
+  {
+    "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
+    "link": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing currently is fundamentally changing the incident response landscape. Organizations are struggling to secure experienced legal counsel, forensic investigators and other critical resources. As organizations rethink how they respond to cybersecurity incidents, regulators must also reconsider their expectations. For years, or",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T07:59:40.815508+00:00",
     "details": {}
   }
 ]
