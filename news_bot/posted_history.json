@@ -915,5 +915,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+    "link": "https://www.techmeme.com/261223/p29#a261223p29",
+    "summary": "وافقت شركة باولو ألتو نيتوركس (Palo Alto Networks) على الاستحواذ على الشركة الناشئة Terra Security المتخصصة في تطوير وكلاء ذكاء اصطناعي يقدمون محاكاة للهجمات السيبرانية واكتشاف الثغرات. وبحسب مصادر مطلعة، قُدّرت قيمة الصفقة بنحو 550 مليون دولار.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "palo-alto-networks-acquires-terra-security",
+    "event_key": "palo alto networks|2026 12|أعمال وتقنية|terra security|أمريكا الشمالية",
+    "company_name": "Palo Alto Networks",
+    "event_year_month": "2026-12",
+    "news_type": "أعمال وتقنية",
+    "product_name": "Terra Security",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "Palo Alto Networks",
+      "Terra Security",
+      "استحواذ",
+      "ذكاء اصطناعي",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-23T20:58:36.348758+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 411,
+    "telegram_message_url": "https://t.me/Eng_limitless/411"
   }
 ]

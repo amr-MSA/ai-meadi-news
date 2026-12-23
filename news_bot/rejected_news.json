@@ -12446,5 +12446,62 @@
     },
     "rejected_at": "2026-12-23T19:28:04.297187+00:00",
     "details": {}
+  },
+  {
+    "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+    "link": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and identity card numbers are among the compromised information. Several...",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T20:57:46.876522+00:00",
+    "details": {}
+  },
+  {
+    "title": "Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)",
+    "link": "https://www.techmeme.com/261223/p28#a261223p28",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Reuters : Sources: DAZN, valued at &pound;16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks &nbsp; &mdash;&nbsp; The money-losing sports streaming platform DAZN, led by British-American billionaire Len Blavatnik &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T20:58:36.359600+00:00",
+    "details": {}
+  },
+  {
+    "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
+    "link": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Over on SuspectFile, Marco A. De Felice reports: Jacksonville University (JU) is an independent private university located in Jacksonville, Florida, United States. Founded in 1934, the institution offers more than 100 academic programs, including undergraduate degrees, master’s degrees, and doctoral programs. Its academic areas include business, engineering, marine sciences, nursing, and aviation,",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T20:58:36.366123+00:00",
+    "details": {}
   }
 ]
