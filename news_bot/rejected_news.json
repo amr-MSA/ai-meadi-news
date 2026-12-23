@@ -12199,5 +12199,100 @@
     },
     "rejected_at": "2026-12-23T07:59:40.815508+00:00",
     "details": {}
+  },
+  {
+    "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+    "link": "https://www.techmeme.com/261223/p22#a261223p22",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Sherif Saed / Eurogamer.net : Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo &nbsp; &mdash;&nbsp; &ldquo;I'm really disappointed and stressed out.&rdquo;&nbsp; &mdash;&nbsp; Follow Basement to the Sky &hellip; F&eacute;lix &ldquo;xQc&rdquo; Lengyel &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T15:32:45.491902+00:00",
+    "details": {}
+  },
+  {
+    "title": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+    "link": "https://www.techmeme.com/261223/p21#a261223p21",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "SemiAnalysis : Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data &nbsp; &mdash;&nbsp; PolicyAnalysis is back!&nbsp; We had no intention to become a think tank, but... here we are.&nbsp; &mdash;&nbsp; Lets recap the last few weeks:",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T15:32:45.499845+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: FluxDesk – Open-source remote desktop that is fast and better",
+    "link": "https://github.com/Fluxdeskk/FluxDesk",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Keeping things simple there were lot of issues with existing remote desktop softwares - paid plans , lack of features , no options for virtual screens , slow and laggy , doesn't allow more than one connection at a time. So I created a remote desktop of my own named FluxDesk that has all the features and is far better than existing remote desktop softwares in the market and is completely free and o",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T15:32:45.505517+00:00",
+    "details": {}
+  },
+  {
+    "title": "My open-source project has 1 GitHub star and 24 contributors",
+    "link": "https://github.com/nolawi/codegrowth",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/nolawi/codegrowth Comments URL: https://news.ycombinator.com/item?id=51023980 Points: 2 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T15:32:45.510623+00:00",
+    "details": {}
+  },
+  {
+    "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+    "link": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with directives from the National Cyber Security Agency (NCSA). Bangladesh Bank...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-23T15:32:45.516451+00:00",
+    "details": {}
   }
 ]

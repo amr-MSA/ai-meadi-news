@@ -831,5 +831,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+    "link": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+    "summary": "تسبب اختراق سيبراني استهدف شركة البرمجيات \"Total Waste Solutions\" (TWS) في بلجيكا في تسريب بيانات حساسة لسكان 143 بلدية. وشملت البيانات المسرّبة الأسماء والعناوين وتواريخ الميلاد وأرقام السجل الوطني وأرقام بطاقات الهوية، وذلك بحسب البيانات والقوائم الصادرة عن السلطات الفلمنكية.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "total-waste-solutions-belgium-cyberattack",
+    "event_key": "total waste solutions|2026 12|أمن سيبراني|غير محدد|أوروبا",
+    "company_name": "Total Waste Solutions",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "أوروبا",
+    "keywords": [
+      "بلجيكا",
+      "اختراق",
+      "تسريب بيانات",
+      "Total Waste Solutions",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-23T15:32:45.480713+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 408,
+    "telegram_message_url": "https://t.me/Eng_limitless/408"
   }
 ]
