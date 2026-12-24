@@ -1,50 +1,5 @@
 [
   {
-    "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-    "link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-    "source_name": "BleepingComputer",
-    "summary": "A threat actor breached the internal network of Korea Electric Power Corporation (KEPCO) and accessed two systems containing customer, employee, and contractor data. [...]",
-    "reason": "مكرر في السجل: link",
-    "rejection_stage": "history-duplicate",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T22:54:20.298286+00:00",
-    "details": {}
-  },
-  {
-    "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-    "link": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "source_name": "BleepingComputer",
-    "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-    "reason": "مكرر أو بلا تحديث جوهري: classification-exact",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "OpenAI",
-      "event_year_month": "2026-11",
-      "news_type": "أمن سيبراني",
-      "product_name": "Shirudo",
-      "region": "أمريكا الشمالية",
-      "topic_key": "openai-cisco-shirudo-linux-security-tool",
-      "keywords": [
-        "Shirudo",
-        "OpenAI",
-        "Cisco",
-        "Linux",
-        "أمن سيبراني",
-        "ذكاء اصطناعي"
-      ]
-    },
-    "rejected_at": "2026-11-24T22:54:43.304333+00:00",
-    "details": {}
-  },
-  {
     "title": "Utah prosecutors drop criminal charges against Kalshi and its co-founders, one day after the company halted operations in the state (Marshall Cohen/CNN)",
     "link": "https://www.techmeme.com/261124/p45#a261124p45",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -12483,6 +12438,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-24T19:23:31.177102+00:00",
+    "details": {}
+  },
+  {
+    "title": "Singapore Health Group Investigates Cyberattack",
+    "link": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial intelligence tools and allowed unauthorized access to information belonging to about 1.1 million people. The information potentially accessed includes names, contact details, national identification numbers, ages and admin",
+    "reason": "مكرر في السجل: link",
+    "rejection_stage": "history-duplicate",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T23:49:47.950380+00:00",
+    "details": {}
+  },
+  {
+    "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+    "link": "https://www.techmeme.com/261224/p25#a261224p25",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &nbsp; &mdash;&nbsp; When I reflect on my experience leading the writing on this report, I have two feelings.&nbsp; First: this was the real deal.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T23:50:36.253709+00:00",
+    "details": {}
+  },
+  {
+    "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
+    "link": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Kate Stephenson reports: Melbourne Dental Clinic patients have been left blindsided after their patient data was secretly stolen in an internal data breach. Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to blame. “The...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T23:50:36.261449+00:00",
     "details": {}
   }
 ]

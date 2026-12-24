@@ -909,5 +909,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+    "link": "https://www.techmeme.com/261224/p24#a261224p24",
+    "summary": "كشف تقرير أمني صادر عن شركة SOCRadar أن هجمات سيبرانية استُخدم فيها وكلاء ذكاء اصطناعي يعتمدون على إطار العمل مفتوح المصدر ARTEX طالت 51 منظمة حكومية أمريكية ونجحت في اختراق 3 شركات توفر خدمات للقطاع الدفاعي. وأوضح التقرير أن المهاجمين استخدموا الذكاء الاصطناعي لتنفيذ معظم العمليات الهجومية والاستطلاعية بعد تحديد الأهداف بشرياً.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "artex-ai-cyberattacks-us-defense-government",
+    "event_key": "socradar|2026 12|أمن سيبراني|artex|أمريكا الشمالية",
+    "company_name": "SOCRadar",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "ARTEX",
+    "region": "أمريكا الشمالية",
+    "keywords": [
+      "ARTEX",
+      "SOCRadar",
+      "أمن سيبراني",
+      "ذكاء اصطناعي",
+      "اختراق"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-24T23:50:36.245399+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 416,
+    "telegram_message_url": "https://t.me/Eng_limitless/416"
   }
 ]
