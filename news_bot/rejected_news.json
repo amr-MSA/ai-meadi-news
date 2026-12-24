@@ -1,81 +1,5 @@
 [
   {
-    "title": "Zipher, which uses AI agents to handle data workload execution and resource allocation, raised $53M across seed and Series A from TLV Partners and others (Duncan Riley/SiliconANGLE)",
-    "link": "https://www.techmeme.com/261124/p19#a261124p19",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Duncan Riley / SiliconANGLE : Zipher, which uses AI agents to handle data workload execution and resource allocation, raised $53M across seed and Series A from TLV Partners and others &nbsp; &mdash;&nbsp; Data infrastructure startup Zipher Technologies Ltd. today announced that it has raised $53 million in funding for a platform &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T14:23:33.459211+00:00",
-    "details": {}
-  },
-  {
-    "title": "The OpenClaw Foundation launches ShellBench to test 13 frontier AI models across five harnesses on 100 tasks; top AI models hit only a ~60% completion rate (Nat Rubio-Licht/The Deep View)",
-    "link": "https://www.techmeme.com/261124/p18#a261124p18",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Nat Rubio-Licht / The Deep View : The OpenClaw Foundation launches ShellBench to test 13 frontier AI models across five harnesses on 100 tasks; top AI models hit only a ~60% completion rate &nbsp; &mdash;&nbsp; Though agents have become a massive part of the enterprise AI conversation, new research suggests that these systems aren't always dependable.",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T14:23:33.468908+00:00",
-    "details": {}
-  },
-  {
-    "title": "HK: Gleneagles Hospital suspends app after data breach",
-    "link": "https://databreaches.net/2026/11/24/hk-gleneagles-hospital-suspends-app-after-data-breach/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "The Standard reports: Gleneagles Hospital Hong Kong has suspended its patient mobile app after detecting unauthorized access to personal data, including patients’ names, identity document numbers and contact details. In a statement posted on its website on Tuesday, the hospital said it detected unauthorized activity on November 18 involving security infrastructure supporting its My Gleneagles...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T14:23:33.474823+00:00",
-    "details": {}
-  },
-  {
-    "title": "Two unrelated database leaks expose 3.5 billion Uusernames, passwords, and documents",
-    "link": "https://databreaches.net/2026/11/24/two-unrelated-database-leaks-expose-3-5-billion-uusernames-passwords-and-documents/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Matt Burgess and Lily Hay Newman report two large entries for the &#8220;No need to hack when it&#8217;s leaking&#8221; files: More than 3.5 billion usernames, passwords, national identity numbers, and documents were left exposed to anyone online in two unrelated databases, according to new findings shared with WIRED. The massive troves included data from people...",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T14:23:33.481540+00:00",
-    "details": {}
-  },
-  {
     "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
     "link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
     "source_name": "BleepingComputer",
@@ -12331,6 +12255,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-24T11:02:15.311512+00:00",
+    "details": {}
+  },
+  {
+    "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+    "link": "https://www.techmeme.com/261224/p20#a261224p20",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration &nbsp; &mdash;&nbsp; Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T18:11:20.962596+00:00",
+    "details": {}
+  },
+  {
+    "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+    "link": "https://www.techmeme.com/261224/p19#a261224p19",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist &nbsp; &mdash;&nbsp; First photos of the AI wedding: OpenAI's agents tie the knot at a virtual lake&nbsp; &mdash;&nbsp; OpenAI has shared the wedding pictures of its own AI agents &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T18:11:20.973067+00:00",
+    "details": {}
+  },
+  {
+    "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+    "link": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Tawnell D. Hobbs, Danielle Ivory, and Yanan Sun report: In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients. The hackers,...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T18:11:20.979588+00:00",
     "details": {}
   }
 ]

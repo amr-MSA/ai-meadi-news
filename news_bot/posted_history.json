@@ -884,5 +884,32 @@
     "reliability_level": "🟢",
     "telegram_message_id": 413,
     "telegram_message_url": "https://t.me/Eng_limitless/413"
+  },
+  {
+    "title": "Singapore Health Group Investigates Cyberattack",
+    "link": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+    "summary": "تُجري مجموعة الخدمات الصحية الحكومية في سنغافورة (NHG Health) بالتعاون مع الوكالة الوطنية لتقنية الصحة (Synapxe) تحقيقات موسعة بشأن هجوم سيبراني يُعتقد أنه تم باستخدام أدوات الذكاء الاصطناعي. وأدى الهجوم إلى وصول غير مصرح به لبيانات شخصية تابعة لنحو 1.1 مليون شخص، وشملت البيانات المتأثرة الأسماء وأرقام الهوية الوطنية ومعلومات الاتصال والفئات العمرية.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "singapore-nhg-health-synapxe-cyberattack",
+    "event_key": "nhg health|2026 12|أمن سيبراني|غير محدد|آسيا",
+    "company_name": "NHG Health",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "آسيا",
+    "keywords": [
+      "سنغافورة",
+      "أمن سيبراني",
+      "تسريب بيانات",
+      "ذكاء اصطناعي",
+      "NHG Health"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-24T18:11:20.950177+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 414,
+    "telegram_message_url": "https://t.me/Eng_limitless/414"
   }
 ]
