@@ -858,5 +858,31 @@
     "reliability_level": "🟡",
     "telegram_message_id": 412,
     "telegram_message_url": "https://t.me/Eng_limitless/412"
+  },
+  {
+    "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+    "link": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+    "summary": "كشفت عمليات تفتيش أجراها البنك المركزي في بنغلاديش بالتعاون مع الوكالة الوطنية للأمن السيبراني عن تعطل خوادم 13 مؤسسة مالية وبنكاً من أصل 14 استهدفتها سلسلة هجمات سيبرانية حديثة. وأوضحت التقارير أن بعض المؤسسات المتأثرة بدأت بالفعل في استعادة جزئية لخدماتها الرقمية بعد اتخاذ التدابير الأمنية اللازمة.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "bangladesh-banks-cyberattack-servers-offline",
+    "event_key": "bangladesh bank|2026 12|أمن سيبراني|غير محدد|آسيا",
+    "company_name": "Bangladesh Bank",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "آسيا",
+    "keywords": [
+      "أمن سيبراني",
+      "بنغلاديش",
+      "بنوك",
+      "هجوم سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-24T11:02:14.940865+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 413,
+    "telegram_message_url": "https://t.me/Eng_limitless/413"
   }
 ]

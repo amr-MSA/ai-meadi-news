@@ -1,43 +1,5 @@
 [
   {
-    "title": "Sources: Jensen Huang disclosed additional affairs beyond the two already reported during his Sunday meeting with Nvidia's board, but was remorseful about them (Wall Street Journal)",
-    "link": "https://www.techmeme.com/261123/p51#a261123p51",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Wall Street Journal : Sources: Jensen Huang disclosed additional affairs beyond the two already reported during his Sunday meeting with Nvidia's board, but was remorseful about them &nbsp; &mdash;&nbsp; Trump made clear he wanted the Nvidia CEO reinstated; on Monday he touted the decision, saying the market proved it was right",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T03:34:02.946197+00:00",
-    "details": {}
-  },
-  {
-    "title": "GTA 6 hacker released on licence with warning ‘don’t let this happen again’",
-    "link": "https://databreaches.net/2026/11/23/gta-6-hacker-released-on-licence-with-warning-dont-let-this-happen-again/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Here&#8217;s an example of a case and a sentence that will have no deterrent value, because no matter what a judge intends, the sentence will be taken as a free pass by young people engaging in cybercrime &#8212; Dissent. Joe Tidy reports: A cyber criminal who hacked the maker of Grand Theft Auto has been...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-24T03:34:02.951405+00:00",
-    "details": {}
-  },
-  {
     "title": "Zipher, which uses AI agents to handle data workload execution and resource allocation, raised $53M across seed and Series A from TLV Partners and others (Duncan Riley/SiliconANGLE)",
     "link": "https://www.techmeme.com/261124/p19#a261124p19",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -12312,6 +12274,63 @@
       "keywords": []
     },
     "rejected_at": "2026-12-24T02:02:02.831868+00:00",
+    "details": {}
+  },
+  {
+    "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+    "link": "https://www.techmeme.com/261224/p13#a261224p13",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Gabrielle Ng / Bloomberg : Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often &nbsp; &mdash;&nbsp; Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T11:02:15.298669+00:00",
+    "details": {}
+  },
+  {
+    "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
+    "link": "https://www.techmeme.com/261224/p12#a261224p12",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Abigail Tobias / Financial Times : Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level &nbsp; &mdash;&nbsp; Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech &lsquo;hyperscalers&rsquo;.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T11:02:15.306460+00:00",
+    "details": {}
+  },
+  {
+    "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+    "link": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Henry Chandonnet and Madeline Berg report: Allstate&#8217;s cyber nightmare started November 18. Over the next several weeks, AI tools tried almost constantly to break into the company&#8217;s technology systems, the company&#8217;s CEO later said. Rolling system outages disabled customers&#8217; access to their accounts on Allstate&#8217;s website and in its mobile app. Allstate responded to the.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-24T11:02:15.311512+00:00",
     "details": {}
   }
 ]
