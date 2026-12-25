@@ -12629,5 +12629,62 @@
     },
     "rejected_at": "2026-12-25T11:14:18.855237+00:00",
     "details": {}
+  },
+  {
+    "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+    "link": "https://www.techmeme.com/261225/p11#a261225p11",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Financial Times : China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &nbsp; &mdash;&nbsp; China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of millions &hellip;",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T18:02:40.337395+00:00",
+    "details": {}
+  },
+  {
+    "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+    "link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients&#8217; personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital&#8217;s...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T18:02:40.345070+00:00",
+    "details": {}
+  },
+  {
+    "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+    "link": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked unauthorized access, Yonhap News Agency reported. The",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T18:02:40.352205+00:00",
+    "details": {}
   }
 ]
