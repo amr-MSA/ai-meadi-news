@@ -1,62 +1,5 @@
 [
   {
-    "title": "Sources: Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block; any deal would require a sign-off from both CEOs (Sebastian Herrera/Fortune)",
-    "link": "https://www.techmeme.com/261125/p13#a261125p13",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Sebastian Herrera / Fortune : Sources: Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block; any deal would require a sign-off from both CEOs &nbsp; &mdash;&nbsp; Amazon and Meta Platforms are in ongoing discussions over a potential deal to connect Meta's popular Muse AI agent &hellip;",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-25T10:39:15.995422+00:00",
-    "details": {}
-  },
-  {
-    "title": "Australia passes the Digital Duty of Care Act, an online safety law that exposes Big Tech to multibillion-dollar fines for failing to prevent foreseeable harms (Rod McGuirk/Associated Press)",
-    "link": "https://www.techmeme.com/261125/p12#a261125p12",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Rod McGuirk / Associated Press : Australia passes the Digital Duty of Care Act, an online safety law that exposes Big Tech to multibillion-dollar fines for failing to prevent foreseeable harms &nbsp; &mdash;&nbsp; Australia's Parliament on Wednesday passed online safety laws that could expose tech giants to multibillion-dollar fines for failing to prevent foreseeable online harms.",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-25T10:39:16.007419+00:00",
-    "details": {}
-  },
-  {
-    "title": "A post using an old ShinyHunters account suggests that there’s more to come",
-    "link": "https://databreaches.net/2026/11/24/a-post-using-an-old-shinyhunters-account-suggests-that-theres-more-to-come/",
-    "source_name": "DataBreaches.net (تسريبات واختراقات)",
-    "summary": "Someone using the 2020 ShinyHunters account on Exploit posted yesterday, allegedly explaining what had happened and what would happen going forward. The post was signed with the original PGP key, which, in and of itself, doesn&#8217;t prove anything because word had gone out months ago that the key had leaked. The post also references a...",
-    "reason": "لم يُختر للتسريبات في هذه الجولة",
-    "rejection_stage": "gemini-selection",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-25T10:39:16.015837+00:00",
-    "details": {}
-  },
-  {
     "title": "Sources: a16z is in talks to raise ~$20B across its next set of funds; its last set, announced in January at $15B+, later grew to $20B+ with three add-ons (Lucinda Shen/Axios)",
     "link": "https://www.techmeme.com/261125/p33#a261125p33",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -12438,6 +12381,253 @@
       "keywords": []
     },
     "rejected_at": "2026-12-25T03:44:17.226796+00:00",
+    "details": {}
+  },
+  {
+    "title": "google-gemini/demolab",
+    "link": "https://github.com/google-gemini/demolab",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos Gemini DemoLab A library of creative, frontend, and experimental agent skills from the Gemini team. About Skills are a lightweight, open technique for giving your coding agent reusable craft, design direction, and workflow guidance right when a task needs them - without bloating every prompt. This repository hosts skills b",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.872509+00:00",
+    "details": {}
+  },
+  {
+    "title": "stablyai/orca",
+    "link": "https://github.com/stablyai/orca",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. https://orca.dev Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside of your ADE Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack o",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.884947+00:00",
+    "details": {}
+  },
+  {
+    "title": "kalil0321/reverse-api-engineer",
+    "link": "https://github.com/kalil0321/reverse-api-engineer",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. https://reverseapi.dev Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either dri",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.888888+00:00",
+    "details": {}
+  },
+  {
+    "title": "f/prompts.chat",
+    "link": "https://github.com/f/prompts.chat",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. https://prompts.chat prompts.chat The world's largest open-source prompt library for AI Works with ChatGPT, Claude, Gemini, Llama, Mistral, and more formerly known as Awesome ChatGPT Prompts 🌐 Browse Prompts • 📖 Read the Book • 📄 Vie",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.892149+00:00",
+    "details": {}
+  },
+  {
+    "title": "BerriAI/litellm",
+    "link": "https://github.com/BerriAI/litellm",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] https://docs.litellm.ai/docs/ 🚅 LiteLLM LiteLLM AI Gateway Open Source AI Gateway for 100+ LLMs. Self-hosted. Enterprise-ready. Call any LLM in OpenAI format. Li",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.902480+00:00",
+    "details": {}
+  },
+  {
+    "title": "anthropics/skills",
+    "link": "https://github.com/anthropics/skills",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Public repository for Agent Skills Note: This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see agentskills.io . Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, wh",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.908251+00:00",
+    "details": {}
+  },
+  {
+    "title": "pingdotgg/t3code",
+    "link": "https://github.com/pingdotgg/t3code",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The best way to control Claude Code, Codex and more from any computer or phone https://t3.codes T3 Code The open-source control plane for coding agents. Download · iOS · Android · Web · Docs · Discord T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone. It works with Claude Code, Codex, OpenCode,",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.911842+00:00",
+    "details": {}
+  },
+  {
+    "title": "anthropics/sandbox-runtime",
+    "link": "https://github.com/anthropics/sandbox-runtime",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. Anthropic Sandbox Runtime (srt) A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. srt uses native OS sandboxing primitives ( sandbox-exec on macOS,",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.918717+00:00",
+    "details": {}
+  },
+  {
+    "title": "pydantic/monty",
+    "link": "https://github.com/pydantic/monty",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "A secure Python sandbox, written in Rust, for code written by AI. https://pydantic.dev/docs/monty/ Monty A secure Python sandbox, written in Rust, for code written by AI. Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty , the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes , th",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.921973+00:00",
+    "details": {}
+  },
+  {
+    "title": "Thysrael/Horizon",
+    "link": "https://github.com/Thysrael/Horizon",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 https://www.horizon1123.top 🌅 Horizon Enjoy the News itself. Leave others to Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 构建你专属的 AI 新闻雷达 📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語 Screenshots Ranked Daily Briefing C",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.925426+00:00",
+    "details": {}
+  },
+  {
+    "title": "x119/OpenIHU",
+    "link": "https://github.com/x119/OpenIHU",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Take control of your Volvo. OpenIHU Take control of your Volvo. An open, non-commercial development community building new apps for Sensus, the infotainment system in SPA and CMA platform cars. Website: https://openihu.com Why OpenIHU exists Volvo has decommissioned several connected apps on the older SPA1 Sensus platform: Local Search, Weather, Wikilocation, Yelp and Internet Maps. The HERE servi",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:13:00.928586+00:00",
+    "details": {}
+  },
+  {
+    "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+    "link": "https://www.techmeme.com/261225/p4#a261225p4",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Joshua McElwee / Reuters : Pope Leo XIV warns of AI risks in his Christmas sermon, decrying &ldquo;the tendency to subjugate human life to economic interests and the pursuit of power&rdquo; &nbsp; &mdash;&nbsp; Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and decried economic interests &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:14:18.848633+00:00",
+    "details": {}
+  },
+  {
+    "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+    "link": "https://www.techmeme.com/261225/p3#a261225p3",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Zeyi Yang / New York Times : Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit &nbsp; &mdash;&nbsp; As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test &hellip;",
+    "reason": "لم يحدد Gemini قيمة خبرية كافية للنشر",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-25T11:14:18.855237+00:00",
     "details": {}
   }
 ]
