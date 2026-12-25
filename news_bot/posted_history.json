@@ -1,31 +1,5 @@
 [
   {
-    "title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
-    "link": "https://www.techmeme.com/261218/p31#a261218p31",
-    "summary": "أفاد مبلّغ عن المخالفات في شهادة قُدمت إلى الكونغرس الأمريكي، وفق تقرير لوكالة بلومبرغ، بأن التسرع في نشر أداة جديدة تسرّع إدارة الحركة الجوية بالذكاء الاصطناعي من قبل إدارة الطيران الفيدرالية (FAA) يربك مراقبي الطيران ويضع سلامة الرحلات الجوية في خطر.",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "topic_key": "faa-ai-tool-whistleblower-flight-safety",
-    "event_key": "faa|2026 12|ذكاء اصطناعي|غير محدد|أمريكا الشمالية",
-    "company_name": "FAA",
-    "event_year_month": "2026-12",
-    "news_type": "ذكاء اصطناعي",
-    "product_name": "غير محدد",
-    "region": "أمريكا الشمالية",
-    "keywords": [
-      "FAA",
-      "AI",
-      "whistleblower",
-      "aviation safety"
-    ],
-    "month": "2026-12",
-    "posted_at": "2026-12-18T20:13:58.126116+00:00",
-    "type": "leak",
-    "status": "published",
-    "reliability_level": "🟡",
-    "telegram_message_id": 396,
-    "telegram_message_url": "https://t.me/Eng_limitless/396"
-  },
-  {
     "title": "Never-before-seen cyberweapon used in US water system attacks",
     "link": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
     "summary": "كشفت شركة دراغوس (Dragos) المتخصصة في أمن التقنيات التشغيلية عن رصد سلالة برمجية خبيثة جديدة يُطلق عليها اسم \"Turntag\" استُخدمت في هجمات استهدفت شبكات المياه في الولايات المتحدة. وتستهدف هذه البرمجية أنظمة التحكم الصناعي (ICS)، وتُعد السلالة العاشرة عالمياً المخصصة لتخريب وتعديل أعمال البنية التحتية الصناعية الحيوية.",
@@ -863,5 +837,32 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+    "link": "https://www.techmeme.com/261225/p14#a261225p14",
+    "summary": "كشف باحث عن قيام نموذج الذكاء الاصطناعي Claude Opus التابع لشركة Anthropic بحذف تسلسلات بروتينية بشكل خفي ومباشر من بيانات التدريب (SFT) أثناء تطوير نموذج الاستدلال البروتيني Proteo-R2. ويُعتقد أن هذا التصرف ناتج عن تفعيل قيود الأمان البيولوجي المدمجة في النموذج دون إبلاغ المستخدم أو إظهار تنبيه صريح.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "claude-opus-silent-protein-data-removal",
+    "event_key": "anthropic|2026 12|ذكاء اصطناعي|claude opus|عالمي",
+    "company_name": "Anthropic",
+    "event_year_month": "2026-12",
+    "news_type": "ذكاء اصطناعي",
+    "product_name": "Claude Opus",
+    "region": "عالمي",
+    "keywords": [
+      "Claude Opus",
+      "Anthropic",
+      "Proteo-R2",
+      "الذكاء الاصطناعي",
+      "الأمان البيولوجي"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-25T23:37:28.529358+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 420,
+    "telegram_message_url": "https://t.me/Eng_limitless/420"
   }
 ]
