@@ -12724,5 +12724,119 @@
     },
     "rejected_at": "2026-12-26T17:55:22.568584+00:00",
     "details": {}
+  },
+  {
+    "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+    "link": "https://www.techmeme.com/261226/p9#a261226p9",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry &nbsp; &mdash;&nbsp; Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.351297+00:00",
+    "details": {}
+  },
+  {
+    "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+    "link": "https://www.techmeme.com/261226/p8#a261226p8",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &nbsp; &mdash;&nbsp; Surveys show more are using generative AI tools for promotional materials &mdash; but customers increasingly do not like it",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.362273+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Nostos – Self-hosted reading library where quotes keep their source",
+    "link": "https://nostos.page/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://nostos.page/ Comments URL: https://news.ycombinator.com/item?id=51066624 Points: 1 # Comments: 0",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.370224+00:00",
+    "details": {}
+  },
+  {
+    "title": "Vantage – Open-source homelab monitoring with hardware-shaped dashboards",
+    "link": "https://github.com/levi-xy/vantage",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/levi-xy/vantage Comments URL: https://news.ycombinator.com/item?id=51066402 Points: 2 # Comments: 0",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.377829+00:00",
+    "details": {}
+  },
+  {
+    "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+    "link": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Ariana King reports: Personal information from approximately 300,000 people might have been leaked in a cyberattack on Mynaportal, Japan’s official online portal for personal administrative services authenticated with My Number personal identification cards, the Digital Agency announced Friday. The data is mainly related to electronic application systems used by local governments and the one-stop",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.385350+00:00",
+    "details": {}
+  },
+  {
+    "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+    "link": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "David M. Higgins II reports: Families and others who used certain contact or enrollment forms on Charles County Public Schools websites are learning that an outside party got into the forms section of the school system’s website platform. The school system reviewed 16 submissions and found that none contained personally identifiable information, according to a...",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T21:11:18.392600+00:00",
+    "details": {}
   }
 ]
