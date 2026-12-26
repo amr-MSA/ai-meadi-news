@@ -1,43 +1,5 @@
 [
   {
-    "title": "The UK FCA says it plans to require DeFi platforms to obtain authorization, adopting a stricter stance than the US and the EU after the $6.3B Binance hack (Financial Times)",
-    "link": "https://www.techmeme.com/261126/p17#a261126p17",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Financial Times : The UK FCA says it plans to require DeFi platforms to obtain authorization, adopting a stricter stance than the US and the EU after the $6.3B Binance hack &nbsp; &mdash;&nbsp; FCA points to Binance heist and &lsquo;lack of consumer protections&rsquo; as reasons for tighter regulation of decentralised finance than in US and EU",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-26T13:21:59.383298+00:00",
-    "details": {}
-  },
-  {
-    "title": "OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster (Graham Barlow/TechRadar)",
-    "link": "https://www.techmeme.com/261126/p16#a261126p16",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Graham Barlow / TechRadar : OpenAI says it corrected a GPT-6.2 Astra and Sol launch billing mistake that had incorrectly discounted usage; Astra users will now hit their limits 40% faster &nbsp; &mdash;&nbsp; Too little, too late? &hellip; - OpenAI has admitted to a billing mistake with its new GPT-6.2 models&nbsp; &mdash; You'll now hit your usage limits up to 40% faster",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-26T13:21:59.396181+00:00",
-    "details": {}
-  },
-  {
     "title": "1Password customer data stolen after employee GitHub account breach",
     "link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
     "source_name": "BleepingComputer",
@@ -12647,6 +12609,101 @@
       "keywords": []
     },
     "rejected_at": "2026-12-26T10:42:46.804028+00:00",
+    "details": {}
+  },
+  {
+    "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+    "link": "https://www.techmeme.com/261226/p7#a261226p7",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back &nbsp; &mdash;&nbsp; Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T17:05:22.491310+00:00",
+    "details": {}
+  },
+  {
+    "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+    "link": "https://www.techmeme.com/261226/p6#a261226p6",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more &nbsp; &mdash;&nbsp; For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T17:05:22.498822+00:00",
+    "details": {}
+  },
+  {
+    "title": "Open Source Alternative to Simulink HDL Coder for FPGAs",
+    "link": "https://flowhdl.org/",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://flowhdl.org/ Comments URL: https://news.ycombinator.com/item?id=51063252 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T17:05:22.503233+00:00",
+    "details": {}
+  },
+  {
+    "title": "Ask HN: What is with the whole stop reading code posts?",
+    "link": "https://news.ycombinator.com/item?id=51063238",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T17:05:22.507981+00:00",
+    "details": {}
+  },
+  {
+    "title": "The 2026 Public Breach Census",
+    "link": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "Push Security writes: Read three breach reports and you&#8217;ll get at least three different answers. Each one tells you which techniques and tradecraft should be top of your list. Most of those conclusions are based on private datasets that can&#8217;t be checked. We took a different approach. We built a census of public breaches. We...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T17:05:22.511929+00:00",
     "details": {}
   }
 ]
