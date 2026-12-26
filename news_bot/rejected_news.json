@@ -1,43 +1,5 @@
 [
   {
-    "title": "OpenAI rolls out its merged ChatGPT Chat and Work tabs, with a shared usage meter, to a small group of Pro users, saying heavy users may hit their limits sooner (Jagmeet Singh/TechCrunch)",
-    "link": "https://www.techmeme.com/261125/p46#a261125p46",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Jagmeet Singh / TechCrunch : OpenAI rolls out its merged ChatGPT Chat and Work tabs, with a shared usage meter, to a small group of Pro users, saying heavy users may hit their limits sooner &nbsp; &mdash;&nbsp; OpenAI has started rolling out a unified Chat and Work experience in ChatGPT to a few of its users, amid criticism from some subscribers &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-26T03:51:51.689656+00:00",
-    "details": {}
-  },
-  {
-    "title": "Investigation: Nvidia sells its most advanced chips to at least two Chinese-owned California companies, which have leased or sold some of them to firms in Asia (Josh Boswell/CBS News)",
-    "link": "https://www.techmeme.com/261125/p45#a261125p45",
-    "source_name": "Techmeme (مجمّع أخبار سريع)",
-    "summary": "Josh Boswell / CBS News : Investigation: Nvidia sells its most advanced chips to at least two Chinese-owned California companies, which have leased or sold some of them to firms in Asia &nbsp; &mdash;&nbsp; Nvidia is selling its most cutting-edge chips to at least two companies that are U.S.-based, but are actually controlled by Chinese-owned firms &hellip;",
-    "reason": "تعذر تقييم المرشح عبر Gemini",
-    "rejection_stage": "gemini-evaluation",
-    "classification": {
-      "company_name": "غير محدد",
-      "event_year_month": "غير محدد",
-      "news_type": "أخرى",
-      "product_name": "غير محدد",
-      "region": "غير محدد",
-      "topic_key": "غير محدد",
-      "keywords": []
-    },
-    "rejected_at": "2026-11-26T03:51:51.702693+00:00",
-    "details": {}
-  },
-  {
     "title": "The UK FCA says it plans to require DeFi platforms to obtain authorization, adopting a stricter stance than the US and the EU after the $6.3B Binance hack (Financial Times)",
     "link": "https://www.techmeme.com/261126/p17#a261126p17",
     "source_name": "Techmeme (مجمّع أخبار سريع)",
@@ -12533,6 +12495,158 @@
       "keywords": []
     },
     "rejected_at": "2026-12-26T03:41:44.670494+00:00",
+    "details": {}
+  },
+  {
+    "title": "ccch1mneyyy/dsh-Go",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 https://go.chimneys.ai English · 简体中文 · 日本語 · Русский · 한국어 · Español A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 ins",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.688413+00:00",
+    "details": {}
+  },
+  {
+    "title": "mlflow/mlflow",
+    "link": "https://github.com/mlflow/mlflow",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. https://mlflow.org The Open Source AI Engineering Platform for Agents, LLMs &amp; Models MLflow is the largest open source AI engineering platform for a",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.707967+00:00",
+    "details": {}
+  },
+  {
+    "title": "Gamer92000/echo-dot-assist",
+    "link": "https://github.com/Gamer92000/echo-dot-assist",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. echo-dot-assist Turn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon. The E",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.729616+00:00",
+    "details": {}
+  },
+  {
+    "title": "ccch1mneyyy/dsh-TUI",
+    "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 https://tui.chimneys.ai/ English · 简体中文 · Docs · Releases Quick Start Windows one-click installer (x64) : download dsh-tui-setup-win-x64.exe from Releases — per-user, no admin, fully offline, with Nod",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.735942+00:00",
+    "details": {}
+  },
+  {
+    "title": "armanlife/arman-vpn-client",
+    "link": "https://github.com/armanlife/arman-vpn-client",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. https://t.me/ArmanVPNClient 🇺🇸 English &nbsp;/&nbsp; 🇨🇳 简体中文 &nbsp;/&nbsp; 🇷🇺 Русский &nbsp;/&nbsp; 🇮🇷 فارسی Arman VPN Unofficial project. Arman VPN is an independent project. It is not made, owned, sponsored, or endorsed by Mozilla, and is not affiliated with Mozilla in any way. See the disclaim",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.754332+00:00",
+    "details": {}
+  },
+  {
+    "title": "0x0funky/agent-sprite-forge",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. Want it without the setup? We're thinkin",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:08.781930+00:00",
+    "details": {}
+  },
+  {
+    "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+    "link": "https://www.techmeme.com/261226/p5#a261226p5",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US &nbsp; &mdash;&nbsp; Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics&nbsp; &mdash;&nbsp; It is the flirty message popping up on your phone.",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:46.793245+00:00",
+    "details": {}
+  },
+  {
+    "title": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+    "link": "https://www.techmeme.com/261226/p4#a261226p4",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Josh Spero / Financial Times : Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail &nbsp; &mdash;&nbsp; Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+    "reason": "تعذر تقييم المرشح عبر Gemini",
+    "rejection_stage": "gemini-evaluation",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T10:42:46.804028+00:00",
     "details": {}
   }
 ]
