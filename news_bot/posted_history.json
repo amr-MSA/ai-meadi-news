@@ -864,5 +864,32 @@
     "reliability_level": "🟡",
     "telegram_message_id": 420,
     "telegram_message_url": "https://t.me/Eng_limitless/420"
+  },
+  {
+    "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+    "link": "https://www.techmeme.com/261225/p16#a261225p16",
+    "summary": "كشف تحقيق صحفي عن استخدام مجموعة قرصنة تابعة لكوريا الشمالية لأدوات ذكاء اصطناعي أمريكية لتطوير برمجيات خبيثة وتصيد الضحايا ضمن مخطط FaceStealer، حيث أظهرت بيانات مسربة وتتبعات FBI تورط الحملة في سرقة أكثر من 400 مليون دولار من العملات المشفرة واستهداف أكثر من 1,400 ضحية.",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "topic_key": "north-korea-facestealer-ai-malware",
+    "event_key": "غير محدد|2026 12|أمن سيبراني|facestealer|عالمي",
+    "company_name": "غير محدد",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "FaceStealer",
+    "region": "عالمي",
+    "keywords": [
+      "كوريا الشمالية",
+      "ذكاء اصطناعي",
+      "برمجيات خبيثة",
+      "FaceStealer",
+      "سرقة مشفرة"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-26T03:41:44.656531+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 421,
+    "telegram_message_url": "https://t.me/Eng_limitless/421"
   }
 ]

@@ -12515,5 +12515,24 @@
     },
     "rejected_at": "2026-12-25T23:37:28.564883+00:00",
     "details": {}
+  },
+  {
+    "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut)",
+    "link": "https://www.techmeme.com/261225/p15#a261225p15",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Angelina Chapin / The Cut : Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &nbsp; &mdash;&nbsp; Not so long ago, anyone with an iPhone and a personality could rack up a decent social-media following and start making money.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-26T03:41:44.670494+00:00",
+    "details": {}
   }
 ]
