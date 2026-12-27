@@ -834,5 +834,31 @@
     "type": "daily_candidate",
     "status": "skipped",
     "selection_reason": "خبر مهم لم يُختر للنشر اليوم"
+  },
+  {
+    "title": "FreakHosting LTD security breach: entire customer database copied",
+    "link": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+    "summary": "كشف تقرير نقلاً عن تنبيه أمني منشور في خادم ديسكورد الخاص بشركة الاستضافة FreakHosting عن تعرض أنظمتها لاختراق أمني أدى إلى سرقة ونسخ قاعدة بيانات العملاء بالكامل. ودعت الشركة جميع مستخدميها إلى تغيير كلمات المرور الخاصة بهم فوراً لحماية حساباتهم.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "freakhosting-customer-database-breach",
+    "event_key": "freakhosting|2026 12|أمن سيبراني|غير محدد|غير محدد",
+    "company_name": "FreakHosting",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "غير محدد",
+    "keywords": [
+      "FreakHosting",
+      "تسريب بيانات",
+      "اختراق",
+      "أمن سيبراني"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-27T20:15:58.427860+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟠",
+    "telegram_message_id": 426,
+    "telegram_message_url": "https://t.me/Eng_limitless/426"
   }
 ]
