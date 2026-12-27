@@ -788,5 +788,32 @@
     "reliability_level": "🟡",
     "telegram_message_id": 422,
     "telegram_message_url": "https://t.me/Eng_limitless/422"
+  },
+  {
+    "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+    "link": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+    "summary": "أعلنت الوكالة الرقمية في اليابان عن تعرض بوابة «Mynaportal» الإدارية الحكومية لهجوم سيبراني قد يكون تسبب في تسريب البيانات الشخصية لنحو 300 ألف شخص. وتُستخدم البوابة في تقديم الخدمات الإدارية وتوثيق الهويات الوطنية عبر بطاقات «My Number»، حيث استهدف الهجوم أنظمة الطلبات الإلكترونية المربوطة بالجهات المحلية.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "japan-mynaportal-data-breach",
+    "event_key": "digital agency japan|2026 12|أمن سيبراني|mynaportal|آسيا",
+    "company_name": "Digital Agency Japan",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "Mynaportal",
+    "region": "آسيا",
+    "keywords": [
+      "Mynaportal",
+      "اليابان",
+      "تسريب بيانات",
+      "أمن سيبراني",
+      "My Number"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-27T01:08:39.272566+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟢",
+    "telegram_message_id": 423,
+    "telegram_message_url": "https://t.me/Eng_limitless/423"
   }
 ]
