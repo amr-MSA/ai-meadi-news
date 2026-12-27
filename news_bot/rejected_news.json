@@ -12781,5 +12781,195 @@
     },
     "rejected_at": "2026-12-27T07:56:49.933779+00:00",
     "details": {}
+  },
+  {
+    "title": "Panniantong/Agent-Reach",
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. https://agent-reach.ai 👁️ Agent Reach 让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装） 免费本地安装 · 云端版 简体中文 English 日本語 한국어 Español Português&nbsp;(Br",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:28.333611+00:00",
+    "details": {}
+  },
+  {
+    "title": "openai/whisper",
+    "link": "https://github.com/openai/whisper",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Robust Speech Recognition via Large-Scale Weak Supervision Whisper [Blog] [Paper] [Model card] [Colab example] Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification. Approach A Transformer sequence-to-sequence model is",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:28.359573+00:00",
+    "details": {}
+  },
+  {
+    "title": "HeyPuter/everything",
+    "link": "https://github.com/HeyPuter/everything",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "We're rebuilding and open-sourcing the world’s software from scratch. The world’s software. Rebuilt, and open-sourced. English · 简体中文 · Español · 日本語 The Everything Project is an effort to rebuild and open-source the world’s software from scratch. From Office to Slack and Photoshop to AutoCAD, we are recreating free, open-source alternatives to all proprietary software. This is a mono-repository c",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:28.364710+00:00",
+    "details": {}
+  },
+  {
+    "title": "lusor-ai/lusor",
+    "link": "https://github.com/lusor-ai/lusor",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. https://lusor.ai Deutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:28.371013+00:00",
+    "details": {}
+  },
+  {
+    "title": "NVIDIA/warp",
+    "link": "https://github.com/NVIDIA/warp",
+    "source_name": "GitHub Trending (نشاط كود مفاجئ)",
+    "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. https://nvidia.github.io/warp/stable/ NVIDIA Warp Documentation | Changelog Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU. Warp comes with a rich set of primi",
+    "reason": "لا يوجد تاريخ موثوق",
+    "rejection_stage": "fetch",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:28.376016+00:00",
+    "details": {}
+  },
+  {
+    "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+    "link": "https://www.techmeme.com/261227/p8#a261227p8",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions &nbsp; &mdash;&nbsp; The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure.&nbsp; Now the countries face a turn in the politics of access to U.S. tech.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:54.877641+00:00",
+    "details": {}
+  },
+  {
+    "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+    "link": "https://www.techmeme.com/261227/p7#a261227p7",
+    "source_name": "Techmeme (مجمّع أخبار سريع)",
+    "summary": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX &nbsp; &mdash;&nbsp; Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold.",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:54.887339+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Near Explainer – Turn code and concepts into hand-drawn SVGs",
+    "link": "https://github.com/shivoham8/near-explainer",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/shivoham8/near-explainer Comments URL: https://news.ycombinator.com/item?id=51073941 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:54.894246+00:00",
+    "details": {}
+  },
+  {
+    "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+    "link": "https://github.com/TimGasch/stoker",
+    "source_name": "Hacker News - بحث leak/breach",
+    "summary": "Article URL: https://github.com/TimGasch/stoker Comments URL: https://news.ycombinator.com/item?id=51073679 Points: 1 # Comments: 0",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:54.901421+00:00",
+    "details": {}
+  },
+  {
+    "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
+    "link": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "summary": "The Computer Crime Research Center provides another resource of note: Looking at one private account without permission and shutting down a hospital are both computer crimes, but the law treats them very differently. In most countries the maximum sentence depends on three things: what was done, why it was done, and how much harm it...",
+    "reason": "لم يُختر للتسريبات في هذه الجولة",
+    "rejection_stage": "gemini-selection",
+    "classification": {
+      "company_name": "غير محدد",
+      "event_year_month": "غير محدد",
+      "news_type": "أخرى",
+      "product_name": "غير محدد",
+      "region": "غير محدد",
+      "topic_key": "غير محدد",
+      "keywords": []
+    },
+    "rejected_at": "2026-12-27T14:57:54.907622+00:00",
+    "details": {}
   }
 ]

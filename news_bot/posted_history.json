@@ -815,5 +815,32 @@
     "reliability_level": "🟢",
     "telegram_message_id": 423,
     "telegram_message_url": "https://t.me/Eng_limitless/423"
+  },
+  {
+    "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+    "link": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+    "summary": "كشف إشعار طوارئ صادر عن جامعة نانجينغ لعلوم وتكنولوجيا المعلومات في الصين عن تعرض عدة جامعات صينية لهجمات ببرمجيات الفدية استهدفت بنيتها التحتية. وأسفرت الهجمات عن تشفير ملفات الأبحاث العلمية والمواد الدراسية والبيانات التجريبية وفقدانها بشكل دائم دون إمكانية لاستعادتها.",
+    "source_name": "DataBreaches.net (تسريبات واختراقات)",
+    "topic_key": "china-universities-ransomware-data-loss",
+    "event_key": "nanjing university of information science and technology|2026 12|أمن سيبراني|غير محدد|آسيا",
+    "company_name": "Nanjing University of Information Science and Technology",
+    "event_year_month": "2026-12",
+    "news_type": "أمن سيبراني",
+    "product_name": "غير محدد",
+    "region": "آسيا",
+    "keywords": [
+      "برمجيات الفدية",
+      "الصين",
+      "أمن سيبراني",
+      "جامعات",
+      "فقدان البيانات"
+    ],
+    "month": "2026-12",
+    "posted_at": "2026-12-27T14:57:54.832123+00:00",
+    "type": "leak",
+    "status": "published",
+    "reliability_level": "🟡",
+    "telegram_message_id": 424,
+    "telegram_message_url": "https://t.me/Eng_limitless/424"
   }
 ]
