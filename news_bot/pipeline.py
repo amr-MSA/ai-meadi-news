@@ -26,8 +26,13 @@ def analyze_and_choose(candidates, event_store, is_leak=False, analyzer=None):
 
     if analyzer is None:
         from gemini_client import analyze_candidates
-        analyzer = analyze_candidates
-    analyses = analyzer(candidates, event_context_by_candidate)
+        analyses = analyze_candidates(
+            candidates,
+            event_context_by_candidate,
+            is_leak=is_leak,
+        )
+    else:
+        analyses = analyzer(candidates, event_context_by_candidate)
     ordered = sorted(
         analyses,
         key=lambda item: (
