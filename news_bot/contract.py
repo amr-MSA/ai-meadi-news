@@ -17,6 +17,7 @@ ANALYSIS_KEYS = (
     "affected_assets", "attack_vectors", "event_status", "article_role",
     "event_date", "organizations", "products", "facts", "reliability",
     "title", "summary", "details", "importance_score", "reason",
+    "channel_context_summary",
 )
 FACT_KEYS = ("text", "occurred_at", "fact_type", "novelty")
 ORGANIZATION_KEYS = ("name", "role")
@@ -263,13 +264,15 @@ def validate_response(payload, expected_candidate_ids, allowed_event_ids_by_cand
         if isinstance(item["importance_score"], bool) or not isinstance(item["importance_score"], int) or not 0 <= item["importance_score"] <= 100:
             raise ContractError("importance_score must be an integer from 0 to 100.")
 
-        for key in ("title", "summary", "event_date", "reason"):
+        for key in ("title", "summary", "event_date", "reason", "channel_context_summary"):
             if not isinstance(item[key], str):
                 raise ContractError(f"{key} must be a string.")
         if not item["title"].strip() or len(item["title"]) > 180:
             raise ContractError("title must not be empty and must be at most 180 characters.")
         if not item["summary"].strip() or len(item["summary"]) > 1900:
             raise ContractError("summary must not be empty and must be at most 1900 characters.")
+        if not item["channel_context_summary"].strip() or len(item["channel_context_summary"]) > 320:
+            raise ContractError("channel_context_summary must not be empty and must be at most 320 characters.")
         if any(not value.strip() or len(value) > 120 for value in item["products"]):
             raise ContractError("Product names must be non-empty strings of at most 120 characters.")
         if any(not value.strip() or len(value) > 280 for value in item["details"]):

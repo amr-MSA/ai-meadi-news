@@ -3,6 +3,7 @@
 import json
 import os
 import time
+from datetime import datetime, timezone
 
 from google import genai
 
@@ -53,6 +54,8 @@ def _json(value):
 def _compact_context(context):
     compact = []
     for event in context:
+        if not str(event.get("channel_context_summary") or "").strip():
+            continue
         organizations = []
         for item in event.get("organizations", []):
             name = item.get("name", "") if isinstance(item, dict) else str(item)
@@ -348,20 +351,33 @@ def _analyze_facts(article, identity):
     return payload
 
 
-def _analyze_editorial(article, merged):
+def _analyze_editorial(article, merged, existing_context=None):
+    publication_date = datetime.now(timezone.utc).date().isoformat()
+    existing_summary = ""
+    if existing_context:
+        existing_summary = existing_context[0].get("channel_context_summary", "")
     prompt = f"""
 اكتب حقول العرض التحريري اعتمادًا على الحقائق المنظمة أدناه والمقال فقط.
 لا تضف معلومة جديدة ولا تغيّر التصنيفات. العنوان والملخص عربيان مباشران بلا مبالغة.
+اكتب أيضًا channel_context_summary: وصف عربي قصير جدًا للحدث كما أصبح معروفًا بعد هذا المقال.
+هذا الوصف يُحفظ في ذاكرة القناة ليعرف Gemini ما الذي نُشر سابقًا.
+يجب أن يبدأ الوصف بتاريخ نشر هذا المنشور بالصيغة {publication_date}، وليس بتاريخ وقوع الحدث.
+إذا كان هذا تحديثًا، اذكر في الوصف أنه تحديث لنفس القضية وأضف الحقيقة الجديدة، ولا تصفه كحدث مستقل.
 
 أعد JSON فقط بهذه المفاتيح حرفيًا:
-{{"title":"عنوان مباشر","summary":"ملخص factual","details":[],"importance_score":50,"reason":"سبب داخلي موجز"}}
+{{"title":"عنوان مباشر","summary":"ملخص factual","details":[],"importance_score":50,"reason":"سبب داخلي موجز","channel_context_summary":"{publication_date}: وصف موجز لما نُشر عن الحدث"}}
 
 قواعد:
 - title غير فارغ وبحد أقصى 180 حرفًا.
 - summary غير فارغ وبحد أقصى 1900 حرف.
 - details بحد أقصى 4 عناصر، وكل عنصر أقل من 280 حرفًا.
 - importance_score عدد صحيح من 0 إلى 100.
+- channel_context_summary غير فارغ وبحد أقصى 320 حرفًا.
+- لا تضع روابط أو Markdown أو قائمة احتمالات داخل channel_context_summary.
 - لا تكتب في summary شيئًا غير موجود في المقال أو البيانات المنظمة.
+
+وصف السياق السابق لنفس القضية إن وجد:
+{existing_summary or "لا يوجد؛ هذا قد يكون حدثًا جديدًا."}
 
 البيانات المنظمة:
 {_json(merged)}
@@ -370,12 +386,14 @@ def _analyze_editorial(article, merged):
 {_json(article)}
 """.strip()
     payload = _request_json(prompt, "editorial")
-    _require_keys(payload, ("title", "summary", "details", "importance_score", "reason"), "editorial")
-    for key in ("title", "summary", "reason"):
+    _require_keys(payload, ("title", "summary", "details", "importance_score", "reason", "channel_context_summary"), "editorial")
+    for key in ("title", "summary", "reason", "channel_context_summary"):
         if not isinstance(payload[key], str) or (key != "reason" and not payload[key].strip()):
             raise GeminiUnavailable(f"editorial: {key} is invalid.")
-    if len(payload["title"]) > 180 or len(payload["summary"]) > 1900 or len(payload["reason"]) > 300:
+    if len(payload["title"]) > 180 or len(payload["summary"]) > 1900 or len(payload["reason"]) > 300 or len(payload["channel_context_summary"]) > 320:
         raise GeminiUnavailable("editorial: text length is invalid.")
+    if not payload["channel_context_summary"].startswith(f"{publication_date}:"):
+        raise GeminiUnavailable("editorial: channel_context_summary must start with the publication date.")
     _require_string_list(payload, "details", "editorial", 4)
     if any(len(value) > 280 for value in payload["details"]):
         raise GeminiUnavailable("editorial: detail is too long.")
@@ -405,7 +423,7 @@ def analyze_candidates(candidates, event_context_by_candidate, is_leak=False):
         **entities,
         **facts,
     }
-    editorial = _analyze_editorial(article, merged)
+    editorial = _analyze_editorial(article, merged, context)
     merged.update(editorial)
 
     # The only object allowed to reach the event store is the fully merged,

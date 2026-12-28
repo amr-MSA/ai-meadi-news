@@ -110,6 +110,10 @@ class EventStore:
         """Build a compact editorial projection; events.json remains authoritative."""
         published_events = []
         for event in self.all_events():
+            # Legacy events without a Gemini-authored context description are
+            # intentionally excluded from the new channel context projection.
+            if not str(event.get("channel_context_summary") or "").strip():
+                continue
             articles = event.get("articles", [])
             titles = [
                 str(item.get("title", "")).strip()
@@ -141,9 +145,11 @@ class EventStore:
                 item.get("published_at") for item in event.get("publications", [])
                 if item.get("state") == "published" and item.get("published_at")
             ]
+            description = str(event.get("channel_context_summary") or "").strip()
             published_events.append({
                 "event_id": event["event_id"],
                 "canonical_title": event.get("canonical_title", ""),
+                "description": description,
                 "domain": event.get("domain", "other"),
                 "event_type": event.get("event_type", "other"),
                 "status": event.get("event_status", "unknown"),
@@ -223,6 +229,7 @@ class EventStore:
             "schema_version": STORE_VERSION,
             "canonical_title": analysis["title"],
             "summary": analysis["summary"],
+            "channel_context_summary": analysis["channel_context_summary"],
             "domain": analysis["domain"],
             "event_type": analysis["event_type"],
             "affected_assets": list(analysis["affected_assets"]),
@@ -273,7 +280,7 @@ class EventStore:
             for key in (
                 "summary", "event_status", "reliability", "affected_assets",
                 "attack_vectors", "organizations", "products", "event_date",
-                "last_seen_at", "last_development_at",
+                "channel_context_summary", "last_seen_at", "last_development_at",
             )
         }
         known = {self._fact_key(fact.get("text", "")) for fact in event.get("timeline", [])}
@@ -289,6 +296,7 @@ class EventStore:
             raise ValueError("Update contains no new timeline facts.")
 
         event["summary"] = analysis["summary"] or event["summary"]
+        event["channel_context_summary"] = analysis["channel_context_summary"] or event.get("channel_context_summary", "")
         event["event_status"] = analysis["event_status"]
         event["reliability"] = analysis["reliability"]
         event["affected_assets"] = sorted(set(event.get("affected_assets", [])) | set(analysis.get("affected_assets", [])))

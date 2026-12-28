@@ -126,6 +126,7 @@ def build_event_context(article, events, limit=4):
             "event_type": event.get("event_type", "other"),
             "event_status": event.get("event_status", "unknown"),
             "event_date": event.get("event_date", "unknown"),
+            "channel_context_summary": event.get("channel_context_summary", ""),
             "legacy_import": bool(event.get("legacy_import")),
             "legacy_topic_key": event.get("legacy_topic_key", ""),
             "aliases": [value for value in aliases[-8:] if value],

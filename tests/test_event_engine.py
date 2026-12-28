@@ -40,6 +40,7 @@ def make_analysis(**overrides):
         "details": ["The investigation is ongoing."],
         "importance_score": 90,
         "reason": "New incident with a confirmed statement.",
+        "channel_context_summary": "2026-12-28: نُشر خبر تأكيد حادث أمني أصاب قاعدة بيانات Acme.",
     }
     item.update(overrides)
     return item
