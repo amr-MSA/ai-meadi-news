@@ -6,7 +6,12 @@ import time
 
 from google import genai
 
-from contract import TAXONOMY, validate_response
+from contract import (
+    TAXONOMY,
+    canonical_taxonomy_list,
+    canonical_taxonomy_value,
+    validate_response,
+)
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
@@ -93,7 +98,8 @@ def _require_keys(payload, keys, stage):
 
 
 def _require_enum(payload, key, taxonomy_key, stage):
-    value = payload.get(key)
+    value = canonical_taxonomy_value(payload.get(key), taxonomy_key)
+    payload[key] = value
     if value not in TAXONOMY[taxonomy_key]:
         raise GeminiUnavailable(
             f"{stage}: {key} must be one exact canonical value from taxonomy.{taxonomy_key}; got {value!r}"
@@ -220,8 +226,11 @@ def _analyze_classification(article, is_leak):
     _require_string_list(payload, "affected_assets", "classification", 6)
     _require_string_list(payload, "attack_vectors", "classification", 5)
     for key, taxonomy_key in (("affected_assets", "affected_assets"), ("attack_vectors", "attack_vectors")):
+        payload[key] = canonical_taxonomy_list(payload[key], taxonomy_key)
         if any(value not in TAXONOMY[taxonomy_key] for value in payload[key]):
             raise GeminiUnavailable(f"classification: {key} contains a non-canonical taxonomy value.")
+        if len(payload[key]) != len(set(payload[key])):
+            raise GeminiUnavailable(f"classification: {key} contains duplicate values after canonicalization.")
     if payload["domain"] != "cybersecurity" and payload["attack_vectors"] != ["not_applicable"]:
         raise GeminiUnavailable("classification: non-cybersecurity event must use attack_vectors=['not_applicable'].")
     return payload

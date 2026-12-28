@@ -69,6 +69,22 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(ContractError):
             validate_response({"analyses": [item]}, [1], {1: []})
 
+    def test_contract_canonicalizes_safe_taxonomy_aliases(self):
+        item = make_analysis(
+            event_type="Attack",
+            affected_assets=["personal data"],
+            attack_vectors=["supply chain"],
+        )
+        result = validate_response({"analyses": [item]}, [1], {1: []})[0]
+        self.assertEqual(result["event_type"], "cyberattack")
+        self.assertEqual(result["affected_assets"], ["personal_data"])
+        self.assertEqual(result["attack_vectors"], ["supply_chain"])
+
+    def test_contract_rejects_duplicates_after_canonicalization(self):
+        item = make_analysis(attack_vectors=["supply_chain", "supply chain"])
+        with self.assertRaises(ContractError):
+            validate_response({"analyses": [item]}, [1], {1: []})
+
     def test_contract_rejects_event_id_not_supplied_for_candidate(self):
         item = make_analysis(decision="new_development", matched_event_id="evt_other")
         with self.assertRaises(ContractError):

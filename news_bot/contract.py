@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,9 +21,65 @@ ANALYSIS_KEYS = (
 FACT_KEYS = ("text", "occurred_at", "fact_type", "novelty")
 ORGANIZATION_KEYS = ("name", "role")
 
+# Only unambiguous aliases are normalized. Ambiguous words are intentionally
+# rejected instead of being guessed into the archive.
+TAXONOMY_ALIASES = {
+    "event_types": {
+        "attack": "cyberattack",
+        "attacks": "cyberattack",
+        "cyber attack": "cyberattack",
+        "cyber_attack": "cyberattack",
+        "cyber-attacks": "cyberattack",
+    },
+    "attack_vectors": {
+        "supply chain": "supply_chain",
+        "supply-chain": "supply_chain",
+        "credential theft": "credential_theft",
+        "zero day": "zero_day",
+        "zero-day": "zero_day",
+        "social engineering": "social_engineering",
+        "exposed service": "exposed_service",
+        "not applicable": "not_applicable",
+        "not-applicable": "not_applicable",
+        "n/a": "not_applicable",
+    },
+    "affected_assets": {
+        "personal data": "personal_data",
+        "customer data": "customer_data",
+        "source code": "source_code",
+        "cloud service": "cloud_service",
+        "internal systems": "internal_systems",
+        "critical infrastructure": "critical_infrastructure",
+        "ai model": "ai_model",
+    },
+    "organization_roles": {
+        "affected organization": "affected",
+        "affected organisation": "affected",
+    },
+}
+
 
 class ContractError(ValueError):
     pass
+
+
+def canonical_taxonomy_value(value, taxonomy_key):
+    """Return one exact taxonomy value, accepting only safe explicit aliases."""
+    if not isinstance(value, str):
+        return value
+    cleaned = re.sub(r"\s+", " ", value.strip()).casefold()
+    canonical_by_folded = {
+        item.casefold(): item for item in TAXONOMY[taxonomy_key]
+    }
+    if cleaned in canonical_by_folded:
+        return canonical_by_folded[cleaned]
+    return TAXONOMY_ALIASES.get(taxonomy_key, {}).get(cleaned, value)
+
+
+def canonical_taxonomy_list(values, taxonomy_key):
+    if not isinstance(values, list):
+        return values
+    return [canonical_taxonomy_value(value, taxonomy_key) for value in values]
 
 
 def _string_enum(values, description):
@@ -147,6 +204,7 @@ def validate_response(payload, expected_candidate_ids, allowed_event_ids_by_cand
             ("event_status", "event_statuses"), ("article_role", "article_roles"),
             ("reliability", "reliability_levels"), ("decision", "decisions"),
         ):
+            item[key] = canonical_taxonomy_value(item[key], taxonomy_key)
             if item[key] not in TAXONOMY[taxonomy_key]:
                 raise ContractError(f"Invalid canonical value for {key}: {item[key]!r}")
 
@@ -155,12 +213,15 @@ def validate_response(payload, expected_candidate_ids, allowed_event_ids_by_cand
             ("affected_assets", "affected_assets"),
             ("attack_vectors", "attack_vectors"),
         ):
+            item[key] = canonical_taxonomy_list(item[key], taxonomy_key)
             if (
                 not isinstance(item[key], list)
                 or len(item[key]) > list_limits[key]
                 or any(v not in TAXONOMY[taxonomy_key] for v in item[key])
             ):
                 raise ContractError(f"Invalid list values for {key}.")
+            if len(item[key]) != len(set(item[key])):
+                raise ContractError(f"Duplicate canonical values are not allowed in {key}.")
 
         limits = {"organizations": 8, "products": 8, "facts": 8, "details": 4}
         for key, maximum in limits.items():
@@ -172,12 +233,15 @@ def validate_response(payload, expected_candidate_ids, allowed_event_ids_by_cand
         for org in item["organizations"]:
             if not isinstance(org, dict) or set(org) != set(ORGANIZATION_KEYS):
                 raise ContractError("Organization object keys are invalid.")
+            org["role"] = canonical_taxonomy_value(org["role"], "organization_roles")
             if org["role"] not in TAXONOMY["organization_roles"] or not isinstance(org["name"], str) or not org["name"].strip():
                 raise ContractError("Organization object values are invalid.")
 
         for fact in item["facts"]:
             if not isinstance(fact, dict) or set(fact) != set(FACT_KEYS):
                 raise ContractError("Fact object keys are invalid.")
+            fact["fact_type"] = canonical_taxonomy_value(fact["fact_type"], "fact_types")
+            fact["novelty"] = canonical_taxonomy_value(fact["novelty"], "fact_novelty")
             if fact["fact_type"] not in TAXONOMY["fact_types"] or fact["novelty"] not in TAXONOMY["fact_novelty"]:
                 raise ContractError("Fact taxonomy value is invalid.")
             if not isinstance(fact["text"], str) or not fact["text"].strip() or len(fact["text"]) > 500:
