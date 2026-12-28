@@ -50,6 +50,30 @@ def _json(value):
     return json.dumps(value, ensure_ascii=False, indent=2)
 
 
+def _compact_context(context):
+    compact = []
+    for event in context:
+        organizations = []
+        for item in event.get("organizations", []):
+            name = item.get("name", "") if isinstance(item, dict) else str(item)
+            if name and name not in organizations:
+                organizations.append(name)
+        compact.append({
+            "event_id": event.get("event_id", ""),
+            "title": event.get("canonical_title", ""),
+            "status": event.get("event_status", "unknown"),
+            "event_date": event.get("event_date", "unknown"),
+            "organizations": organizations[:5],
+            "products": event.get("products", [])[:5],
+            "aliases": event.get("aliases", [])[:4],
+            "last_update": event.get("last_update", ""),
+            "last_update_date": event.get("last_update_date", "unknown"),
+            "recent_timeline": event.get("recent_timeline", [])[-3:],
+            "published_article_titles": event.get("published_article_titles", [])[-4:],
+        })
+    return compact
+
+
 def _request_json(prompt, stage):
     if not GEMINI_API_KEY:
         raise GeminiUnavailable("GEMINI_API_KEY is not configured.")
@@ -118,7 +142,7 @@ def _taxonomy_lines(keys):
     )
 
 
-def _candidate_packet(candidates):
+def _candidate_packet(candidates, event_context_by_candidate):
     return [
         {
             "candidate_id": index,
@@ -128,17 +152,20 @@ def _candidate_packet(candidates):
             "published_at": item.get("published_at", "unknown"),
             "updated_at": item.get("updated_at", "unknown"),
             "url": item.get("link", ""),
+            "possible_existing_events": _compact_context(event_context_by_candidate.get(index, [])),
         }
         for index, item in enumerate(candidates, start=1)
     ]
 
 
-def _select_candidate(candidates, is_leak):
+def _select_candidate(candidates, event_context_by_candidate, is_leak):
     channel = "التسريبات" if is_leak else "الأخبار اليومية"
     prompt = f"""
 أنت محرر اختيار أخبار تقنية لقناة {channel}.
 اختر خبرًا واحدًا فقط من المرشحين، ولا تحلل أو تعيد كتابة بقية الأخبار.
-اختر الخبر الأعلى قيمة أرشيفية: خبر جديد أو تطور حقيقي، وليس إعادة صياغة أو رأيًا أو خلفية قديمة.
+استخدم possible_existing_events كسياق القناة: كل عنصر فيه يمثل قضية منشورة سابقًا.
+اختر الخبر الأعلى قيمة أرشيفية: خبر جديد مهم أو تطور حقيقي مهم، وليس إعادة صياغة أو رأيًا أو خلفية قديمة.
+إذا كان الخبر يعيد بداية قضية وصلت في السياق إلى contained أو resolved، فلا تختره إلا إذا أضاف تطورًا زمنيًا واضحًا.
 لا تختر خبرًا لمجرد أن عنوانه مثير. إذا لم يوجد مرشح صالح، أعد selected_candidate_id بالقيمة 0.
 
 أعد JSON فقط بهذه المفاتيح حرفيًا، دون أي مفاتيح إضافية:
@@ -149,8 +176,8 @@ def _select_candidate(candidates, is_leak):
 - لا تستخدم أي رقم غير موجود في candidate_id.
 - لا تخترع معلومات غير موجودة في البيانات.
 
-المرشحون:
-{_json(_candidate_packet(candidates))}
+المرشحون مع سياق القناة:
+{_json(_candidate_packet(candidates, event_context_by_candidate))}
 """.strip()
     payload = _request_json(prompt, "candidate selection")
     _require_keys(payload, ("selected_candidate_id", "reason"), "candidate selection")
@@ -360,7 +387,7 @@ def _analyze_editorial(article, merged):
 
 def analyze_candidates(candidates, event_context_by_candidate, is_leak=False):
     """Select one candidate, enrich it in small stages, then merge and validate once."""
-    selected_id = _select_candidate(candidates, is_leak)
+    selected_id = _select_candidate(candidates, event_context_by_candidate, is_leak)
     if selected_id == 0:
         return []
 

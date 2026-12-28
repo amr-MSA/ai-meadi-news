@@ -106,6 +106,87 @@ class EventStore:
     def save(self):
         _atomic_json_write(self.path, self.data)
 
+    def build_channel_context(self):
+        """Build a compact editorial projection; events.json remains authoritative."""
+        published_events = []
+        for event in self.all_events():
+            articles = event.get("articles", [])
+            titles = [
+                str(item.get("title", "")).strip()
+                for item in articles
+                if str(item.get("title", "")).strip()
+            ]
+            timeline = event.get("timeline", [])
+            timeline_summary = [
+                str(item.get("text", "")).strip()
+                for item in timeline[-5:]
+                if str(item.get("text", "")).strip()
+            ]
+            organization_names = []
+            for item in event.get("organizations", []):
+                name = str(item.get("name", "")).strip() if isinstance(item, dict) else str(item).strip()
+                if name and name.casefold() not in {value.casefold() for value in organization_names}:
+                    organization_names.append(name)
+            products = []
+            for value in event.get("products", []):
+                name = str(value).strip()
+                if name and name.casefold() not in {item.casefold() for item in products}:
+                    products.append(name)
+            aliases = []
+            for value in [event.get("canonical_title", ""), *titles]:
+                value = str(value).strip()
+                if value and value.casefold() not in {item.casefold() for item in aliases}:
+                    aliases.append(value)
+            published_at = [
+                item.get("published_at") for item in event.get("publications", [])
+                if item.get("state") == "published" and item.get("published_at")
+            ]
+            published_events.append({
+                "event_id": event["event_id"],
+                "canonical_title": event.get("canonical_title", ""),
+                "domain": event.get("domain", "other"),
+                "event_type": event.get("event_type", "other"),
+                "status": event.get("event_status", "unknown"),
+                "event_date": event.get("event_date", "unknown"),
+                "organizations": organization_names[:8],
+                "products": products[:8],
+                "aliases": aliases[:8],
+                "timeline_summary": timeline_summary,
+                "last_update": timeline_summary[-1] if timeline_summary else "",
+                "last_update_date": timeline[-1].get("occurred_at", "unknown") if timeline else "unknown",
+                "published_article_titles": titles[-8:],
+                "last_published_at": max(published_at, default=None),
+                "update_count": max(0, len(timeline) - 1),
+            })
+        return {
+            "context_version": 1,
+            "generated_at": utc_now(),
+            "channel_rules": {
+                "language": "Arabic",
+                "style": "factual_technical",
+                "avoid_reposts": True,
+                "avoid_old_case_openings": True,
+            },
+            "published_events": published_events,
+        }
+
+    def write_channel_context(self, path):
+        context = self.build_channel_context()
+        if os.path.exists(path):
+            try:
+                with open(path, encoding="utf-8") as handle:
+                    previous = json.load(handle)
+                comparable_context = dict(context)
+                comparable_previous = dict(previous)
+                comparable_context.pop("generated_at", None)
+                comparable_previous.pop("generated_at", None)
+                if comparable_context == comparable_previous:
+                    return False
+            except (OSError, json.JSONDecodeError, TypeError):
+                pass
+        _atomic_json_write(path, context)
+        return True
+
     def all_events(self):
         return list(self.data["events"].values())
 

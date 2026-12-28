@@ -108,6 +108,16 @@ def build_event_context(article, events, limit=4):
     context = []
     for item in ranked:
         event = item["event"]
+        article_titles = [
+            str(article.get("title", "")).strip()
+            for article in event.get("articles", [])
+            if str(article.get("title", "")).strip()
+        ]
+        timeline = event.get("timeline", [])
+        aliases = list(dict.fromkeys([
+            event.get("canonical_title", ""),
+            *article_titles,
+        ]))
         context.append({
             "event_id": event["event_id"],
             "canonical_title": event.get("canonical_title", ""),
@@ -118,6 +128,8 @@ def build_event_context(article, events, limit=4):
             "event_date": event.get("event_date", "unknown"),
             "legacy_import": bool(event.get("legacy_import")),
             "legacy_topic_key": event.get("legacy_topic_key", ""),
+            "aliases": [value for value in aliases[-8:] if value],
+            "published_article_titles": article_titles[-8:],
             "organizations": event.get("organizations", [])[:5],
             "products": event.get("products", [])[:5],
             "recent_timeline": [
@@ -126,7 +138,10 @@ def build_event_context(article, events, limit=4):
                     "occurred_at": fact.get("occurred_at", "unknown"),
                     "fact_type": fact.get("fact_type", "other"),
                 }
-                for fact in event.get("timeline", [])[-5:]
+                for fact in timeline[-5:]
             ],
+            "last_update": timeline[-1].get("text", "") if timeline else "",
+            "last_update_date": timeline[-1].get("occurred_at", "unknown") if timeline else "unknown",
+            "update_count": max(0, len(timeline) - 1),
         })
     return context

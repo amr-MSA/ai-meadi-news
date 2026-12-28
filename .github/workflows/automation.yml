@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No leak reservation changes."
           else
@@ -76,7 +76,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No leak delivery state changes."
           else
@@ -101,7 +101,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No daily reservation changes."
           else
@@ -125,7 +125,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No daily delivery state changes."
           else
@@ -150,7 +150,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No weekly reservation changes."
           else
@@ -174,7 +174,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No weekly delivery state changes."
           else
@@ -198,7 +198,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No monthly reservation changes."
           else
@@ -221,7 +221,7 @@ jobs:
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json
+          git add memory/events.json memory/channel_context.json
           if git diff --cached --quiet; then
             echo "No monthly delivery state changes."
           else

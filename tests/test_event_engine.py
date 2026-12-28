@@ -126,6 +126,23 @@ class EventStoreTests(unittest.TestCase):
             loaded = EventStore(path)
             self.assertEqual(loaded.get(event["event_id"])["canonical_title"], event["canonical_title"])
 
+    def test_channel_context_is_compact_and_event_based(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store = EventStore(os.path.join(directory, "events.json"))
+            article = {
+                "link": "https://example.com/context",
+                "title": "Acme confirms incident",
+                "source_name": "Example",
+            }
+            event = store.create_event(make_analysis(), article, "daily")
+            context = store.build_channel_context()
+            self.assertEqual(len(context["published_events"]), 1)
+            compact = context["published_events"][0]
+            self.assertEqual(compact["event_id"], event["event_id"])
+            self.assertEqual(compact["status"], "under_investigation")
+            self.assertIn("Acme confirms incident", compact["published_article_titles"])
+            self.assertEqual(compact["update_count"], 0)
+
     def test_image_quota_counts_only_successfully_published_images(self):
         with tempfile.TemporaryDirectory() as directory:
             store = EventStore(os.path.join(directory, "events.json"))

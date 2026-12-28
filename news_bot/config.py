@@ -6,6 +6,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(BASE_DIR)
 MEMORY_DIR = os.path.join(PROJECT_DIR, "memory")
 EVENTS_FILE = os.path.join(MEMORY_DIR, "events.json")
+CHANNEL_CONTEXT_FILE = os.path.join(MEMORY_DIR, "channel_context.json")
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")

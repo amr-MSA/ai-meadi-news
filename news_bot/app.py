@@ -5,7 +5,7 @@ import time
 import uuid
 
 from config import (
-    DAILY_SOURCES, EVENTS_FILE, LEAK_SOURCES, LEAK_TELEGRAM_CHAT_ID,
+    CHANNEL_CONTEXT_FILE, DAILY_SOURCES, EVENTS_FILE, LEAK_SOURCES, LEAK_TELEGRAM_CHAT_ID,
     MAX_DAILY_CANDIDATES, MAX_ITEMS_PER_LEAK_SOURCE, MAX_LEAK_CANDIDATES,
     MEMORY_DIR, TELEGRAM_CHAT_ID,
 )
@@ -148,6 +148,7 @@ def run(channel, phase="both", run_id=None):
         print("Another local run is active; stopping safely.")
         return False
 
+    store = None
     try:
         store = EventStore(EVENTS_FILE)
         result = False
@@ -157,4 +158,9 @@ def run(channel, phase="both", run_id=None):
             result = _deliver(channel, store, run_id) or result
         return result
     finally:
+        if store is not None:
+            try:
+                store.write_channel_context(CHANNEL_CONTEXT_FILE)
+            except Exception as exc:
+                print(f"Channel context refresh failed safely: {exc}")
         _release_lock()
