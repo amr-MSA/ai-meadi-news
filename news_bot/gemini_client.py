@@ -6,7 +6,7 @@ import time
 
 from google import genai
 
-from contract import to_interactions_schema, validate_response
+from contract import validate_response
 from prompt_builder import build_analysis_prompt
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
@@ -49,7 +49,6 @@ def analyze_candidates(candidates, event_context_by_candidate):
                 response_format={
                     "type": "text",
                     "mime_type": "application/json",
-                    "schema": to_interactions_schema(),
                 },
                 generation_config={"temperature": 0.1, "thinking_level": "low", "max_output_tokens": 16000},
             )
