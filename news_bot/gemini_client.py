@@ -2,6 +2,7 @@
 
 import json
 import os
+import signal
 import time
 from datetime import datetime, timezone
 
@@ -19,6 +20,7 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 MAX_ATTEMPTS = 2
 REQUEST_INTERVAL_SECONDS = 8
 RATE_LIMIT_RETRY_SECONDS = 20
+REQUEST_TIMEOUT_SECONDS = 90
 _last_request_at = 0.0
 
 
@@ -26,11 +28,21 @@ class GeminiUnavailable(RuntimeError):
     pass
 
 
+class _GeminiTimeout(TimeoutError):
+    pass
+
+
+def _timeout_handler(signum, frame):
+    raise _GeminiTimeout(f"Gemini request exceeded {REQUEST_TIMEOUT_SECONDS} seconds.")
+
+
 def _retryable(exc):
     code = getattr(exc, "code", None)
     status = getattr(exc, "status_code", None)
     text = str(exc).lower()
     return (
+        isinstance(exc, _GeminiTimeout)
+        or
         code in (429, 500, 503, 504)
         or str(code) in {"429", "500", "503", "504"}
         or status in (429, 500, 503, 504)
@@ -88,17 +100,23 @@ def _request_json(prompt, stage):
     for attempt in range(MAX_ATTEMPTS):
         try:
             _wait_for_slot()
-            interaction = client.interactions.create(
-                model=GEMINI_MODEL,
-                input=prompt,
-                store=False,
-                response_format={"type": "text", "mime_type": "application/json"},
-                generation_config={
-                    "temperature": 0.0,
-                    "thinking_level": "low",
-                    "max_output_tokens": 8000,
-                },
-            )
+            previous_handler = signal.signal(signal.SIGALRM, _timeout_handler)
+            signal.setitimer(signal.ITIMER_REAL, REQUEST_TIMEOUT_SECONDS)
+            try:
+                interaction = client.interactions.create(
+                    model=GEMINI_MODEL,
+                    input=prompt,
+                    store=False,
+                    response_format={"type": "text", "mime_type": "application/json"},
+                    generation_config={
+                        "temperature": 0.0,
+                        "thinking_level": "low",
+                        "max_output_tokens": 8000,
+                    },
+                )
+            finally:
+                signal.setitimer(signal.ITIMER_REAL, 0)
+                signal.signal(signal.SIGALRM, previous_handler)
             status = getattr(interaction, "status", "completed")
             if status != "completed":
                 raise GeminiUnavailable(f"{stage}: interaction did not complete: {status}")
