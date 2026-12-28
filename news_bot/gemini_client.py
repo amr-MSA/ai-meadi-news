@@ -7,6 +7,7 @@ import time
 from datetime import datetime, timezone
 
 from google import genai
+from google.genai import types
 
 from contract import (
     TAXONOMY,
@@ -19,7 +20,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 MAX_ATTEMPTS = 2
 REQUEST_INTERVAL_SECONDS = 8
-RATE_LIMIT_RETRY_SECONDS = 20
+RATE_LIMIT_RETRY_SECONDS = 60
 REQUEST_TIMEOUT_SECONDS = 90
 _last_request_at = 0.0
 
@@ -95,7 +96,17 @@ def _request_json(prompt, stage):
     if not GEMINI_MODEL.startswith("gemini-"):
         raise GeminiUnavailable("Only Gemini model IDs are allowed.")
 
-    client = genai.Client(api_key=GEMINI_API_KEY)
+    # The SDK retries transient HTTP errors internally (up to five attempts by
+    # default). That can consume the whole request deadline before our caller
+    # gets a chance to apply the staged pipeline's own retry policy. Keep the
+    # SDK to one HTTP attempt and let this function handle retries explicitly.
+    client = genai.Client(
+        api_key=GEMINI_API_KEY,
+        http_options=types.HttpOptions(
+            timeout=REQUEST_TIMEOUT_SECONDS * 1000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        ),
+    )
     last_error = None
     for attempt in range(MAX_ATTEMPTS):
         try:
