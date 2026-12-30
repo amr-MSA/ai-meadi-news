@@ -1571,13 +1571,13 @@
       "event_id": "evt_1dc797c2889304f5",
       "schema_version": 1,
       "canonical_title": "أبلغت جوجل عن سرقة نموذجين للذكاء الاصطناعي لهيئة الأوراق المالية والبورصات الأمريكية",
-      "summary": "أبلغت شركة ألفابت هيئة الأوراق المالية والبورصات (SEC) أن جوجل تعرضت لاختراق سيبراني في بيئة اختبار سحابية.",
+      "summary": "نقلت رويترز عن مصدر أن شركة أنثروبيك رصدت وأحبطت محاولات لاختراق أنظمتها تشبه تلك التي كشفت عنها جوجل، دون وجود مؤشرات على سرقة أي شيء.",
       "channel_context_summary": "2026-12-30: اختراق سيبراني وسرقة نماذج ذكاء اصطناعي لدى جوجل",
       "domain": "artificial_intelligence",
       "event_type": "cyberattack",
       "affected_assets": [
-        "cloud_service",
         "ai_model",
+        "cloud_service",
         "internal_systems"
       ],
       "attack_vectors": [
@@ -1593,15 +1593,23 @@
         {
           "name": "Google LLC",
           "role": "affected"
+        },
+        {
+          "name": "Anthropic",
+          "role": "affected"
+        },
+        {
+          "name": "Google",
+          "role": "affected"
         }
       ],
       "products": [
         "Gemini"
       ],
-      "reliability": "verified",
+      "reliability": "moderate",
       "first_seen_at": "2026-12-30T15:44:06.273823+00:00",
-      "last_seen_at": "2026-12-30T15:44:06.273823+00:00",
-      "last_development_at": "2026-12-30T15:44:06.273823+00:00",
+      "last_seen_at": "2026-12-30T19:30:01.560454+00:00",
+      "last_development_at": "2026-12-30T19:30:01.560454+00:00",
       "timeline": [
         {
           "text": "Alphabet reported to the SEC in an 8-K filing that Google experienced a cyber intrusion into a standalone cloud testing environment.",
@@ -1638,6 +1646,24 @@
           "source_url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec",
           "source_name": "DataBreaches.net",
           "recorded_at": "2026-12-30T15:44:06.273835+00:00"
+        },
+        {
+          "text": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://www.techmeme.com/261230/p29",
+          "source_name": "Techmeme",
+          "recorded_at": "2026-12-30T19:30:01.560500+00:00"
+        },
+        {
+          "text": "Anthropic has no indication that anything was stolen.",
+          "occurred_at": "unknown",
+          "fact_type": "impact",
+          "novelty": "new",
+          "source_url": "https://www.techmeme.com/261230/p29",
+          "source_name": "Techmeme",
+          "recorded_at": "2026-12-30T19:30:01.560500+00:00"
         }
       ],
       "articles": [
@@ -1646,6 +1672,13 @@
           "title": "Google reports theft of two AI models to SEC",
           "source_name": "DataBreaches.net",
           "published_at": "2026-12-30T13:43:55+00:00",
+          "article_role": "initial_report"
+        },
+        {
+          "url": "https://www.techmeme.com/261230/p29",
+          "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+          "source_name": "Techmeme",
+          "published_at": "2026-12-30T19:05:00+00:00",
           "article_role": "initial_report"
         }
       ],
@@ -1666,6 +1699,51 @@
           "kind": "initial",
           "has_image": true,
           "image_date": "2026-12-30"
+        },
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "03c5233665d5e05c87b91ce9",
+          "source_url": "https://www.techmeme.com/261230/p29",
+          "summary": "نقلت رويترز عن مصدر أن شركة أنثروبيك رصدت وأحبطت محاولات لاختراق أنظمتها تشبه تلك التي كشفت عنها جوجل، دون وجود مؤشرات على سرقة أي شيء.",
+          "event_status": "under_investigation",
+          "run_id": "52823499013-1",
+          "delivery_text": "<b>⚡ EngLimitless | هجوم سيبراني</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>🔄 تحديث على خبر سابق</b>\n<b>مصدر لرويترز: أنثروبيك تحبط محاولات اختراق مماثلة لما كشفته جوجل دون مؤشرات على سرقة بيانات</b>\n\nنقلت رويترز عن مصدر أن شركة أنثروبيك رصدت وأحبطت محاولات لاختراق أنظمتها تشبه تلك التي كشفت عنها جوجل، دون وجود مؤشرات على سرقة أي شيء.\n\n• رصدت شركة أنثروبيك محاولات لاختراق أنظمتها وأحبطتها.\n• المحاولات التي تعرضت لها أنثروبيك كانت مماثلة للهجمات التي كشفت عنها جوجل.\n• لا توجد مؤشرات لدى أنثروبيك تفيد بسرقة أي بيانات أو مواد من أنظمتها.\n\n🔗 <a href=\"https://www.techmeme.com/261230/p29\">المصدر الأصلي</a>\n<i>الناشر: Techmeme</i>\n\n#تقنية  #EngLimitless",
+          "rollback_snapshot": {
+            "summary": "أبلغت شركة ألفابت هيئة الأوراق المالية والبورصات (SEC) أن جوجل تعرضت لاختراق سيبراني في بيئة اختبار سحابية.",
+            "event_status": "under_investigation",
+            "reliability": "verified",
+            "affected_assets": [
+              "cloud_service",
+              "ai_model",
+              "internal_systems"
+            ],
+            "attack_vectors": [
+              "not_applicable"
+            ],
+            "organizations": [
+              {
+                "name": "Alphabet Inc.",
+                "role": "affected"
+              },
+              {
+                "name": "Google LLC",
+                "role": "affected"
+              }
+            ],
+            "products": [
+              "Gemini"
+            ],
+            "event_date": "2026-12-24",
+            "channel_context_summary": "2026-12-30: اختراق سيبراني وسرقة نماذج ذكاء اصطناعي لدى جوجل",
+            "last_seen_at": "2026-12-30T15:44:06.273823+00:00",
+            "last_development_at": "2026-12-30T15:44:06.273823+00:00"
+          },
+          "reserved_at": "2026-12-30T19:30:01.560454+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "new_development"
         }
       ]
     }
