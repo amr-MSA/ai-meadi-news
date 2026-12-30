@@ -1,1 +1,10 @@
-{}
+{
+  "daily:45196804f947b137674601ee": {
+    "date": "2026-12-30",
+    "reason": "screened_out"
+  },
+  "daily:b765b0a51d60e5324f00cfe5": {
+    "date": "2026-12-30",
+    "reason": "reliability_below_publish_threshold"
+  }
+}
