@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2026-12-30T11:49:14.528194+00:00",
+  "generated_at": "2026-12-30T15:44:06.276320+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -295,6 +295,14 @@
       "keywords": "Cloudflare DDoS Surge Q2 | DDoS attacks over 1 Tbps surged fivefold in the second quarter | ddos attacks over tbps surged fivefold the second quarter",
       "last_fact": "",
       "update_count": 0
+    },
+    {
+      "event_id": "evt_1dc797c2889304f5",
+      "description": "2026-12-30: اختراق سيبراني وسرقة نماذج ذكاء اصطناعي لدى جوجل",
+      "status": "under_investigation",
+      "keywords": "Alphabet Inc. | Google LLC | Gemini | Google reports theft of two AI models to SEC | google reports theft two models sec",
+      "last_fact": "Google reported the theft of two AI models to the SEC.",
+      "update_count": 3
     }
   ]
 }
