@@ -1652,18 +1652,20 @@
       "publications": [
         {
           "channel": "leak",
-          "state": "pending",
+          "state": "published",
           "publication_token": "1dc797c2889304f589d6c7ec",
           "source_url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec",
           "summary": "أبلغت شركة ألفابت هيئة الأوراق المالية والبورصات (SEC) أن جوجل تعرضت لاختراق سيبراني في بيئة اختبار سحابية.",
           "event_status": "under_investigation",
-          "run_id": "52783461160-1",
-          "delivery_text": "<b>⚡ EngLimitless | هجوم سيبراني</b>\n<i>⚠️ موثّق</i>\n<b>أبلغت جوجل عن سرقة نموذجين للذكاء الاصطناعي لهيئة الأوراق المالية والبورصات الأمريكية</b>\n\nأبلغت شركة ألفابت هيئة الأوراق المالية والبورصات (SEC) أن جوجل تعرضت لاختراق سيبراني في بيئة اختبار سحابية.\n\n• تعرضت جوجل لاختراق سيبراني في بيئة اختبار سحابية تستضيف نماذج جيميناي يومي 24 و25 ديسمبر 2026.\n• استغل المهاجم ثغرة تتعلق ببيانات اعتماد موظف.\n• أبلغت جوجل عن سرقة نموذجين للذكاء الاصطناعي لهيئة الأوراق المالية والبورصات.\n\n🔗 <a href=\"https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
-          "reserved_at": "2026-12-30T15:44:06.273823+00:00",
-          "telegram_message_id": null,
-          "telegram_message_url": null,
-          "published_at": null,
-          "kind": "initial"
+          "run_id": null,
+          "delivery_text": "",
+          "reserved_at": null,
+          "telegram_message_id": 427,
+          "telegram_message_url": "https://t.me/Eng_limitless/427",
+          "published_at": "2026-12-30T15:44:21.688568+00:00",
+          "kind": "initial",
+          "has_image": true,
+          "image_date": "2026-12-30"
         }
       ]
     }
