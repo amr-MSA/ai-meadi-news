@@ -108,64 +108,11 @@ class EventStore:
 
     def build_channel_context(self):
         """Build a compact editorial projection; events.json remains authoritative."""
-        published_events = []
-        for event in self.all_events():
-            # Legacy events without a Gemini-authored context description are
-            # intentionally excluded from the new channel context projection.
-            if not str(event.get("channel_context_summary") or "").strip():
-                continue
-            articles = event.get("articles", [])
-            titles = [
-                str(item.get("title", "")).strip()
-                for item in articles
-                if str(item.get("title", "")).strip()
-            ]
-            timeline = event.get("timeline", [])
-            timeline_summary = [
-                str(item.get("text", "")).strip()
-                for item in timeline[-5:]
-                if str(item.get("text", "")).strip()
-            ]
-            organization_names = []
-            for item in event.get("organizations", []):
-                name = str(item.get("name", "")).strip() if isinstance(item, dict) else str(item).strip()
-                if name and name.casefold() not in {value.casefold() for value in organization_names}:
-                    organization_names.append(name)
-            products = []
-            for value in event.get("products", []):
-                name = str(value).strip()
-                if name and name.casefold() not in {item.casefold() for item in products}:
-                    products.append(name)
-            aliases = []
-            for value in [event.get("canonical_title", ""), *titles]:
-                value = str(value).strip()
-                if value and value.casefold() not in {item.casefold() for item in aliases}:
-                    aliases.append(value)
-            published_at = [
-                item.get("published_at") for item in event.get("publications", [])
-                if item.get("state") == "published" and item.get("published_at")
-            ]
-            description = str(event.get("channel_context_summary") or "").strip()
-            published_events.append({
-                "event_id": event["event_id"],
-                "canonical_title": event.get("canonical_title", ""),
-                "description": description,
-                "domain": event.get("domain", "other"),
-                "event_type": event.get("event_type", "other"),
-                "status": event.get("event_status", "unknown"),
-                "event_date": event.get("event_date", "unknown"),
-                "organizations": organization_names[:8],
-                "products": products[:8],
-                "aliases": aliases[:8],
-                "timeline_summary": timeline_summary,
-                "last_update": timeline_summary[-1] if timeline_summary else "",
-                "last_update_date": timeline[-1].get("occurred_at", "unknown") if timeline else "unknown",
-                "published_article_titles": titles[-8:],
-                "last_published_at": max(published_at, default=None),
-                "update_count": max(0, len(timeline) - 1),
-            })
+        from memory_index import entry
+
+        published_events = [entry(event) for event in self.all_events()]
         return {
-            "context_version": 1,
+            "context_version": 2,
             "generated_at": utc_now(),
             "channel_rules": {
                 "language": "Arabic",

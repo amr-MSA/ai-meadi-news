@@ -105,9 +105,12 @@ def retrieve_event_candidates(article, analysis, events, limit=5):
 
 def build_event_context(article, events, limit=4):
     ranked = retrieve_event_candidates(article, {}, events, limit=limit)
+    return build_event_context_for([item["event"] for item in ranked])
+
+
+def build_event_context_for(events):
     context = []
-    for item in ranked:
-        event = item["event"]
+    for event in events:
         article_titles = [
             str(article.get("title", "")).strip()
             for article in event.get("articles", [])

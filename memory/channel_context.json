@@ -1,11 +1,300 @@
 {
-  "context_version": 1,
-  "generated_at": "2026-12-28T20:22:22.462845+00:00",
+  "context_version": 2,
+  "generated_at": "2026-12-30T11:49:14.528194+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
     "avoid_reposts": true,
     "avoid_old_case_openings": true
   },
-  "published_events": []
+  "published_events": [
+    {
+      "event_id": "evt_0c20bab228f6c061",
+      "description": "2026-12-21: OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling it their \"daughter\" (Richard Lawler/The Verge)",
+      "status": "unknown",
+      "keywords": "OpenAI | EIM1 | openai eim1 goal drift experiment | OpenAI says agents powered by its EIM1 internal model \"expressed a desire to continue operating\" and trained a 600K-parameter model, calling it their \"daughter\" (Richard Lawler/The Verge)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_9780f67ecc9b346f",
+      "description": "2026-12-22: SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)",
+      "status": "unknown",
+      "keywords": "SAP | Pigment | sap exclusive talks acquire pigment | SAP enters exclusive discussions to acquire Paris-based AI business planning software startup Pigment, set to close in H1 2027; a source puts the price at $3B (CNBC)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_951996544255dc2b",
+      "description": "2026-12-22: USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+      "status": "unknown",
+      "keywords": "USPS | usps cabal cyberattack data theft | USPS confirms cyberattack after ‘The Cabal’ claims data theft | usps confirms cyberattack after the cabal claims data theft",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_a3135bbcca50f158",
+      "description": "2026-12-22: Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "status": "unknown",
+      "keywords": "Ivanti | ITSM Cloud | ivanti itsm cloud cyberattack shutdown | Ivanti shuts down ITSM cloud services after AI-driven cyberattack | ivanti suspends itsm cloud environments after powered cyberattack",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_435b518d8428d959",
+      "description": "2026-12-23: Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+      "status": "unknown",
+      "keywords": "Total Waste Solutions | total waste solutions belgium cyberattack | Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions | cyberattack belgium municipalities listed after the hacking total waste solutions",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_146517d8f7b14e06",
+      "description": "2026-12-23: ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "status": "unknown",
+      "keywords": "ServiceNow | ServiceNow AI Platform | servicenow ai platform zeroday exploitation | ServiceNow warns of AI Platform zero-day exploited in attacks | servicenow warns platform zero day exploited attacks",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_c6a901ef02b6eb83",
+      "description": "2026-12-23: Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "status": "unknown",
+      "keywords": "Palo Alto Networks | Terra Security | palo alto networks acquires terra security | Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_2650c2686a4956a2",
+      "description": "2026-12-24: Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
+      "status": "unknown",
+      "keywords": "Jacksonville University | jacksonville university qilin data leak | Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published | jacksonville university targeted qilin documents containing personal information students and family mem",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_ddc5a1d59d8dbb89",
+      "description": "2026-12-24: Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+      "status": "unknown",
+      "keywords": "Bangladesh Bank | bangladesh banks cyberattack servers offline | Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank | cyberattack leaves servers affected institutions non functional bangladesh bank",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_180aa508a8d5d6eb",
+      "description": "2026-12-24: Singapore Health Group Investigates Cyberattack",
+      "status": "unknown",
+      "keywords": "NHG Health | singapore nhg health synapxe cyberattack | Singapore Health Group Investigates Cyberattack | singapore health group investigates cyberattack",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_6abdb8cfb1c80171",
+      "description": "2026-12-24: PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "status": "unknown",
+      "keywords": "PaperCut | PaperCut NG | papercut zero day ai assisted attacks | PaperCut NG, MF servers targeted in AI-assisted zero-day attacks | papercut servers targeted assisted zero day attacks",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_5f7af4631e85bbfb",
+      "description": "2026-12-24: SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "status": "unknown",
+      "keywords": "SOCRadar | ARTEX | artex ai cyberattacks us defense government | SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_d5d440829a01f2f9",
+      "description": "2026-12-25: Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "status": "unknown",
+      "keywords": "Amazon | amazon talks openai meta ai agents | Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_70af9ebc88de0d38",
+      "description": "2026-12-25: Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "status": "unknown",
+      "keywords": "Google | Debian Anacron | google anacron backdoor debian ubuntu kali | Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux | google finds year old anacron backdoor affecting debian ubuntu kali linux",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_da5b8e59325c9ea0",
+      "description": "2026-12-25: A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "status": "unknown",
+      "keywords": "Anthropic | Claude Opus | claude opus silent protein data removal | A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_d9f64efb64e54d50",
+      "description": "2026-12-26: Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "status": "unknown",
+      "keywords": "FaceStealer | north korea facestealer ai malware | Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_6975a374c00aba9b",
+      "description": "2026-12-26: Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+      "status": "unknown",
+      "keywords": "Blackboard | Blackboard LMS | blackboard lms worldwide offline security incident | Blackboard takes its learning platform offline worldwide over security incident, cutting off universities | blackboard takes its learning platform offline worldwide over security incident cutting off",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_4298f194dde231e1",
+      "description": "2026-12-27: JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "status": "unknown",
+      "keywords": "Digital Agency Japan | Mynaportal | japan mynaportal data breach | JPN: My Number data from 300,000 accounts possibly leaked in cyberattack | jpn number data from accounts possibly leaked cyberattack",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_7d066e1a3cc4f52b",
+      "description": "2026-12-27: Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+      "status": "unknown",
+      "keywords": "Nanjing University of Information Science and Technology | china universities ransomware data loss | Research data at several Chinese universities lost forever to ransomware, emergency campus notice says | research data several chinese universities lost forever ransomware emergency campus notice say",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_7139de57a9bedc75",
+      "description": "2026-12-27: Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "status": "unknown",
+      "keywords": "Coinbase | Coinbase Platform | coinbase christmas day exploit | Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals | coinbase confirms christmas day exploit after million crypto withdrawals",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_31a431f3d27ae2c0",
+      "description": "2026-12-27: FreakHosting LTD security breach: entire customer database copied",
+      "status": "unknown",
+      "keywords": "FreakHosting | freakhosting customer database breach | FreakHosting LTD security breach: entire customer database copied | freakhosting ltd security breach entire customer database copied",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_7d91208aa5cf6f8a",
+      "description": "2026-08-10: OpenAI rolls out a major ChatGPT upgrade, even if you don’t pay for it",
+      "status": "unknown",
+      "keywords": "OpenAI ChatGPT Upgrade | OpenAI rolls out a major ChatGPT upgrade, even if you don’t pay for it | openai rolls out major chatgpt upgrade even you dont pay for",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_36f7facae6105d40",
+      "description": "2026-08-10: CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs",
+      "status": "unknown",
+      "keywords": "SonicWall SMA1000 Exploitation | CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs | cisa sonicwall sma flaws now exploited ransomware gangs",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_7c4c5b27f76a0362",
+      "description": "2026-08-10: Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows",
+      "status": "unknown",
+      "keywords": "Meta Muse Glimmer | Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows | introducing muse glimmer open agentic model",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_007e14ccd65dfc63",
+      "description": "2026-08-10: New StormEncryptor ransomware used by former Medusa affiliate",
+      "status": "unknown",
+      "keywords": "StormEncryptor Ransomware Deployment | New StormEncryptor ransomware used by former Medusa affiliate | new stormencryptor ransomware used former medusa affiliate",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_cc802708c6ad2c02",
+      "description": "2026-08-10: Metabase SQLi zero-day exploited in customer data-theft attacks",
+      "status": "unknown",
+      "keywords": "Metabase SQLi ZeroDay | Metabase SQLi zero-day exploited in customer data-theft attacks | framework tally disclose metabase data theft attacks",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_16de36090919cac7",
+      "description": "2026-08-10: BdThemes plugins supply-chain hack creates rogue WordPress admins",
+      "status": "unknown",
+      "keywords": "BdThemes Supply Chain Attack | BdThemes plugins supply-chain hack creates rogue WordPress admins | bdthemes plugins supply chain hack creates rogue wordpress admins",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_70cc5cc43e6dd6d0",
+      "description": "2026-08-11: Hackers breached a small Polish energy plant via private APN last year",
+      "status": "unknown",
+      "keywords": "Polish OT APN Breach | Hackers breached a small Polish energy plant via private APN last year | hackers breached small polish energy plant via private apn last year",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_273bf12116a5caeb",
+      "description": "2026-08-11: Critical Progress LoadMaster flaw now actively exploited in attacks",
+      "status": "unknown",
+      "keywords": "Progress LoadMaster Flaw | Critical Progress LoadMaster flaw now actively exploited in attacks | cisa warns critical progress loadmaster flaw exploited attacks",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_85c07a888f51c96d",
+      "description": "2026-08-11: Hackers breach TrueConf to trojanize client installers with backdoors",
+      "status": "unknown",
+      "keywords": "TrueConf Trojanized Installers | Hackers breach TrueConf to trojanize client installers with backdoors | hackers breach trueconf trojanize client installers with backdoors",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_be95e4c0c1fd5cd2",
+      "description": "2026-08-11: LFM2.5 2.6B model competitive with 4x larger models",
+      "status": "unknown",
+      "keywords": "LiquidAI LFM Model | LFM2.5 2.6B model competitive with 4x larger models | LFM",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_d7dddac5c9c6043e",
+      "description": "2026-08-11: Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+      "status": "unknown",
+      "keywords": "Needle2 Agentic LLM | Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots | needle",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_6c96a9cdc7dafa7a",
+      "description": "2026-08-11: US and South Korea warn of Gunra ransomware targeting govt agencies",
+      "status": "unknown",
+      "keywords": "Gunra Ransomware Threat | US and South Korea warn of Gunra ransomware targeting govt agencies | warns gunra ransomware attacks against government critical infrastructure",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_78b8baf603569974",
+      "description": "2026-08-11: CISA: Microsoft SharePoint flaw now exploited in ransomware attacks",
+      "status": "unknown",
+      "keywords": "Microsoft SharePoint Ransomware Exploit | CISA: Microsoft SharePoint flaw now exploited in ransomware attacks | cisa microsoft sharepoint flaw now exploited ransomware attacks",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_caec047df1b1f920",
+      "description": "2026-08-11: Mozilla updates GPG signing key for Firefox releases after exposure",
+      "status": "unknown",
+      "keywords": "Mozilla GPG Key Exposure | Mozilla updates GPG signing key for Firefox releases after exposure | mozilla updates gpg key for signing firefox thunderbird releases after exposure",
+      "last_fact": "",
+      "update_count": 0
+    },
+    {
+      "event_id": "evt_1434f3b88992007f",
+      "description": "2026-08-11: DDoS attacks over 1 Tbps surged fivefold in the second quarter",
+      "status": "unknown",
+      "keywords": "Cloudflare DDoS Surge Q2 | DDoS attacks over 1 Tbps surged fivefold in the second quarter | ddos attacks over tbps surged fivefold the second quarter",
+      "last_fact": "",
+      "update_count": 0
+    }
+  ]
 }

@@ -8,7 +8,8 @@ from datetime import datetime, timedelta, timezone
 
 
 from app import _acquire_lock, _release_lock
-from config import EVENTS_FILE, GEMINI_API_KEY, GEMINI_MODEL, TELEGRAM_CHAT_ID
+from api_keys import with_backup_key
+from config import EVENTS_FILE, GEMINI_MODEL, TELEGRAM_CHAT_ID
 from event_store import EventStore
 from telegram import TelegramDeliveryError, send_message, markdown_to_telegram_html
 
@@ -78,8 +79,6 @@ def collect_monthly_events(store, period_key):
 def generate_monthly_summary(items, period_key):
     if not items:
         return None
-    if not GEMINI_API_KEY:
-        raise RuntimeError("GEMINI_API_KEY is not configured.")
     if not GEMINI_MODEL.startswith("gemini-"):
         raise RuntimeError("Only Gemini model IDs are allowed.")
 
@@ -95,18 +94,21 @@ def generate_monthly_summary(items, period_key):
         + json.dumps(items[:40], ensure_ascii=False, indent=2)
     )
     from google import genai
-    client = genai.Client(api_key=GEMINI_API_KEY)
-    response = client.interactions.create(
-        model=GEMINI_MODEL,
-        input=prompt,
-        store=False,
-        response_format={
-            "type": "text",
-            "mime_type": "application/json",
-            "schema": SUMMARY_SCHEMA,
-        },
-        generation_config={"temperature": 0.2, "thinking_level": "low", "max_output_tokens": 8192},
-    )
+    def call(api_key):
+        client = genai.Client(api_key=api_key)
+        return client.interactions.create(
+            model=GEMINI_MODEL,
+            input=prompt,
+            store=False,
+            response_format={
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": SUMMARY_SCHEMA,
+            },
+            generation_config={"temperature": 0.2, "thinking_level": "low", "max_output_tokens": 8192},
+        )
+
+    response = with_backup_key(call)
     if getattr(response, "status", "completed") != "completed":
         raise RuntimeError(f"Gemini monthly digest did not complete: {getattr(response, 'status', 'unknown')}")
     payload = json.loads((response.output_text or "").strip())

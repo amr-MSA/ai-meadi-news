@@ -141,7 +141,7 @@ class EventStoreTests(unittest.TestCase):
             compact = context["published_events"][0]
             self.assertEqual(compact["event_id"], event["event_id"])
             self.assertEqual(compact["status"], "under_investigation")
-            self.assertIn("Acme confirms incident", compact["published_article_titles"])
+            self.assertIn("Acme confirms incident", compact["keywords"])
             self.assertEqual(compact["update_count"], 0)
 
     def test_image_quota_counts_only_successfully_published_images(self):

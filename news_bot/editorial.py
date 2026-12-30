@@ -18,7 +18,9 @@ def _link_label(url):
 
 def build_post(analysis, article, is_update=False, leak=False):
     title = _clean(analysis.get("title") or article.get("title"))[:180]
-    summary = _clean(analysis.get("summary") or article.get("summary"))[:1600]
+    # Clean each paragraph on its own so the reader line stays separate.
+    raw_summary = str(analysis.get("summary") or article.get("summary") or "")
+    summary = "\n\n".join(p for p in (_clean(part) for part in raw_summary.split("\n\n")) if p)[:1600]
     details = [_clean(item)[:280] for item in analysis.get("details", []) if _clean(item)][:3]
     event_labels = {
         "cyberattack": "هجوم سيبراني", "data_breach": "تسريب بيانات",

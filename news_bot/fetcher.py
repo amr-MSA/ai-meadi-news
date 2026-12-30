@@ -76,7 +76,8 @@ def fetch_candidates(sources, max_items, per_source=None):
                     not title
                     or not link.startswith(("http://", "https://"))
                     or effective is None
-                    or effective < cutoff
+                    # An old article edited today is still old.
+                    or (published or effective) < cutoff
                 ):
                     continue
                 if link in seen_urls:

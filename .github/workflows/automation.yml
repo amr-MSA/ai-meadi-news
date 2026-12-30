@@ -7,6 +7,12 @@ on:
     - cron: "0 6 * * 1"
     - cron: "30 6 1 * *"
   workflow_dispatch:
+    inputs:
+      task:
+        description: "Which job to run manually"
+        type: choice
+        options: [leak, daily, weekly, monthly]
+        default: leak
 
 concurrency:
   group: ai-media-news-memory-writer
@@ -35,9 +41,10 @@ jobs:
 
       - name: Prepare leak publication
         id: leak_prepare
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 */2 * * *')
+        if: always() && (inputs.task == 'leak' || github.event.schedule == '15 */2 * * *')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -47,11 +54,11 @@ jobs:
 
       - name: Commit leak reservation before Telegram delivery
         id: leak_reservation_commit
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 */2 * * *')
+        if: always() && (inputs.task == 'leak' || github.event.schedule == '15 */2 * * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No leak reservation changes."
           else
@@ -61,9 +68,10 @@ jobs:
 
       - name: Deliver leak publication
         id: leak_deliver
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 */2 * * *') && steps.leak_prepare.outcome == 'success' && steps.leak_reservation_commit.outcome == 'success'
+        if: always() && (inputs.task == 'leak' || github.event.schedule == '15 */2 * * *') && steps.leak_prepare.outcome == 'success' && steps.leak_reservation_commit.outcome == 'success'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -72,11 +80,11 @@ jobs:
         run: python news_bot/leaks_main.py --deliver
 
       - name: Commit leak delivery result
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '15 */2 * * *')
+        if: always() && (inputs.task == 'leak' || github.event.schedule == '15 */2 * * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No leak delivery state changes."
           else
@@ -86,9 +94,10 @@ jobs:
 
       - name: Prepare daily publication
         id: daily_prepare
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *')
+        if: always() && (inputs.task == 'daily' || github.event.schedule == '0 13 * * *')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -97,11 +106,11 @@ jobs:
 
       - name: Commit daily reservation before Telegram delivery
         id: daily_reservation_commit
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *')
+        if: always() && (inputs.task == 'daily' || github.event.schedule == '0 13 * * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No daily reservation changes."
           else
@@ -111,9 +120,10 @@ jobs:
 
       - name: Deliver daily publication
         id: daily_deliver
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *') && steps.daily_prepare.outcome == 'success' && steps.daily_reservation_commit.outcome == 'success'
+        if: always() && (inputs.task == 'daily' || github.event.schedule == '0 13 * * *') && steps.daily_prepare.outcome == 'success' && steps.daily_reservation_commit.outcome == 'success'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -121,11 +131,11 @@ jobs:
         run: python news_bot/main.py --deliver
 
       - name: Commit daily delivery result
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *')
+        if: always() && (inputs.task == 'daily' || github.event.schedule == '0 13 * * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No daily delivery state changes."
           else
@@ -135,9 +145,10 @@ jobs:
 
       - name: Prepare weekly digest
         id: weekly_prepare
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1')
+        if: always() && (inputs.task == 'weekly' || github.event.schedule == '0 6 * * 1')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -146,11 +157,11 @@ jobs:
 
       - name: Commit weekly reservation before Telegram delivery
         id: weekly_reservation_commit
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1')
+        if: always() && (inputs.task == 'weekly' || github.event.schedule == '0 6 * * 1')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No weekly reservation changes."
           else
@@ -160,9 +171,10 @@ jobs:
 
       - name: Deliver weekly digest
         id: weekly_deliver
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1') && steps.weekly_prepare.outcome == 'success' && steps.weekly_reservation_commit.outcome == 'success'
+        if: always() && (inputs.task == 'weekly' || github.event.schedule == '0 6 * * 1') && steps.weekly_prepare.outcome == 'success' && steps.weekly_reservation_commit.outcome == 'success'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           CFAK: ${{ secrets.CFAK }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -170,11 +182,11 @@ jobs:
         run: python news_bot/weekly_summary.py --deliver
 
       - name: Commit weekly delivery result
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * 1')
+        if: always() && (inputs.task == 'weekly' || github.event.schedule == '0 6 * * 1')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No weekly delivery state changes."
           else
@@ -184,9 +196,10 @@ jobs:
 
       - name: Prepare monthly digest
         id: monthly_prepare
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 6 1 * *')
+        if: always() && (inputs.task == 'monthly' || github.event.schedule == '30 6 1 * *')
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AUTOMATION_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
@@ -194,11 +207,11 @@ jobs:
 
       - name: Commit monthly reservation before Telegram delivery
         id: monthly_reservation_commit
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 6 1 * *')
+        if: always() && (inputs.task == 'monthly' || github.event.schedule == '30 6 1 * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No monthly reservation changes."
           else
@@ -208,20 +221,21 @@ jobs:
 
       - name: Deliver monthly digest
         id: monthly_deliver
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 6 1 * *') && steps.monthly_prepare.outcome == 'success' && steps.monthly_reservation_commit.outcome == 'success'
+        if: always() && (inputs.task == 'monthly' || github.event.schedule == '30 6 1 * *') && steps.monthly_prepare.outcome == 'success' && steps.monthly_reservation_commit.outcome == 'success'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI2: ${{ secrets.GEMINI2 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AUTOMATION_RUN_ID: ${{ github.run_id }}-${{ github.run_attempt }}
         run: python news_bot/monthly_summary.py --deliver
 
       - name: Commit monthly delivery result
-        if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '30 6 1 * *')
+        if: always() && (inputs.task == 'monthly' || github.event.schedule == '30 6 1 * *')
         run: |
           git config user.name "GitHub Action Bot"
           git config user.email "action@github.com"
-          git add memory/events.json memory/channel_context.json
+          git add memory/events.json memory/channel_context.json memory/reviewed.json
           if git diff --cached --quiet; then
             echo "No monthly delivery state changes."
           else

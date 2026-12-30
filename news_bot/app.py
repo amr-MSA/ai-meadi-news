@@ -13,6 +13,7 @@ from editorial import build_post
 from event_store import EventStore
 from fetcher import fetch_candidates
 from pipeline import analyze_and_choose, fail_choice, reserve_choice
+from reviewed import ReviewedLog
 from telegram import TelegramDeliveryError, send_message, send_photo
 from image_generator import generate_editorial_image
 from config import DAILY_IMAGE_LIMIT
@@ -66,7 +67,9 @@ def _prepare(channel, store, run_id):
         print("No recent RSS candidates.")
         return False
 
-    choice = analyze_and_choose(candidates, store, is_leak=(channel == "leak"))
+    reviewed = ReviewedLog(os.path.join(MEMORY_DIR, "reviewed.json"))
+    choice = analyze_and_choose(candidates, store, is_leak=(channel == "leak"), reviewed=reviewed)
+    reviewed.save()
     if not choice:
         print("No candidate passed the event, novelty, and reliability gates.")
         return False

@@ -5,6 +5,9 @@ from difflib import SequenceMatcher
 PUBLISHABLE_DAILY_RELIABILITY = {"verified", "corroborated", "moderate"}
 PUBLISHABLE_LEAK_RELIABILITY = {"verified", "corroborated", "moderate", "weak"}
 UPDATE_DECISIONS = {"new_development", "correction", "retraction"}
+CLOSED_STATUSES = {"contained", "recovered", "resolved"}
+OPENING_FACTS = {"incident_start", "discovery"}
+BACKGROUND_FACTS = OPENING_FACTS | {"technical_detail", "other"}
 
 
 def _normalized(value):
@@ -20,6 +23,20 @@ def _fact_is_new(fact, existing_event):
         if previous and SequenceMatcher(None, text, previous).ratio() >= 0.84:
             return False
     return True
+
+
+def _reopens_old_stage(novel, event):
+    """True when "new" facts only describe the start of a story we already moved past."""
+    types = {fact.get("fact_type") for fact in novel}
+    if event.get("event_status") in CLOSED_STATUSES and types <= OPENING_FACTS:
+        return True
+    known = [f.get("occurred_at") for f in event.get("timeline", [])]
+    latest = max((d for d in known if d and d != "unknown"), default=None)
+    dates = [f.get("occurred_at") for f in novel]
+    return bool(
+        latest and types <= BACKGROUND_FACTS
+        and all(d and d != "unknown" and d < latest for d in dates)
+    )
 
 
 def evaluate_analysis(analysis, candidate_events, is_leak=False):
@@ -54,6 +71,8 @@ def evaluate_analysis(analysis, candidate_events, is_leak=False):
         ]
         if not novel:
             return {"action": "skip", "reason": "no_novel_timeline_facts"}
+        if decision == "new_development" and _reopens_old_stage(novel, event):
+            return {"action": "skip", "reason": "older_stage_of_published_case"}
         return {
             "action": "publish_update",
             "reason": decision,

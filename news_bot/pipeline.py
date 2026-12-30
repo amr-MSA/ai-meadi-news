@@ -1,38 +1,60 @@
 """Batch analysis and deterministic candidate selection."""
 
+from article_text import fetch_full_text
 from decision_engine import evaluate_analysis
-from event_matcher import build_event_context
+from event_matcher import build_event_context, build_event_context_for
 from event_store import article_id
+from memory_index import build_index
 
 
-def analyze_and_choose(candidates, event_store, is_leak=False, analyzer=None):
+def analyze_and_choose(candidates, event_store, is_leak=False, analyzer=None,
+                       reviewed=None, screener=None):
     if not candidates:
         return None
+    channel = "leak" if is_leak else "daily"
     candidates = [
         article for article in candidates
         if not event_store.is_seen_url(article.get("link"))
+        and not (reviewed and reviewed.seen(channel, article.get("link")))
     ]
     if not candidates:
+        print("Nothing new since the last review; no Gemini request used.")
         return None
 
-    event_context_by_candidate = {}
-    event_ids_by_candidate = {}
-    for index, article in enumerate(candidates, start=1):
-        possible = build_event_context(article, event_store.all_events(), limit=4)
-        event_context_by_candidate[index] = possible
-        event_ids_by_candidate[index] = {
-            item["event_id"]: item for item in possible
-        }
+    def context_for(article, extra_ids=()):
+        ranked = build_event_context(article, event_store.all_events(), limit=3)
+        by_id = {item["event_id"]: item for item in ranked}
+        extra = [event_store.get(i) for i in extra_ids if i not in by_id and event_store.get(i)]
+        for item in build_event_context_for(extra):
+            by_id[item["event_id"]] = item
+        return list(by_id.values())
 
+    related = "none"
     if analyzer is None:
-        from gemini_client import analyze_candidates
-        analyses = analyze_candidates(
-            candidates,
-            event_context_by_candidate,
-            is_leak=is_leak,
-        )
+        from gemini_client import analyze_candidate, screen_candidates
+        index, nearest = build_index(candidates, event_store.all_events())
+        screen = (screener or screen_candidates)(candidates, index, nearest, is_leak)
+        if reviewed:
+            for number, article in enumerate(candidates, start=1):
+                if number in screen["repeats"] or screen["selected"] == 0:
+                    reviewed.add(channel, article.get("link"), "screened_out")
+        selected = screen["selected"]
+        if not selected:
+            return None
+        related = screen["related"]
+        article = candidates[selected - 1]
+        wanted = [related] if related != "none" else []
+        context = context_for(article, wanted + nearest.get(selected, []))
+        article_for_model = {**article, "full_text": fetch_full_text(article)}
+        print(f"Full text characters: {len(article_for_model['full_text'])}")
+        analyses = analyze_candidate(selected, article_for_model, context, related, is_leak)
+        event_ids_by_candidate = {selected: [e["event_id"] for e in context]}
+        if not analyses and reviewed:
+            reviewed.add(channel, article.get("link"), "stopped_at_identity")
     else:
-        analyses = analyzer(candidates, event_context_by_candidate)
+        contexts = {n: context_for(a) for n, a in enumerate(candidates, start=1)}
+        event_ids_by_candidate = {n: [e["event_id"] for e in c] for n, c in contexts.items()}
+        analyses = analyzer(candidates, contexts)
     ordered = sorted(
         analyses,
         key=lambda item: (
@@ -49,12 +71,18 @@ def analyze_and_choose(candidates, event_store, is_leak=False, analyzer=None):
             if event_store.get(event_id)
         ]
         decision = evaluate_analysis(analysis, possible, is_leak=is_leak)
+        if related != "none" and decision["action"] == "publish_new":
+            # The two passes disagree about a known case: stay silent.
+            decision = {"action": "skip", "reason": "known_case_reported_as_new"}
         if decision["action"] in {"publish_new", "publish_update"}:
             return {
                 "analysis": analysis,
                 "article": article,
                 "decision": decision,
             }
+        print(f"Skipped: {decision['reason']}")
+        if reviewed:
+            reviewed.add(channel, article.get("link"), decision["reason"])
     return None
 
 
