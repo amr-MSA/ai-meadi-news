@@ -1799,6 +1799,98 @@
           "image_date": "2026-12-31"
         }
       ]
+    },
+    "evt_ba00b5f9b1385417": {
+      "event_id": "evt_ba00b5f9b1385417",
+      "schema_version": 1,
+      "canonical_title": "نافنت تحقق في ادعاء مجموعة برمجيات خبيثة سرقة 1.1 مليون سجل قرض طلابي",
+      "summary": "يزعم المهاجمون أن قراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من شركة نافنت.",
+      "channel_context_summary": "2026-12-31: اختراق محتمل لسجلات قروض طلابية لدى شركة نافنت",
+      "domain": "cybersecurity",
+      "event_type": "data_breach",
+      "affected_assets": [
+        "customer_data",
+        "database"
+      ],
+      "attack_vectors": [
+        "unknown"
+      ],
+      "event_status": "under_investigation",
+      "event_date": "2026-12-24",
+      "organizations": [
+        {
+          "name": "Navient",
+          "role": "affected"
+        },
+        {
+          "name": "Redwire",
+          "role": "actor"
+        },
+        {
+          "name": "Reuters",
+          "role": "publisher"
+        }
+      ],
+      "products": [],
+      "reliability": "moderate",
+      "first_seen_at": "2026-12-31T09:23:48.584484+00:00",
+      "last_seen_at": "2026-12-31T09:23:48.584484+00:00",
+      "last_development_at": "2026-12-31T09:23:48.584484+00:00",
+      "timeline": [
+        {
+          "text": "A cyber extortion group calling itself Redwire claimed on its website that hackers stole about 1.1 million student loan records from Navient.",
+          "occurred_at": "2026-12-24",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2026-12-31T09:23:48.584497+00:00"
+        },
+        {
+          "text": "Redwire gave Navient 48 hours to respond.",
+          "occurred_at": "2026-12-24",
+          "fact_type": "other",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2026-12-31T09:23:48.584497+00:00"
+        },
+        {
+          "text": "Navient is investigating the claim and stated that its first look points the other way.",
+          "occurred_at": "unknown",
+          "fact_type": "investigation",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2026-12-31T09:23:48.584497+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
+          "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+          "source_name": "DataBreaches.net",
+          "published_at": "2026-12-30T17:28:22+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "ba00b5f9b13854177077f05b",
+          "source_url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
+          "summary": "يزعم المهاجمون أن قراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من شركة نافنت.",
+          "event_status": "under_investigation",
+          "run_id": "52938698046-1",
+          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>نافنت تحقق في ادعاء مجموعة برمجيات خبيثة سرقة 1.1 مليون سجل قرض طلابي</b>\n\nيزعم المهاجمون أن قراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من شركة نافنت.\n\n• زعمت مجموعة ابتزاز إلكتروني تسمى ريدواير على موقعها أن القراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من نافنت.\n• منحت مجموعة ريدواير شركة نافنت 48 ساعة للرد.\n• تقوم نافنت بتحقيق في الادعاء وأفادت بأن نظرتها الأولية تشير إلى عكس ذلك.\n\n🔗 <a href=\"https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2026-12-31T09:23:48.584484+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [
