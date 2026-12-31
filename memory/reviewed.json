@@ -10,5 +10,9 @@
   "leak:eaa12f5317a0394b98e7197a": {
     "date": "2026-12-31",
     "reason": "reliability_below_publish_threshold"
+  },
+  "daily:543b938e5a4318a0f9602ec9": {
+    "date": "2026-12-31",
+    "reason": "screened_out"
   }
 }

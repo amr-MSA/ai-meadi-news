@@ -1893,6 +1893,151 @@
           "image_date": "2026-12-31"
         }
       ]
+    },
+    "evt_37ed4be5160f9311": {
+      "event_id": "evt_37ed4be5160f9311",
+      "schema_version": 1,
+      "canonical_title": "إطلاق نموذج الذكاء الاصطناعي River-1-Base مفتوح الأوزان بـ 2.66 تريليون معيار",
+      "summary": "أعلنت شركة River إطلاق River-1-Base، وهو نموذج أساسي مفتوح الأوزان يضم 2.66 تريليون معيار، وينشط منه 52.8 مليار معيار لكل رمز مع سياق يبلغ مليون رمز، حيث طُوّر بواسطة فريق مكون من 4 أشخاص خلال نحو 60 يومًا.\n\nلماذا يهمك: يمكن للمطورين والفرق المتخصصة تخصيص الأوزان المفتوحة للنموذج على بياناتهم وأدواتهم الخاصة والتعاون في مرحلة ما بعد التدريب عبر واجهة البرمجة.",
+      "channel_context_summary": "2026-12-31: إطلاق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معيار",
+      "domain": "artificial_intelligence",
+      "event_type": "product_launch",
+      "affected_assets": [
+        "ai_model",
+        "hardware"
+      ],
+      "attack_vectors": [
+        "not_applicable"
+      ],
+      "event_status": "emerging",
+      "event_date": "2026-12-31",
+      "organizations": [
+        {
+          "name": "River",
+          "role": "vendor"
+        },
+        {
+          "name": "River AI",
+          "role": "vendor"
+        },
+        {
+          "name": "NVIDIA",
+          "role": "vendor"
+        }
+      ],
+      "products": [
+        "River-1-Base",
+        "DeepSeek-V4-Pro-Base",
+        "Kimi K3.1 Pro",
+        "Engram conditional memory",
+        "River API",
+        "Cork",
+        "RuCCL"
+      ],
+      "reliability": "verified",
+      "first_seen_at": "2026-12-31T20:25:58.979393+00:00",
+      "last_seen_at": "2026-12-31T20:25:58.979393+00:00",
+      "last_development_at": "2026-12-31T20:25:58.979393+00:00",
+      "timeline": [
+        {
+          "text": "Released River-1-Base, a 2.66-trillion-parameter open-weight foundation model activating 52.8B parameters per token with a 1M-token context.",
+          "occurred_at": "2026-12-31",
+          "fact_type": "discovery",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Developed in the United States by a 4-person team at River in approximately 60 days.",
+          "occurred_at": "unknown",
+          "fact_type": "other",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Trained on 15.42 trillion tokens using 2,304 NVIDIA GB300 GPUs.",
+          "occurred_at": "unknown",
+          "fact_type": "technical_detail",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Achieved 57% MFU and 97.7% rolling 24-hour goodput during pretraining.",
+          "occurred_at": "unknown",
+          "fact_type": "technical_detail",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "The entire training run consumed roughly 1.38M GB300 GPU-hours, costing about $7.5M at a $5.45/hr market rate.",
+          "occurred_at": "unknown",
+          "fact_type": "financial_impact",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Complete open weights of River-1-Base are released on Hugging Face under a permissive license requiring downstream models to keep 'River' in their name.",
+          "occurred_at": "2026-12-31",
+          "fact_type": "response",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token, paired with Engram conditional memory.",
+          "occurred_at": "unknown",
+          "fact_type": "technical_detail",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        },
+        {
+          "text": "Co-designed a distributed training engine (Cork) and collective library (RuCCL) in Rust and CUDA specifically for NVIDIA GB300 NVL72 racks.",
+          "occurred_at": "unknown",
+          "fact_type": "technical_detail",
+          "novelty": "new",
+          "source_url": "https://river.ai/river-1-base",
+          "source_name": "Hacker News",
+          "recorded_at": "2026-12-31T20:25:58.979407+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://river.ai/river-1-base",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "source_name": "Hacker News",
+          "published_at": "2026-12-31T18:35:42+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "daily",
+          "state": "pending",
+          "publication_token": "37ed4be5160f9311afcd25ff",
+          "source_url": "https://river.ai/river-1-base",
+          "summary": "أعلنت شركة River إطلاق River-1-Base، وهو نموذج أساسي مفتوح الأوزان يضم 2.66 تريليون معيار، وينشط منه 52.8 مليار معيار لكل رمز مع سياق يبلغ مليون رمز، حيث طُوّر بواسطة فريق مكون من 4 أشخاص خلال نحو 60 يومًا.\n\nلماذا يهمك: يمكن للمطورين والفرق المتخصصة تخصيص الأوزان المفتوحة للنموذج على بياناتهم وأدواتهم الخاصة والتعاون في مرحلة ما بعد التدريب عبر واجهة البرمجة.",
+          "event_status": "emerging",
+          "run_id": "53032740973-1",
+          "delivery_text": "<b>⚡ EngLimitless | إطلاق منتج</b>\n<b>إطلاق نموذج الذكاء الاصطناعي River-1-Base مفتوح الأوزان بـ 2.66 تريليون معيار</b>\n\nأعلنت شركة River إطلاق River-1-Base، وهو نموذج أساسي مفتوح الأوزان يضم 2.66 تريليون معيار، وينشط منه 52.8 مليار معيار لكل رمز مع سياق يبلغ مليون رمز، حيث طُوّر بواسطة فريق مكون من 4 أشخاص خلال نحو 60 يومًا.\n\nلماذا يهمك: يمكن للمطورين والفرق المتخصصة تخصيص الأوزان المفتوحة للنموذج على بياناتهم وأدواتهم الخاصة والتعاون في مرحلة ما بعد التدريب عبر واجهة البرمجة.\n\n• جرى تدريب النموذج على 15.42 تريليون رمز بالاعتماد على 2,304 من معالجات NVIDIA GB300.\n• استهلكت عملية التدريب بالكامل نحو 1.38 مليون ساعة تشغيل لوحدات GB300، بتكلفة إجمالية تقارب 7.5 مليون دولار.\n• تتضمن بنية النموذج 1,536 خبيرًا في كل طبقة مع تفعيل 16 خبيرًا فقط لكل رمز بالتوازي مع ذاكرة Engram الشرطية.\n\n🔗 <a href=\"https://river.ai/river-1-base\">المصدر الأصلي</a>\n<i>الناشر: Hacker News</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2026-12-31T20:25:58.979393+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [

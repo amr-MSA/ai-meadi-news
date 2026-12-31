@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2026-12-31T09:23:48.587732+00:00",
+  "generated_at": "2026-12-31T20:25:58.982512+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -319,6 +319,14 @@
       "keywords": "Navient | Redwire | Reuters | Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records | navient investigates claim that hackers stole million student loan records",
       "last_fact": "Navient is investigating the claim and stated that its first look points the other way.",
       "update_count": 2
+    },
+    {
+      "event_id": "evt_37ed4be5160f9311",
+      "description": "2026-12-31: إطلاق نموذج River-1-Base مفتوح الأوزان بـ 2.66 تريليون معيار",
+      "status": "emerging",
+      "keywords": "River | River AI | NVIDIA | River-1-Base | DeepSeek-V4-Pro-Base | Kimi K3.1 Pro | Engram conditional memory | River API | Cork | RuCCL | River-1-Base: 2.66T-parameter open-weight model | river base",
+      "last_fact": "Co-designed a distributed training engine (Cork) and collective library (RuCCL) in Rust and CUDA specifically for NVIDIA GB300 NVL72 racks.",
+      "update_count": 7
     }
   ]
 }
