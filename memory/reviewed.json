@@ -6,5 +6,9 @@
   "daily:b765b0a51d60e5324f00cfe5": {
     "date": "2026-12-30",
     "reason": "reliability_below_publish_threshold"
+  },
+  "leak:eaa12f5317a0394b98e7197a": {
+    "date": "2026-12-31",
+    "reason": "reliability_below_publish_threshold"
   }
 }
