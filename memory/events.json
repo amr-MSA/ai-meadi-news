@@ -2040,6 +2040,84 @@
           "image_date": null
         }
       ]
+    },
+    "evt_f2103290c09ab9c6": {
+      "event_id": "evt_f2103290c09ab9c6",
+      "schema_version": 1,
+      "canonical_title": "اختراق بيئات Vibe الافتراضية في شركة Mistral AI",
+      "summary": "أكدت شركة Mistral AI أن مهاجماً غير معروف تمكن من الوصول إلى عدد محدود من بيئات Vibe الافتراضية في أوائل شهر نوفمبر.",
+      "channel_context_summary": "2026-12-31: اختراق أمني يطال بيئات العمل السحابية لشركة Mistral AI.",
+      "domain": "artificial_intelligence",
+      "event_type": "cyberattack",
+      "affected_assets": [
+        "cloud_service",
+        "source_code",
+        "customer_data"
+      ],
+      "attack_vectors": [
+        "not_applicable"
+      ],
+      "event_status": "under_investigation",
+      "event_date": "2026-11-01",
+      "organizations": [
+        {
+          "name": "Mistral AI",
+          "role": "affected"
+        }
+      ],
+      "products": [
+        "Vibe"
+      ],
+      "reliability": "moderate",
+      "first_seen_at": "2026-12-31T23:32:31.608674+00:00",
+      "last_seen_at": "2026-12-31T23:32:31.608674+00:00",
+      "last_development_at": "2026-12-31T23:32:31.608674+00:00",
+      "timeline": [
+        {
+          "text": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2026-12-31T23:32:31.608686+00:00"
+        },
+        {
+          "text": "Mistral AI confirmed what may have been its third security incident in 2026.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2026-12-31T23:32:31.608686+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved",
+          "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "source_name": "DataBreaches.net",
+          "published_at": "2026-12-31T21:00:07+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "f2103290c09ab9c68f2a7d8f",
+          "source_url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved",
+          "summary": "أكدت شركة Mistral AI أن مهاجماً غير معروف تمكن من الوصول إلى عدد محدود من بيئات Vibe الافتراضية في أوائل شهر نوفمبر.",
+          "event_status": "under_investigation",
+          "run_id": "53055834999-1",
+          "delivery_text": "<b>⚡ EngLimitless | هجوم سيبراني</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>اختراق بيئات Vibe الافتراضية في شركة Mistral AI</b>\n\nأكدت شركة Mistral AI أن مهاجماً غير معروف تمكن من الوصول إلى عدد محدود من بيئات Vibe الافتراضية في أوائل شهر نوفمبر.\n\n• تصلب المهاجم إلى بيئات Vibe الافتراضية المؤقتة.\n• يُعتقد أن هذا هو الحادث الأمن الثالث للشركة في عام 2026.\n\n🔗 <a href=\"https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2026-12-31T23:32:31.608674+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [
