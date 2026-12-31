@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2026-12-30T19:30:01.562936+00:00",
+  "generated_at": "2026-12-31T01:04:34.075823+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -303,6 +303,14 @@
       "keywords": "Alphabet Inc. | Google LLC | Anthropic | Google | Gemini | Google reports theft of two AI models to SEC | google reports theft two models sec | Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stole",
       "last_fact": "Anthropic has no indication that anything was stolen.",
       "update_count": 5
+    },
+    {
+      "event_id": "evt_6dd282392c16eecf",
+      "description": "2026-12-31: تحذيرات وكالات أمريكية من ثغرات تشفيرية بناءً على أبحاث الذكاء الاصطناعي",
+      "status": "emerging",
+      "keywords": "Nextgov/FCW | Techmeme | US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+      "last_fact": "Officials urged immediate mitigation and safeguards on systems using certain methods, including an older digital signature standard.",
+      "update_count": 1
     }
   ]
 }
