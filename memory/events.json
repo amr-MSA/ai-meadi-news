@@ -1877,18 +1877,20 @@
       "publications": [
         {
           "channel": "leak",
-          "state": "pending",
+          "state": "published",
           "publication_token": "ba00b5f9b13854177077f05b",
           "source_url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records",
           "summary": "يزعم المهاجمون أن قراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من شركة نافنت.",
           "event_status": "under_investigation",
-          "run_id": "52938698046-1",
-          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>نافنت تحقق في ادعاء مجموعة برمجيات خبيثة سرقة 1.1 مليون سجل قرض طلابي</b>\n\nيزعم المهاجمون أن قراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من شركة نافنت.\n\n• زعمت مجموعة ابتزاز إلكتروني تسمى ريدواير على موقعها أن القراصنة سرقوا نحو 1.1 مليون سجل قرض طلابي من نافنت.\n• منحت مجموعة ريدواير شركة نافنت 48 ساعة للرد.\n• تقوم نافنت بتحقيق في الادعاء وأفادت بأن نظرتها الأولية تشير إلى عكس ذلك.\n\n🔗 <a href=\"https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
-          "reserved_at": "2026-12-31T09:23:48.584484+00:00",
-          "telegram_message_id": null,
-          "telegram_message_url": null,
-          "published_at": null,
-          "kind": "initial"
+          "run_id": null,
+          "delivery_text": "",
+          "reserved_at": null,
+          "telegram_message_id": 433,
+          "telegram_message_url": "https://t.me/Eng_limitless/433",
+          "published_at": "2026-12-31T09:24:00.910718+00:00",
+          "kind": "initial",
+          "has_image": true,
+          "image_date": "2026-12-31"
         }
       ]
     }
