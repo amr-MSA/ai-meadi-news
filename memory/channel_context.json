@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2027-01-01T16:39:32.252497+00:00",
+  "generated_at": "2027-01-01T20:41:31.285977+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -343,6 +343,14 @@
       "keywords": "Virginia | National Guard | NBC News | Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
       "last_fact": "Virginia is the fifth state in December to declare a state of emergency over cyberattacks or AI threats.",
       "update_count": 1
+    },
+    {
+      "event_id": "evt_84992e71ae9fb144",
+      "description": "2027-01-01: مشاركة Anthropic لبيانات مستخدمي Claude وعناوين محادثاتهم عن طريق الخطأ مع منصة مكافحة الاحتيال Sift.",
+      "status": "ongoing",
+      "keywords": "Anthropic | Sift | Axios | Business Insider | Claude | Umber Finch | Glistening Summit | Claude Code | Claude Duet | Anthropic says it ‘unintentionally’ sent chat and location data to a third party | anthropic claude chat location data sift",
+      "last_fact": "Anthropic CTO Rahul Patil stated the company found some mistakes and plans to publish a set of privacy principles and audit its relationship with vendors and data collection practices.",
+      "update_count": 6
     }
   ]
 }

@@ -2205,6 +2205,144 @@
           "image_date": "2027-01-01"
         }
       ]
+    },
+    "evt_84992e71ae9fb144": {
+      "event_id": "evt_84992e71ae9fb144",
+      "schema_version": 1,
+      "canonical_title": "Anthropic تقر بإرسال عناوين محادثات وبيانات موقع تابعة لـ Claude إلى منصة Sift عن غير قصد",
+      "summary": "قالت شركة Anthropic إنها أرسلت \"عن غير قصد\" عناوين محادثات Claude وبيانات الموقع إلى منصة منع الاحتيال Sift لأكثر من عامين، مما أثر على المستخدمين عبر جميع الخطط من يونيو 2024 حتى ديسمبر 2026.\n\nلماذا يهمك: الواقعة تؤثر على خصوصية مستخدمي Claude بكافة خططهم لاحتمال كشف عناوين محادثاتهم ومواقعهم الجغرافية لجهة خارجية.",
+      "channel_context_summary": "2027-01-01: مشاركة Anthropic لبيانات مستخدمي Claude وعناوين محادثاتهم عن طريق الخطأ مع منصة مكافحة الاحتيال Sift.",
+      "domain": "privacy_data",
+      "event_type": "data_leak",
+      "affected_assets": [
+        "personal_data",
+        "customer_data"
+      ],
+      "attack_vectors": [
+        "not_applicable"
+      ],
+      "event_status": "ongoing",
+      "event_date": "2027-01-01",
+      "organizations": [
+        {
+          "name": "Anthropic",
+          "role": "vendor"
+        },
+        {
+          "name": "Sift",
+          "role": "vendor"
+        },
+        {
+          "name": "Axios",
+          "role": "publisher"
+        },
+        {
+          "name": "Business Insider",
+          "role": "publisher"
+        }
+      ],
+      "products": [
+        "Claude",
+        "Umber Finch",
+        "Glistening Summit",
+        "Claude Code",
+        "Claude Duet"
+      ],
+      "reliability": "verified",
+      "first_seen_at": "2027-01-01T20:41:31.283406+00:00",
+      "last_seen_at": "2027-01-01T20:41:31.283406+00:00",
+      "last_development_at": "2027-01-01T20:41:31.283406+00:00",
+      "timeline": [
+        {
+          "text": "Anthropic unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Anthropic removed a Umber Finch module from the Claude desktop app that gathered information about users' devices in the background.",
+          "occurred_at": "unknown",
+          "fact_type": "response",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Anthropic recently removed a tool called Glistening Summit which also appeared to collect device information.",
+          "occurred_at": "unknown",
+          "fact_type": "response",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Data sharing impacted users on all plans from June 2024 to December 2026.",
+          "occurred_at": "2024-06-01",
+          "fact_type": "impact",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Claude's mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access.",
+          "occurred_at": "2025-09-01",
+          "fact_type": "impact",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Anthropic is working with Sift to delete all the shared information, and Sift assured Anthropic that it is not using the data for training.",
+          "occurred_at": "unknown",
+          "fact_type": "recovery",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        },
+        {
+          "text": "Anthropic CTO Rahul Patil stated the company found some mistakes and plans to publish a set of privacy principles and audit its relationship with vendors and data collection practices.",
+          "occurred_at": "unknown",
+          "fact_type": "response",
+          "novelty": "new",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source_name": "The Verge",
+          "recorded_at": "2027-01-01T20:41:31.283418+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "source_name": "The Verge",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "daily",
+          "state": "pending",
+          "publication_token": "84992e71ae9fb1443ab54672",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "summary": "قالت شركة Anthropic إنها أرسلت \"عن غير قصد\" عناوين محادثات Claude وبيانات الموقع إلى منصة منع الاحتيال Sift لأكثر من عامين، مما أثر على المستخدمين عبر جميع الخطط من يونيو 2024 حتى ديسمبر 2026.\n\nلماذا يهمك: الواقعة تؤثر على خصوصية مستخدمي Claude بكافة خططهم لاحتمال كشف عناوين محادثاتهم ومواقعهم الجغرافية لجهة خارجية.",
+          "event_status": "ongoing",
+          "run_id": "53196436196-1",
+          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<b>Anthropic تقر بإرسال عناوين محادثات وبيانات موقع تابعة لـ Claude إلى منصة Sift عن غير قصد</b>\n\nقالت شركة Anthropic إنها أرسلت &quot;عن غير قصد&quot; عناوين محادثات Claude وبيانات الموقع إلى منصة منع الاحتيال Sift لأكثر من عامين، مما أثر على المستخدمين عبر جميع الخطط من يونيو 2024 حتى ديسمبر 2026.\n\nلماذا يهمك: الواقعة تؤثر على خصوصية مستخدمي Claude بكافة خططهم لاحتمال كشف عناوين محادثاتهم ومواقعهم الجغرافية لجهة خارجية.\n\n• البيانات المرسلة شملت عناوين المحادثات والمشاريع والمصنوعات (artifacts)، والتي قد تقتبس أحيانًا نصوص الأوامر حرفيًا.\n• تطبيق Claude على الهواتف المحمولة ربما شارك بيانات الموقع الجغرافي مع Sift بين سبتمبر 2025 ويوليو 2026 في حال تم منحه إذن الوصول للموقع.\n• أكدت Anthropic أنها تعمل مع Sift لحذف كافة هذه المعلومات، وأفادت بأن Sift أكدت عدم استخدام البيانات لأغراض التدريب.\n\n🔗 <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">المصدر الأصلي</a>\n<i>الناشر: The Verge</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2027-01-01T20:41:31.283406+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [
