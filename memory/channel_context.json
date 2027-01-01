@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2026-12-31T23:32:31.611672+00:00",
+  "generated_at": "2027-01-01T16:39:32.252497+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -334,6 +334,14 @@
       "status": "under_investigation",
       "keywords": "Mistral AI | Vibe | Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved | intruder breached mistral ais vibe sandboxes exposure customer code and secrets unresolved",
       "last_fact": "Mistral AI confirmed what may have been its third security incident in 2026.",
+      "update_count": 1
+    },
+    {
+      "event_id": "evt_2afef5f2d7cb56fe",
+      "description": "2027-01-01: إعلان حالات الطوارئ في الولايات الأمريكية بسبب التهديدات السيبرانية وهجمات الذكاء الاصطناعي.",
+      "status": "emerging",
+      "keywords": "Virginia | National Guard | NBC News | Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+      "last_fact": "Virginia is the fifth state in December to declare a state of emergency over cyberattacks or AI threats.",
       "update_count": 1
     }
   ]

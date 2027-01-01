@@ -2120,6 +2120,89 @@
           "image_date": null
         }
       ]
+    },
+    "evt_2afef5f2d7cb56fe": {
+      "event_id": "evt_2afef5f2d7cb56fe",
+      "schema_version": 1,
+      "canonical_title": "ولاية فرجينيا تعلن حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة وتفعل الحرس الوطني",
+      "summary": "أعلنت ولاية فرجينيا حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة وفعلت الحرس الوطني، لتكون الولاية الخامسة في شهر ديسمبر التي تتخذ هذه الخطوة استجابة لهجمات سيبرانية أو تهديدات مرتبطة بالذكاء الاصطناعي.",
+      "channel_context_summary": "2027-01-01: إعلان حالات الطوارئ في الولايات الأمريكية بسبب التهديدات السيبرانية وهجمات الذكاء الاصطناعي.",
+      "domain": "cybersecurity",
+      "event_type": "other",
+      "affected_assets": [
+        "internal_systems",
+        "critical_infrastructure"
+      ],
+      "attack_vectors": [
+        "unknown"
+      ],
+      "event_status": "emerging",
+      "event_date": "2027-01-01",
+      "organizations": [
+        {
+          "name": "Virginia",
+          "role": "affected"
+        },
+        {
+          "name": "National Guard",
+          "role": "other"
+        },
+        {
+          "name": "NBC News",
+          "role": "publisher"
+        }
+      ],
+      "products": [],
+      "reliability": "verified",
+      "first_seen_at": "2027-01-01T16:39:32.248555+00:00",
+      "last_seen_at": "2027-01-01T16:39:32.248555+00:00",
+      "last_development_at": "2027-01-01T16:39:32.248555+00:00",
+      "timeline": [
+        {
+          "text": "Virginia declared an emergency over escalating cyber threats and activated the National Guard.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://www.techmeme.com/270101/p8",
+          "source_name": "Techmeme",
+          "recorded_at": "2027-01-01T16:39:32.248569+00:00"
+        },
+        {
+          "text": "Virginia is the fifth state in December to declare a state of emergency over cyberattacks or AI threats.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://www.techmeme.com/270101/p8",
+          "source_name": "Techmeme",
+          "recorded_at": "2027-01-01T16:39:32.248569+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://www.techmeme.com/270101/p8",
+          "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+          "source_name": "Techmeme",
+          "published_at": "2027-01-01T16:15:46+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "2afef5f2d7cb56fe80bc2ee5",
+          "source_url": "https://www.techmeme.com/270101/p8",
+          "summary": "أعلنت ولاية فرجينيا حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة وفعلت الحرس الوطني، لتكون الولاية الخامسة في شهر ديسمبر التي تتخذ هذه الخطوة استجابة لهجمات سيبرانية أو تهديدات مرتبطة بالذكاء الاصطناعي.",
+          "event_status": "emerging",
+          "run_id": "53167236809-1",
+          "delivery_text": "<b>⚡ EngLimitless | أخبار التقنية</b>\n<i>⚠️ موثّق</i>\n<b>ولاية فرجينيا تعلن حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة وتفعل الحرس الوطني</b>\n\nأعلنت ولاية فرجينيا حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة وفعلت الحرس الوطني، لتكون الولاية الخامسة في شهر ديسمبر التي تتخذ هذه الخطوة استجابة لهجمات سيبرانية أو تهديدات مرتبطة بالذكاء الاصطناعي.\n\n• أعلنت ولاية فرجينيا حالة الطوارئ بسبب التهديدات السيبرانية المتصاعدة.\n• تم تفعيل الحرس الوطني في الولاية استجابة لهذه التهديدات.\n• تعتبر فرجينيا الولاية الخامسة في شهر ديسمبر التي تعلن حالة الطوارئ بسبب هجمات سيبرانية أو تهديدات الذكاء الاصطناعي.\n\n🔗 <a href=\"https://www.techmeme.com/270101/p8\">المصدر الأصلي</a>\n<i>الناشر: Techmeme</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2027-01-01T16:39:32.248555+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [
