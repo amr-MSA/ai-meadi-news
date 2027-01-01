@@ -2418,18 +2418,20 @@
       "publications": [
         {
           "channel": "leak",
-          "state": "pending",
+          "state": "published",
           "publication_token": "e830c232e7ccb7df4928baca",
           "source_url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
           "summary": "ذكر التقرير أن منصة Rocket.Chat متأثرة بثغرة تسمح لمهاجم بدون حساب بقراءة رمز إعادة تعيين كلمة المرور وتعيين كلمة مرور جديدة وتسجيل الدخول كأي مستخدم بما في ذلك المسؤول.\n\nلماذا يهمك: يجب الترقية فوراً لأن الثغرة تُستغل في الواقع ولا توجد حلول بديلة لتجنبها.",
           "event_status": "ongoing",
-          "run_id": "53216843272-1",
-          "delivery_text": "<b>⚡ EngLimitless | أخبار التقنية</b>\n<i>⚠️ موثّق</i>\n<b>ثغرة أمنية في Rocket.Chat تتيح الاستيلاء على الحسابات وتسريب رموز إعادة تعيين كلمة المرور</b>\n\nذكر التقرير أن منصة Rocket.Chat متأثرة بثغرة تسمح لمهاجم بدون حساب بقراءة رمز إعادة تعيين كلمة المرور وتعيين كلمة مرور جديدة وتسجيل الدخول كأي مستخدم بما في ذلك المسؤول.\n\nلماذا يهمك: يجب الترقية فوراً لأن الثغرة تُستغل في الواقع ولا توجد حلول بديلة لتجنبها.\n\n• تؤثر الثغرة CVE-2026-162163 في إطار عمل Meteor على منصة Rocket.Chat.\n• تم رصد استغلال هذه الثغرة في الواقع.\n• تتيح الثغرة استكشاف أسرار المصادقة الثنائية والوصول إلى بيانات مساحة العمل.\n\n🔗 <a href=\"https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9\">المصدر الأصلي</a>\n<i>الناشر: Hacker News - leak/breach</i>\n\n#تقنية  #EngLimitless",
-          "reserved_at": "2027-01-01T23:35:20.042305+00:00",
-          "telegram_message_id": null,
-          "telegram_message_url": null,
-          "published_at": null,
-          "kind": "initial"
+          "run_id": null,
+          "delivery_text": "",
+          "reserved_at": null,
+          "telegram_message_id": 442,
+          "telegram_message_url": "https://t.me/Eng_limitless/442",
+          "published_at": "2027-01-01T23:35:22.053859+00:00",
+          "kind": "initial",
+          "has_image": false,
+          "image_date": null
         }
       ]
     }
