@@ -2329,18 +2329,20 @@
       "publications": [
         {
           "channel": "daily",
-          "state": "pending",
+          "state": "published",
           "publication_token": "84992e71ae9fb1443ab54672",
           "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
           "summary": "قالت شركة Anthropic إنها أرسلت \"عن غير قصد\" عناوين محادثات Claude وبيانات الموقع إلى منصة منع الاحتيال Sift لأكثر من عامين، مما أثر على المستخدمين عبر جميع الخطط من يونيو 2024 حتى ديسمبر 2026.\n\nلماذا يهمك: الواقعة تؤثر على خصوصية مستخدمي Claude بكافة خططهم لاحتمال كشف عناوين محادثاتهم ومواقعهم الجغرافية لجهة خارجية.",
           "event_status": "ongoing",
-          "run_id": "53196436196-1",
-          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<b>Anthropic تقر بإرسال عناوين محادثات وبيانات موقع تابعة لـ Claude إلى منصة Sift عن غير قصد</b>\n\nقالت شركة Anthropic إنها أرسلت &quot;عن غير قصد&quot; عناوين محادثات Claude وبيانات الموقع إلى منصة منع الاحتيال Sift لأكثر من عامين، مما أثر على المستخدمين عبر جميع الخطط من يونيو 2024 حتى ديسمبر 2026.\n\nلماذا يهمك: الواقعة تؤثر على خصوصية مستخدمي Claude بكافة خططهم لاحتمال كشف عناوين محادثاتهم ومواقعهم الجغرافية لجهة خارجية.\n\n• البيانات المرسلة شملت عناوين المحادثات والمشاريع والمصنوعات (artifacts)، والتي قد تقتبس أحيانًا نصوص الأوامر حرفيًا.\n• تطبيق Claude على الهواتف المحمولة ربما شارك بيانات الموقع الجغرافي مع Sift بين سبتمبر 2025 ويوليو 2026 في حال تم منحه إذن الوصول للموقع.\n• أكدت Anthropic أنها تعمل مع Sift لحذف كافة هذه المعلومات، وأفادت بأن Sift أكدت عدم استخدام البيانات لأغراض التدريب.\n\n🔗 <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift\">المصدر الأصلي</a>\n<i>الناشر: The Verge</i>\n\n#تقنية  #EngLimitless",
-          "reserved_at": "2027-01-01T20:41:31.283406+00:00",
-          "telegram_message_id": null,
-          "telegram_message_url": null,
-          "published_at": null,
-          "kind": "initial"
+          "run_id": null,
+          "delivery_text": "",
+          "reserved_at": null,
+          "telegram_message_id": 440,
+          "telegram_message_url": "https://t.me/Eng_limitless/440",
+          "published_at": "2027-01-01T20:41:49.209916+00:00",
+          "kind": "initial",
+          "has_image": true,
+          "image_date": "2027-01-01"
         }
       ]
     }
