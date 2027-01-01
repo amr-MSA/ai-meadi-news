@@ -14,5 +14,9 @@
   "daily:543b938e5a4318a0f9602ec9": {
     "date": "2026-12-31",
     "reason": "screened_out"
+  },
+  "leak:13bf816da50cc00655a5a5aa": {
+    "date": "2027-01-01",
+    "reason": "known_case_reported_as_new"
   }
 }
