@@ -2345,6 +2345,93 @@
           "image_date": "2027-01-01"
         }
       ]
+    },
+    "evt_e830c232e7ccb7df": {
+      "event_id": "evt_e830c232e7ccb7df",
+      "schema_version": 1,
+      "canonical_title": "ثغرة أمنية في Rocket.Chat تتيح الاستيلاء على الحسابات وتسريب رموز إعادة تعيين كلمة المرور",
+      "summary": "ذكر التقرير أن منصة Rocket.Chat متأثرة بثغرة تسمح لمهاجم بدون حساب بقراءة رمز إعادة تعيين كلمة المرور وتعيين كلمة مرور جديدة وتسجيل الدخول كأي مستخدم بما في ذلك المسؤول.\n\nلماذا يهمك: يجب الترقية فوراً لأن الثغرة تُستغل في الواقع ولا توجد حلول بديلة لتجنبها.",
+      "channel_context_summary": "2027-01-01: ثغرة أمنية حرجة في Rocket.Chat تسمح بالاستيلاء على الحسابات.",
+      "domain": "cybersecurity",
+      "event_type": "vulnerability_exploitation",
+      "affected_assets": [
+        "software",
+        "database"
+      ],
+      "attack_vectors": [
+        "unknown"
+      ],
+      "event_status": "ongoing",
+      "event_date": "2027-01-01",
+      "organizations": [
+        {
+          "name": "Rocket.Chat",
+          "role": "vendor"
+        }
+      ],
+      "products": [
+        "Rocket.Chat",
+        "Meteor"
+      ],
+      "reliability": "verified",
+      "first_seen_at": "2027-01-01T23:35:20.042305+00:00",
+      "last_seen_at": "2027-01-01T23:35:20.042305+00:00",
+      "last_development_at": "2027-01-01T23:35:20.042305+00:00",
+      "timeline": [
+        {
+          "text": "Rocket.Chat is affected by CVE-2026-162163, a vulnerability in the Meteor framework allowing unauthenticated account takeover and password reset token leak.",
+          "occurred_at": "unknown",
+          "fact_type": "technical_detail",
+          "novelty": "new",
+          "source_url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
+          "source_name": "Hacker News - leak/breach",
+          "recorded_at": "2027-01-01T23:35:20.042317+00:00"
+        },
+        {
+          "text": "The vulnerability is being exploited in the wild.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
+          "source_name": "Hacker News - leak/breach",
+          "recorded_at": "2027-01-01T23:35:20.042317+00:00"
+        },
+        {
+          "text": "Users are advised to upgrade to versions 9.1.3, 9.0.3, 8.9.4, 8.8.5, 8.7.5, 8.6.7, 8.5.8 or later.",
+          "occurred_at": "unknown",
+          "fact_type": "response",
+          "novelty": "new",
+          "source_url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
+          "source_name": "Hacker News - leak/breach",
+          "recorded_at": "2027-01-01T23:35:20.042317+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
+          "title": "Rocket.Chat unauthenticated account takeover, password reset token leak",
+          "source_name": "Hacker News - leak/breach",
+          "published_at": "2027-01-01T22:49:15+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "e830c232e7ccb7df4928baca",
+          "source_url": "https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9",
+          "summary": "ذكر التقرير أن منصة Rocket.Chat متأثرة بثغرة تسمح لمهاجم بدون حساب بقراءة رمز إعادة تعيين كلمة المرور وتعيين كلمة مرور جديدة وتسجيل الدخول كأي مستخدم بما في ذلك المسؤول.\n\nلماذا يهمك: يجب الترقية فوراً لأن الثغرة تُستغل في الواقع ولا توجد حلول بديلة لتجنبها.",
+          "event_status": "ongoing",
+          "run_id": "53216843272-1",
+          "delivery_text": "<b>⚡ EngLimitless | أخبار التقنية</b>\n<i>⚠️ موثّق</i>\n<b>ثغرة أمنية في Rocket.Chat تتيح الاستيلاء على الحسابات وتسريب رموز إعادة تعيين كلمة المرور</b>\n\nذكر التقرير أن منصة Rocket.Chat متأثرة بثغرة تسمح لمهاجم بدون حساب بقراءة رمز إعادة تعيين كلمة المرور وتعيين كلمة مرور جديدة وتسجيل الدخول كأي مستخدم بما في ذلك المسؤول.\n\nلماذا يهمك: يجب الترقية فوراً لأن الثغرة تُستغل في الواقع ولا توجد حلول بديلة لتجنبها.\n\n• تؤثر الثغرة CVE-2026-162163 في إطار عمل Meteor على منصة Rocket.Chat.\n• تم رصد استغلال هذه الثغرة في الواقع.\n• تتيح الثغرة استكشاف أسرار المصادقة الثنائية والوصول إلى بيانات مساحة العمل.\n\n🔗 <a href=\"https://github.com/RocketChat/Rocket.Chat/security/advisories/GHSA-c4hh-x6mf-88r9\">المصدر الأصلي</a>\n<i>الناشر: Hacker News - leak/breach</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2027-01-01T23:35:20.042305+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [

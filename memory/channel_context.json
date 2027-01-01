@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2027-01-01T20:41:31.285977+00:00",
+  "generated_at": "2027-01-01T23:35:20.045373+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -351,6 +351,14 @@
       "keywords": "Anthropic | Sift | Axios | Business Insider | Claude | Umber Finch | Glistening Summit | Claude Code | Claude Duet | Anthropic says it ‘unintentionally’ sent chat and location data to a third party | anthropic claude chat location data sift",
       "last_fact": "Anthropic CTO Rahul Patil stated the company found some mistakes and plans to publish a set of privacy principles and audit its relationship with vendors and data collection practices.",
       "update_count": 6
+    },
+    {
+      "event_id": "evt_e830c232e7ccb7df",
+      "description": "2027-01-01: ثغرة أمنية حرجة في Rocket.Chat تسمح بالاستيلاء على الحسابات.",
+      "status": "ongoing",
+      "keywords": "Rocket.Chat | Meteor | Rocket.Chat unauthenticated account takeover, password reset token leak | GHSA",
+      "last_fact": "Users are advised to upgrade to versions 9.1.3, 9.0.3, 8.9.4, 8.8.5, 8.7.5, 8.6.7, 8.5.8 or later.",
+      "update_count": 2
     }
   ]
 }
