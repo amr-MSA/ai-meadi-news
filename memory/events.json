@@ -2504,18 +2504,20 @@
       "publications": [
         {
           "channel": "leak",
-          "state": "pending",
+          "state": "published",
           "publication_token": "56ea670cf199e2ea93f96e0a",
           "source_url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling",
           "summary": "يزعم المهاجمون أن مجموعة ابتزاز تسمى CuckLeaks نشرت ملفًا أخذته من دار صاليز، يحتوي على سجلات عملاء.",
           "event_status": "emerging",
-          "run_id": "53257332677-1",
-          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>تسريب بيانات آلاف المزايدين الأثرياء التابعين لدار صاليز بعد مزاعم ابتزاز</b>\n\nيزعم المهاجمون أن مجموعة ابتزاز تسمى CuckLeaks نشرت ملفًا أخذته من دار صاليز، يحتوي على سجلات عملاء.\n\n• نشرت مجموعة ابتزاز تحمل اسم CuckLeaks ملفًا يُزعم أنه مأخوذ من دار صاليز يحتوي على سجلات عملاء.\n• يحتوي الملف المنشور على 4622 سجل عميل.\n• تتضمن السجلات 678 سجلاً تعرض القطع التي اشتراها العميل أو خسرها في المزاد مع المبالغ.\n\n🔗 <a href=\"https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
-          "reserved_at": "2027-01-02T06:02:48.946643+00:00",
-          "telegram_message_id": null,
-          "telegram_message_url": null,
-          "published_at": null,
-          "kind": "initial"
+          "run_id": null,
+          "delivery_text": "",
+          "reserved_at": null,
+          "telegram_message_id": 443,
+          "telegram_message_url": "https://t.me/Eng_limitless/443",
+          "published_at": "2027-01-02T06:03:01.767638+00:00",
+          "kind": "initial",
+          "has_image": true,
+          "image_date": "2027-01-02"
         }
       ]
     }
