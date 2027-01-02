@@ -2434,6 +2434,90 @@
           "image_date": null
         }
       ]
+    },
+    "evt_56ea670cf199e2ea": {
+      "event_id": "evt_56ea670cf199e2ea",
+      "schema_version": 1,
+      "canonical_title": "تسريب بيانات آلاف المزايدين الأثرياء التابعين لدار صاليز بعد مزاعم ابتزاز",
+      "summary": "يزعم المهاجمون أن مجموعة ابتزاز تسمى CuckLeaks نشرت ملفًا أخذته من دار صاليز، يحتوي على سجلات عملاء.",
+      "channel_context_summary": "2027-01-02: تسريب بيانات عملاء دار صاليز للمزادات.",
+      "domain": "privacy_data",
+      "event_type": "data_leak",
+      "affected_assets": [
+        "personal_data",
+        "customer_data",
+        "database"
+      ],
+      "attack_vectors": [
+        "not_applicable"
+      ],
+      "event_status": "emerging",
+      "event_date": "2027-01-01",
+      "organizations": [
+        {
+          "name": "Sotheby’s",
+          "role": "affected"
+        },
+        {
+          "name": "CuckLeaks",
+          "role": "actor"
+        },
+        {
+          "name": "Ransomnews Research Team",
+          "role": "investigator"
+        }
+      ],
+      "products": [],
+      "reliability": "moderate",
+      "first_seen_at": "2027-01-02T06:02:48.946643+00:00",
+      "last_seen_at": "2027-01-02T06:02:48.946643+00:00",
+      "last_development_at": "2027-01-02T06:02:48.946643+00:00",
+      "timeline": [
+        {
+          "text": "An extortion group named CuckLeaks published a file allegedly taken from Sotheby’s containing client records.",
+          "occurred_at": "unknown",
+          "fact_type": "incident_start",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2027-01-02T06:02:48.946658+00:00"
+        },
+        {
+          "text": "The published file holds 4,622 client records, with 678 of them listing lots bought or lost at auction along with amounts.",
+          "occurred_at": "unknown",
+          "fact_type": "impact",
+          "novelty": "new",
+          "source_url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling",
+          "source_name": "DataBreaches.net",
+          "recorded_at": "2027-01-02T06:02:48.946658+00:00"
+        }
+      ],
+      "articles": [
+        {
+          "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling",
+          "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+          "source_name": "DataBreaches.net",
+          "published_at": "2027-01-01T13:41:40+00:00",
+          "article_role": "initial_report"
+        }
+      ],
+      "publications": [
+        {
+          "channel": "leak",
+          "state": "pending",
+          "publication_token": "56ea670cf199e2ea93f96e0a",
+          "source_url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling",
+          "summary": "يزعم المهاجمون أن مجموعة ابتزاز تسمى CuckLeaks نشرت ملفًا أخذته من دار صاليز، يحتوي على سجلات عملاء.",
+          "event_status": "emerging",
+          "run_id": "53257332677-1",
+          "delivery_text": "<b>⚡ EngLimitless | تسريب بيانات</b>\n<i>⚠️ موثوقية متوسطة</i>\n<b>تسريب بيانات آلاف المزايدين الأثرياء التابعين لدار صاليز بعد مزاعم ابتزاز</b>\n\nيزعم المهاجمون أن مجموعة ابتزاز تسمى CuckLeaks نشرت ملفًا أخذته من دار صاليز، يحتوي على سجلات عملاء.\n\n• نشرت مجموعة ابتزاز تحمل اسم CuckLeaks ملفًا يُزعم أنه مأخوذ من دار صاليز يحتوي على سجلات عملاء.\n• يحتوي الملف المنشور على 4622 سجل عميل.\n• تتضمن السجلات 678 سجلاً تعرض القطع التي اشتراها العميل أو خسرها في المزاد مع المبالغ.\n\n🔗 <a href=\"https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling\">المصدر الأصلي</a>\n<i>الناشر: DataBreaches.net</i>\n\n#تقنية  #EngLimitless",
+          "reserved_at": "2027-01-02T06:02:48.946643+00:00",
+          "telegram_message_id": null,
+          "telegram_message_url": null,
+          "published_at": null,
+          "kind": "initial"
+        }
+      ]
     }
   },
   "legacy_article_urls": [

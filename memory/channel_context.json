@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2027-01-01T23:35:20.045373+00:00",
+  "generated_at": "2027-01-02T06:02:48.950510+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -359,6 +359,14 @@
       "keywords": "Rocket.Chat | Meteor | Rocket.Chat unauthenticated account takeover, password reset token leak | GHSA",
       "last_fact": "Users are advised to upgrade to versions 9.1.3, 9.0.3, 8.9.4, 8.8.5, 8.7.5, 8.6.7, 8.5.8 or later.",
       "update_count": 2
+    },
+    {
+      "event_id": "evt_56ea670cf199e2ea",
+      "description": "2027-01-02: تسريب بيانات عملاء دار صاليز للمزادات.",
+      "status": "emerging",
+      "keywords": "Sotheby’s | CuckLeaks | Ransomnews Research Team | Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling” | info thousands sothebys high wealth bidders leaked after nothing but silence and",
+      "last_fact": "The published file holds 4,622 client records, with 678 of them listing lots bought or lost at auction along with amounts.",
+      "update_count": 1
     }
   ]
 }
