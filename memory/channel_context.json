@@ -1,6 +1,6 @@
 {
   "context_version": 2,
-  "generated_at": "2027-01-02T06:02:48.950510+00:00",
+  "generated_at": "2027-01-02T13:37:30.838175+00:00",
   "channel_rules": {
     "language": "Arabic",
     "style": "factual_technical",
@@ -367,6 +367,14 @@
       "keywords": "Sotheby’s | CuckLeaks | Ransomnews Research Team | Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling” | info thousands sothebys high wealth bidders leaked after nothing but silence and",
       "last_fact": "The published file holds 4,622 client records, with 678 of them listing lots bought or lost at auction along with amounts.",
       "update_count": 1
+    },
+    {
+      "event_id": "evt_1edc8b919222443d",
+      "description": "2027-01-02: ارتفاع أجور كبار مسؤولي أمن المعلومات بسبب تهديدات الذكاء الاصطناعي.",
+      "status": "unknown",
+      "keywords": "Financial Times | Techmeme | Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "last_fact": "Pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats.",
+      "update_count": 0
     }
   ]
 }
